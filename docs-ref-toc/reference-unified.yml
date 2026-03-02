@@ -338,10 +338,7 @@
       href: ~/api/overview/azure/{moniker}/microsoft.azure.webjobs.extensions.authenticationevents-readme.md
       children:
       - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents
-      - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents.Framework
       - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents.TokenIssuanceStart
-      - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents.TokenIssuanceStart.Actions
-      - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents.TokenIssuanceStart.Data
   - name: Authorization
     href: ~/api/overview/azure/{moniker}/authorization.md
     landingPageType: Service
@@ -712,7 +709,6 @@
       href: ~/api/overview/azure/{moniker}/ai.language.questionanswering.inference-readme.md
       children:
       - Azure.AI.Language.QuestionAnswering.Inference
-      - Microsoft.Extensions.Azure
     - name: Language Text
       href: ~/api/overview/azure/{moniker}/ai.language.text-readme.md
       children:
@@ -1851,7 +1847,7 @@
         - Azure.ResourceManager.DisconnectedOperations
         - Azure.ResourceManager.DisconnectedOperations.Mocking
         - Azure.ResourceManager.DisconnectedOperations.Models
-  - name: DNS
+  - name: Dns
     href: ~/api/overview/azure/{moniker}/dns.md
     landingPageType: Service
     items:
@@ -2491,6 +2487,7 @@
       href: ~/api/overview/azure/{moniker}/iot.deviceupdate-readme.md
       children:
       - Azure.IoT.DeviceUpdate
+      - Microsoft.Extensions.Azure
     - name: Models Repository
       href: ~/api/overview/azure/{moniker}/iot.modelsrepository-readme.md
       children:
@@ -2656,6 +2653,7 @@
       href: ~/api/overview/azure/{moniker}/security.keyvault.administration-readme.md
       children:
       - Azure.Security.KeyVault.Administration
+      - Microsoft.Extensions.Azure
     - name: Key Vault - Certificates
       href: ~/api/overview/azure/{moniker}/security.keyvault.certificates-readme.md
       children:
@@ -2967,6 +2965,18 @@
         children:
         - Microsoft.Azure.Management.ManagedServices
         - Microsoft.Azure.Management.ManagedServices.Models
+  - name: Managedops
+    href: ~/api/overview/azure/{moniker}/managedops.md
+    landingPageType: Service
+    items:
+    - name: Management
+      items:
+      - name: Resource Management - Managedops
+        href: ~/api/overview/azure/{moniker}/resourcemanager.managedops-readme.md
+        children:
+        - Azure.ResourceManager.ManagedOps
+        - Azure.ResourceManager.ManagedOps.Mocking
+        - Azure.ResourceManager.ManagedOps.Models
   - name: Management Groups
     href: ~/api/overview/azure/{moniker}/management-groups.md
     landingPageType: Service
@@ -4008,6 +4018,7 @@
       href: ~/api/overview/azure/{moniker}/analytics.purview.account-readme.md
       children:
       - Azure.Analytics.Purview.Account
+      - Microsoft.Extensions.Azure
     - name: Purview Administration
       href: ~/api/overview/azure/{moniker}/analytics.purview.administration-readme.md
       children:
@@ -4016,6 +4027,7 @@
       href: ~/api/overview/azure/{moniker}/analytics.purview.catalog-readme.md
       children:
       - Azure.Analytics.Purview.Catalog
+      - Microsoft.Extensions.Azure
     - name: Purview Data Map
       href: ~/api/overview/azure/{moniker}/analytics.purview.datamap-readme.md
       children:
@@ -4025,6 +4037,7 @@
       href: ~/api/overview/azure/{moniker}/analytics.purview.scanning-readme.md
       children:
       - Azure.Analytics.Purview.Scanning
+      - Microsoft.Extensions.Azure
     - name: Purview Share (deprecated)
       href: ~/api/overview/azure/{moniker}/analytics.purview.share-readme.md
       children:
@@ -5523,6 +5536,10 @@
           children:
           - Azure.Core.Amqp
         - name: Core
+          href: ~/api/overview/azure/{moniker}/core.expressions.datafactory-readme.md
+          children:
+          - Azure.Core.Expressions.DataFactory
+        - name: Core
           href: ~/api/overview/azure/{moniker}/core-readme.md
           children:
           - Azure
@@ -5534,10 +5551,6 @@
           - Azure.Core.Pipeline
           - Azure.Core.Serialization
           - Azure.Messaging
-        - name: Core
-          href: ~/api/overview/azure/{moniker}/core.expressions.datafactory-readme.md
-          children:
-          - Azure.Core.Expressions.DataFactory
         - name: Spatial
           href: ~/api/overview/azure/{moniker}/microsoft.azure.core.spatial-readme.md
           children:
