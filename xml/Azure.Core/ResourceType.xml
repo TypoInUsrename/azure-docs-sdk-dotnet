@@ -43,6 +43,7 @@
     <AssemblyVersion>1.50.0.0</AssemblyVersion>
     <AssemblyVersion>1.51.0.0</AssemblyVersion>
     <AssemblyVersion>1.51.1.0</AssemblyVersion>
+    <AssemblyVersion>1.52.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>System.ValueType</BaseTypeName>
@@ -72,6 +73,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Core</AssemblyName>
         <AssemblyVersion>1.51.1.0</AssemblyVersion>
+        <AssemblyVersion>1.52.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Parameters>
         <Parameter Name="resourceType" Type="System.String" />
@@ -97,6 +99,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Core</AssemblyName>
         <AssemblyVersion>1.51.1.0</AssemblyVersion>
+        <AssemblyVersion>1.52.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Int32</ReturnType>
@@ -139,6 +142,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Core</AssemblyName>
         <AssemblyVersion>1.51.1.0</AssemblyVersion>
+        <AssemblyVersion>1.52.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Boolean</ReturnType>
@@ -166,6 +170,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Core</AssemblyName>
         <AssemblyVersion>1.51.1.0</AssemblyVersion>
+        <AssemblyVersion>1.52.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
         <Attribute>
@@ -197,6 +202,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Core</AssemblyName>
         <AssemblyVersion>1.51.1.0</AssemblyVersion>
+        <AssemblyVersion>1.52.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
         <Attribute>
@@ -224,6 +230,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Core</AssemblyName>
         <AssemblyVersion>1.51.1.0</AssemblyVersion>
+        <AssemblyVersion>1.52.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
         <Attribute>
@@ -253,6 +260,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Core</AssemblyName>
         <AssemblyVersion>1.51.1.0</AssemblyVersion>
+        <AssemblyVersion>1.52.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.String</ReturnType>
@@ -275,6 +283,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Core</AssemblyName>
         <AssemblyVersion>1.51.1.0</AssemblyVersion>
+        <AssemblyVersion>1.52.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Boolean</ReturnType>
@@ -303,6 +312,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Core</AssemblyName>
         <AssemblyVersion>1.51.1.0</AssemblyVersion>
+        <AssemblyVersion>1.52.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.String</ReturnType>
@@ -321,15 +331,17 @@
       </Docs>
     </Member>
     <Member MemberName="op_Implicit">
-      <MemberSignature Language="C#" Value="public static implicit operator Azure.Core.ResourceType (string resourceType);" />
+      <MemberSignature Language="C#" Value="public static implicit operator Azure.Core.ResourceType (string resourceType);" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig specialname valuetype Azure.Core.ResourceType op_Implicit(string resourceType) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.Core.ResourceType.op_Implicit(System.String)~Azure.Core.ResourceType" />
       <MemberSignature Language="VB.NET" Value="Public Shared Widening Operator CType (resourceType As String) As ResourceType" />
       <MemberSignature Language="F#" Value="static member op_Implicit : string -&gt; Azure.Core.ResourceType" Usage="Azure.Core.ResourceType.op_Implicit resourceType" />
+      <MemberSignature Language="C#" Value="public static implicit operator Azure.Core.ResourceType (string? resourceType);" FrameworkAlternate="azure-dotnet-preview" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Core</AssemblyName>
         <AssemblyVersion>1.51.1.0</AssemblyVersion>
+        <AssemblyVersion>1.52.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Core.ResourceType</ReturnType>
@@ -356,6 +368,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Core</AssemblyName>
         <AssemblyVersion>1.51.1.0</AssemblyVersion>
+        <AssemblyVersion>1.52.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Boolean</ReturnType>
@@ -384,6 +397,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Core</AssemblyName>
         <AssemblyVersion>1.51.1.0</AssemblyVersion>
+        <AssemblyVersion>1.52.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.String</ReturnType>
@@ -405,6 +419,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Core</AssemblyName>
         <AssemblyVersion>1.51.1.0</AssemblyVersion>
+        <AssemblyVersion>1.52.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.String</ReturnType>

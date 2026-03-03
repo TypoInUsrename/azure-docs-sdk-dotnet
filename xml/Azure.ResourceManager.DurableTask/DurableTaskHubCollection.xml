@@ -7,6 +7,7 @@
   <AssemblyInfo>
     <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <AssemblyVersion>1.1.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>Azure.ResourceManager.ArmCollection</BaseTypeName>
@@ -25,8 +26,8 @@
   <Docs>
     <summary>
             A class representing a collection of <see cref="T:Azure.ResourceManager.DurableTask.DurableTaskHubResource" /> and their operations.
-            Each <see cref="T:Azure.ResourceManager.DurableTask.DurableTaskHubResource" /> in the collection will belong to the same instance of a parent resource (TODO: add parent resource information).
-            To get a <see cref="T:Azure.ResourceManager.DurableTask.DurableTaskHubCollection" /> instance call the GetDurableTaskHubs method from an instance of the parent resource.
+            Each <see cref="T:Azure.ResourceManager.DurableTask.DurableTaskHubResource" /> in the collection will belong to the same instance of <see cref="T:Azure.ResourceManager.DurableTask.DurableTaskSchedulerResource" />.
+            To get a <see cref="T:Azure.ResourceManager.DurableTask.DurableTaskHubCollection" /> instance call the GetDurableTaskHubs method from an instance of <see cref="T:Azure.ResourceManager.DurableTask.DurableTaskSchedulerResource" />.
             </summary>
     <remarks>To be added.</remarks>
   </Docs>
@@ -40,6 +41,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Parameters />
       <Docs>
@@ -57,6 +59,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ArmOperation&lt;Azure.ResourceManager.DurableTask.DurableTaskHubResource&gt;</ReturnType>
@@ -94,6 +97,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.ResourceManager.ArmOperation&lt;Azure.ResourceManager.DurableTask.DurableTaskHubResource&gt;&gt;</ReturnType>
@@ -131,6 +135,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;System.Boolean&gt;</ReturnType>
@@ -143,7 +148,7 @@
         <param name="taskHubName"> The name of the TaskHub. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
         <summary>
-            Get a Task Hub
+            Checks to see if the resource exists in azure.
             <list type="bullet"><item><term> Request Path. </term><description> /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DurableTask/schedulers/{schedulerName}/taskHubs/{taskHubName}. </description></item><item><term> Operation Id. </term><description> TaskHubs_Get. </description></item><item><term> Default Api Version. </term><description> 2025-11-01. </description></item></list></summary>
         <returns>To be added.</returns>
         <remarks>To be added.</remarks>
@@ -163,6 +168,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;System.Boolean&gt;&gt;</ReturnType>
@@ -175,7 +181,7 @@
         <param name="taskHubName"> The name of the TaskHub. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
         <summary>
-            Get a Task Hub
+            Checks to see if the resource exists in azure.
             <list type="bullet"><item><term> Request Path. </term><description> /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DurableTask/schedulers/{schedulerName}/taskHubs/{taskHubName}. </description></item><item><term> Operation Id. </term><description> TaskHubs_Get. </description></item><item><term> Default Api Version. </term><description> 2025-11-01. </description></item></list></summary>
         <returns>To be added.</returns>
         <remarks>To be added.</remarks>
@@ -195,6 +201,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.ResourceManager.DurableTask.DurableTaskHubResource&gt;</ReturnType>
@@ -227,6 +234,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Pageable&lt;Azure.ResourceManager.DurableTask.DurableTaskHubResource&gt;</ReturnType>
@@ -236,7 +244,9 @@
       </Parameters>
       <Docs>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary> List Task Hubs. </summary>
+        <summary>
+            List Task Hubs
+            <list type="bullet"><item><term> Request Path. </term><description> /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DurableTask/schedulers/{schedulerName}/taskHubs. </description></item><item><term> Operation Id. </term><description> TaskHubs_ListByScheduler. </description></item><item><term> Default Api Version. </term><description> 2025-11-01. </description></item></list></summary>
         <returns> A collection of <see cref="T:Azure.ResourceManager.DurableTask.DurableTaskHubResource" /> that may take multiple service requests to iterate over. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -251,6 +261,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.AsyncPageable&lt;Azure.ResourceManager.DurableTask.DurableTaskHubResource&gt;</ReturnType>
@@ -260,7 +271,9 @@
       </Parameters>
       <Docs>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary> List Task Hubs. </summary>
+        <summary>
+            List Task Hubs
+            <list type="bullet"><item><term> Request Path. </term><description> /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DurableTask/schedulers/{schedulerName}/taskHubs. </description></item><item><term> Operation Id. </term><description> TaskHubs_ListByScheduler. </description></item><item><term> Default Api Version. </term><description> 2025-11-01. </description></item></list></summary>
         <returns> A collection of <see cref="T:Azure.ResourceManager.DurableTask.DurableTaskHubResource" /> that may take multiple service requests to iterate over. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -275,6 +288,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.DurableTask.DurableTaskHubResource&gt;&gt;</ReturnType>
@@ -307,6 +321,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.NullableResponse&lt;Azure.ResourceManager.DurableTask.DurableTaskHubResource&gt;</ReturnType>
@@ -319,7 +334,7 @@
         <param name="taskHubName"> The name of the TaskHub. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
         <summary>
-            Get a Task Hub
+            Tries to get details for this resource from the service.
             <list type="bullet"><item><term> Request Path. </term><description> /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DurableTask/schedulers/{schedulerName}/taskHubs/{taskHubName}. </description></item><item><term> Operation Id. </term><description> TaskHubs_Get. </description></item><item><term> Default Api Version. </term><description> 2025-11-01. </description></item></list></summary>
         <returns>To be added.</returns>
         <remarks>To be added.</remarks>
@@ -339,6 +354,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.NullableResponse&lt;Azure.ResourceManager.DurableTask.DurableTaskHubResource&gt;&gt;</ReturnType>
@@ -351,7 +367,7 @@
         <param name="taskHubName"> The name of the TaskHub. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
         <summary>
-            Get a Task Hub
+            Tries to get details for this resource from the service.
             <list type="bullet"><item><term> Request Path. </term><description> /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DurableTask/schedulers/{schedulerName}/taskHubs/{taskHubName}. </description></item><item><term> Operation Id. </term><description> TaskHubs_Get. </description></item><item><term> Default Api Version. </term><description> 2025-11-01. </description></item></list></summary>
         <returns>To be added.</returns>
         <remarks>To be added.</remarks>
@@ -374,6 +390,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Collections.Generic.IAsyncEnumerator&lt;Azure.ResourceManager.DurableTask.DurableTaskHubResource&gt;</ReturnType>
@@ -401,6 +418,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Collections.Generic.IEnumerator&lt;Azure.ResourceManager.DurableTask.DurableTaskHubResource&gt;</ReturnType>
@@ -425,6 +443,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Collections.IEnumerator</ReturnType>

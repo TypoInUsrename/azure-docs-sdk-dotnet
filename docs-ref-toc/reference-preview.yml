@@ -146,11 +146,11 @@
     - name: Management
       items:
       - name: Resource Management - App Platform (deprecated)
+        href: ~/api/overview/azure/preview/resourcemanager.appplatform-readme.md
         children:
         - Azure.ResourceManager.AppPlatform
         - Azure.ResourceManager.AppPlatform.Mocking
         - Azure.ResourceManager.AppPlatform.Models
-        landingPageType: Service
   - name: App Service
     href: ~/api/overview/azure/preview/app-service.md
     landingPageType: Service
@@ -196,6 +196,18 @@
         - Azure.ResourceManager.ArizeAIObservabilityEval
         - Azure.ResourceManager.ArizeAIObservabilityEval.Mocking
         - Azure.ResourceManager.ArizeAIObservabilityEval.Models
+  - name: Artifactsigning
+    href: ~/api/overview/azure/preview/artifactsigning.md
+    landingPageType: Service
+    items:
+    - name: Management
+      items:
+      - name: Resource Management - Artifactsigning
+        href: ~/api/overview/azure/preview/resourcemanager.artifactsigning-readme.md
+        children:
+        - Azure.ResourceManager.ArtifactSigning
+        - Azure.ResourceManager.ArtifactSigning.Mocking
+        - Azure.ResourceManager.ArtifactSigning.Models
   - name: Astro
     href: ~/api/overview/azure/preview/astro.md
     landingPageType: Service
@@ -228,10 +240,7 @@
       href: ~/api/overview/azure/preview/microsoft.azure.webjobs.extensions.authenticationevents-readme.md
       children:
       - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents
-      - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents.Framework
       - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents.TokenIssuanceStart
-      - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents.TokenIssuanceStart.Actions
-      - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents.TokenIssuanceStart.Data
   - name: Authorization
     href: ~/api/overview/azure/preview/authorization.md
     landingPageType: Service
@@ -289,6 +298,20 @@
       children:
       - Azure.Compute.Batch
       - Microsoft.Extensions.Azure
+    - name: Batch
+      href: ~/api/overview/azure/preview/microsoft.azure.batch-readme.md
+      children:
+      - Microsoft.Azure.Batch
+      - Microsoft.Azure.Batch.Auth
+      - Microsoft.Azure.Batch.Common
+      - Microsoft.Azure.Batch.FileStaging
+      - Microsoft.Azure.Batch.Protocol
+      - Microsoft.Azure.Batch.Protocol.BatchRequests
+      - Microsoft.Azure.Batch.Protocol.Models
+    - name: Batch - File Staging
+      children:
+      - Microsoft.Azure.Batch.FileStaging
+      landingPageType: Service
     - name: Management
       items:
       - name: Resource Management - Batch
@@ -502,11 +525,11 @@
       - Azure.AI.Language.Conversations.Authoring
       - Microsoft.Extensions.Azure
     - name: Question Answering
+      href: ~/api/overview/azure/preview/ai.language.questionanswering-readme.md
       children:
       - Azure.AI.Language.QuestionAnswering
       - Azure.AI.Language.QuestionAnswering.Authoring
       - Microsoft.Extensions.Azure
-      landingPageType: Service
     - name: Question Answering Authoring
       href: ~/api/overview/azure/preview/ai.language.questionanswering.authoring-readme.md
       children:
@@ -516,7 +539,6 @@
       href: ~/api/overview/azure/preview/ai.language.questionanswering.inference-readme.md
       children:
       - Azure.AI.Language.QuestionAnswering.Inference
-      - Microsoft.Extensions.Azure
     - name: Language Text
       href: ~/api/overview/azure/preview/ai.language.text-readme.md
       children:
@@ -554,10 +576,10 @@
       - Azure.AI.Projects
       - Azure.AI.Projects.OpenAI
     - name: Text Analytics
+      href: ~/api/overview/azure/preview/ai.textanalytics-readme.md
       children:
       - Azure.AI.TextAnalytics
       - Microsoft.Extensions.Azure
-      landingPageType: Service
     - name: Document Translation
       href: ~/api/overview/azure/preview/ai.translation.document-readme.md
       children:
@@ -644,6 +666,10 @@
       href: ~/api/overview/azure/preview/communication.callautomation-readme.md
       children:
       - Azure.Communication.CallAutomation
+    - name: Calling Server (deprecated)
+      href: ~/api/overview/azure/preview/communication.callingserver-readme.md
+      children:
+      - Azure.Communication.CallingServer
     - name: Communication Chat
       href: ~/api/overview/azure/preview/communication.chat-readme.md
       children:
@@ -678,10 +704,10 @@
       - Azure.Communication.PhoneNumbers
       - Azure.Communication.PhoneNumbers.SipRouting
     - name: Programmable Connectivity (deprecated)
+      href: ~/api/overview/azure/preview/communication.programmableconnectivity-readme.md
       children:
       - Azure.Communication.ProgrammableConnectivity
       - Microsoft.Extensions.Azure
-      landingPageType: Service
     - name: Communication Rooms
       href: ~/api/overview/azure/preview/communication.rooms-readme.md
       children:
@@ -944,9 +970,9 @@
     landingPageType: Service
     items:
     - name: Core Newtonsoft Json
+      href: ~/api/overview/azure/preview/microsoft.azure.core.newtonsoftjson-readme.md
       children:
       - Azure.Core.Serialization
-      landingPageType: Service
   - name: Cosmos DB
     href: ~/api/overview/azure/preview/cosmos-db.md
     landingPageType: Service
@@ -971,6 +997,18 @@
         - Azure.ResourceManager.CosmosDBForPostgreSql
         - Azure.ResourceManager.CosmosDBForPostgreSql.Mocking
         - Azure.ResourceManager.CosmosDBForPostgreSql.Models
+  - name: Cost Management
+    href: ~/api/overview/azure/preview/cost-management.md
+    landingPageType: Service
+    items:
+    - name: Management
+      items:
+      - name: Resource Management - Costmanagement
+        href: ~/api/overview/azure/preview/resourcemanager.costmanagement-readme.md
+        children:
+        - Azure.ResourceManager.CostManagement
+        - Azure.ResourceManager.CostManagement.Mocking
+        - Azure.ResourceManager.CostManagement.Models
   - name: Customer Insights
     href: ~/api/overview/azure/preview/customer-insights.md
     landingPageType: Service
@@ -1165,6 +1203,18 @@
         children:
         - Azure.ResourceManager.DeploymentManager
         - Azure.ResourceManager.DeploymentManager.Models
+  - name: Desktop Virtualization
+    href: ~/api/overview/azure/preview/desktop-virtualization.md
+    landingPageType: Service
+    items:
+    - name: Management
+      items:
+      - name: Resource Management - Desktop Virtualization
+        href: ~/api/overview/azure/preview/resourcemanager.desktopvirtualization-readme.md
+        children:
+        - Azure.ResourceManager.DesktopVirtualization
+        - Azure.ResourceManager.DesktopVirtualization.Mocking
+        - Azure.ResourceManager.DesktopVirtualization.Models
   - name: Dev Center
     href: ~/api/overview/azure/preview/dev-center.md
     landingPageType: Service
@@ -1175,6 +1225,14 @@
       - Azure.Developer.DevCenter
       - Azure.Developer.DevCenter.Models
       - Microsoft.Extensions.Azure
+    - name: Management
+      items:
+      - name: Resource Management - Dev Center
+        href: ~/api/overview/azure/preview/resourcemanager.devcenter-readme.md
+        children:
+        - Azure.ResourceManager.DevCenter
+        - Azure.ResourceManager.DevCenter.Mocking
+        - Azure.ResourceManager.DevCenter.Models
   - name: Dev Spaces
     href: ~/api/overview/azure/preview/dev-spaces.md
     landingPageType: Service
@@ -1223,7 +1281,7 @@
         - Azure.ResourceManager.DisconnectedOperations
         - Azure.ResourceManager.DisconnectedOperations.Mocking
         - Azure.ResourceManager.DisconnectedOperations.Models
-  - name: DNS
+  - name: Dns
     href: ~/api/overview/azure/preview/dns.md
     landingPageType: Service
     items:
@@ -1498,6 +1556,18 @@
         - Azure.ResourceManager.Grafana
         - Azure.ResourceManager.Grafana.Mocking
         - Azure.ResourceManager.Grafana.Models
+  - name: Graph Services
+    href: ~/api/overview/azure/preview/graph-services.md
+    landingPageType: Service
+    items:
+    - name: Management
+      items:
+      - name: Resource Management - Graph Services
+        href: ~/api/overview/azure/preview/resourcemanager.graphservices-readme.md
+        children:
+        - Azure.ResourceManager.GraphServices
+        - Azure.ResourceManager.GraphServices.Mocking
+        - Azure.ResourceManager.GraphServices.Models
   - name: Guest Configuration
     href: ~/api/overview/azure/preview/guest-configuration.md
     landingPageType: Service
@@ -1684,6 +1754,16 @@
     href: ~/api/overview/azure/preview/iot.md
     landingPageType: Service
     items:
+    - name: Digital Twins
+      href: ~/api/overview/azure/preview/digitaltwins.core-readme.md
+      children:
+      - Azure.DigitalTwins.Core
+      - Azure.DigitalTwins.Core.Models
+    - name: Device Update
+      href: ~/api/overview/azure/preview/iot.deviceupdate-readme.md
+      children:
+      - Azure.IoT.DeviceUpdate
+      - Microsoft.Extensions.Azure
     - name: Models Repository
       href: ~/api/overview/azure/preview/iot.modelsrepository-readme.md
       children:
@@ -1794,6 +1874,7 @@
       href: ~/api/overview/azure/preview/security.keyvault.administration-readme.md
       children:
       - Azure.Security.KeyVault.Administration
+      - Microsoft.Extensions.Azure
     - name: Key Vault - Certificates
       href: ~/api/overview/azure/preview/security.keyvault.certificates-readme.md
       children:
@@ -1854,6 +1935,12 @@
         href: ~/api/overview/azure/preview/provisioning.kusto-readme.md
         children:
         - Azure.Provisioning.Kusto
+      - name: Resource Management - Kusto
+        href: ~/api/overview/azure/preview/resourcemanager.kusto-readme.md
+        children:
+        - Azure.ResourceManager.Kusto
+        - Azure.ResourceManager.Kusto.Mocking
+        - Azure.ResourceManager.Kusto.Models
   - name: Lab Services
     href: ~/api/overview/azure/preview/lab-services.md
     landingPageType: Service
@@ -1974,6 +2061,18 @@
         - Azure.ResourceManager.ManagedNetwork
         - Azure.ResourceManager.ManagedNetwork.Mocking
         - Azure.ResourceManager.ManagedNetwork.Models
+  - name: Managed Network Fabric
+    href: ~/api/overview/azure/preview/managed-network-fabric.md
+    landingPageType: Service
+    items:
+    - name: Management
+      items:
+      - name: Resource Management - Managed Network Fabric
+        href: ~/api/overview/azure/preview/resourcemanager.managednetworkfabric-readme.md
+        children:
+        - Azure.ResourceManager.ManagedNetworkFabric
+        - Azure.ResourceManager.ManagedNetworkFabric.Mocking
+        - Azure.ResourceManager.ManagedNetworkFabric.Models
   - name: Managed Service Identity
     href: ~/api/overview/azure/preview/managed-service-identity.md
     landingPageType: Service
@@ -1998,6 +2097,18 @@
         - Azure.ResourceManager.ManagedServices
         - Azure.ResourceManager.ManagedServices.Mocking
         - Azure.ResourceManager.ManagedServices.Models
+  - name: Managedops
+    href: ~/api/overview/azure/preview/managedops.md
+    landingPageType: Service
+    items:
+    - name: Management
+      items:
+      - name: Resource Management - Managedops
+        href: ~/api/overview/azure/preview/resourcemanager.managedops-readme.md
+        children:
+        - Azure.ResourceManager.ManagedOps
+        - Azure.ResourceManager.ManagedOps.Mocking
+        - Azure.ResourceManager.ManagedOps.Models
   - name: Management Partner
     href: ~/api/overview/azure/preview/management-partner.md
     landingPageType: Service
@@ -2048,6 +2159,18 @@
         - Azure.ResourceManager.Maps
         - Azure.ResourceManager.Maps.Mocking
         - Azure.ResourceManager.Maps.Models
+  - name: Marketplace
+    href: ~/api/overview/azure/preview/marketplace.md
+    landingPageType: Service
+    items:
+    - name: Management
+      items:
+      - name: Resource Management - Marketplace
+        href: ~/api/overview/azure/preview/resourcemanager.marketplace-readme.md
+        children:
+        - Azure.ResourceManager.Marketplace
+        - Azure.ResourceManager.Marketplace.Mocking
+        - Azure.ResourceManager.Marketplace.Models
   - name: Marketplace Ordering
     href: ~/api/overview/azure/preview/marketplace-ordering.md
     landingPageType: Service
@@ -2250,11 +2373,11 @@
     - name: Management
       items:
       - name: Resource Management - Network Analytics (deprecated)
+        href: ~/api/overview/azure/preview/resourcemanager.networkanalytics-readme.md
         children:
         - Azure.ResourceManager.NetworkAnalytics
         - Azure.ResourceManager.NetworkAnalytics.Mocking
         - Azure.ResourceManager.NetworkAnalytics.Models
-        landingPageType: Service
   - name: Network Function
     href: ~/api/overview/azure/preview/network-function.md
     landingPageType: Service
@@ -2611,10 +2734,16 @@
       href: ~/api/overview/azure/preview/analytics.purview.account-readme.md
       children:
       - Azure.Analytics.Purview.Account
+      - Microsoft.Extensions.Azure
     - name: Purview Administration
       href: ~/api/overview/azure/preview/analytics.purview.administration-readme.md
       children:
       - Azure.Analytics.Purview.Administration
+    - name: Purview Catalog (deprecated)
+      href: ~/api/overview/azure/preview/analytics.purview.catalog-readme.md
+      children:
+      - Azure.Analytics.Purview.Catalog
+      - Microsoft.Extensions.Azure
     - name: Purview Data Map
       href: ~/api/overview/azure/preview/analytics.purview.datamap-readme.md
       children:
@@ -2624,6 +2753,7 @@
       href: ~/api/overview/azure/preview/analytics.purview.scanning-readme.md
       children:
       - Azure.Analytics.Purview.Scanning
+      - Microsoft.Extensions.Azure
     - name: Purview Sharing
       href: ~/api/overview/azure/preview/analytics.purview.sharing-readme.md
       children:
@@ -2701,12 +2831,24 @@
         - Azure.ResourceManager.RecoveryServices
         - Azure.ResourceManager.RecoveryServices.Mocking
         - Azure.ResourceManager.RecoveryServices.Models
+      - name: Resource Management - Recovery Services Backup
+        href: ~/api/overview/azure/preview/resourcemanager.recoveryservicesbackup-readme.md
+        children:
+        - Azure.ResourceManager.RecoveryServicesBackup
+        - Azure.ResourceManager.RecoveryServicesBackup.Mocking
+        - Azure.ResourceManager.RecoveryServicesBackup.Models
       - name: Resource Management - Recovery Services Data Replication
         href: ~/api/overview/azure/preview/resourcemanager.recoveryservicesdatareplication-readme.md
         children:
         - Azure.ResourceManager.RecoveryServicesDataReplication
         - Azure.ResourceManager.RecoveryServicesDataReplication.Mocking
         - Azure.ResourceManager.RecoveryServicesDataReplication.Models
+      - name: Resource Management - Recovery Services Site Recovery
+        href: ~/api/overview/azure/preview/resourcemanager.recoveryservicessiterecovery-readme.md
+        children:
+        - Azure.ResourceManager.RecoveryServicesSiteRecovery
+        - Azure.ResourceManager.RecoveryServicesSiteRecovery.Mocking
+        - Azure.ResourceManager.RecoveryServicesSiteRecovery.Models
   - name: Redis
     href: ~/api/overview/azure/preview/redis.md
     landingPageType: Service
@@ -2838,6 +2980,18 @@
         - Azure.ResourceManager.ResourceMover
         - Azure.ResourceManager.ResourceMover.Mocking
         - Azure.ResourceManager.ResourceMover.Models
+  - name: Resources.Deploymentstacks
+    href: ~/api/overview/azure/preview/resources.deploymentstacks.md
+    landingPageType: Service
+    items:
+    - name: Management
+      items:
+      - name: Resource Management - Resources.Deploymentstacks
+        href: ~/api/overview/azure/preview/resourcemanager.resources.deploymentstacks-readme.md
+        children:
+        - Azure.ResourceManager.Resources.DeploymentStacks
+        - Azure.ResourceManager.Resources.DeploymentStacks.Mocking
+        - Azure.ResourceManager.Resources.DeploymentStacks.Models
   - name: Schema Registry
     href: ~/api/overview/azure/preview/schema-registry.md
     landingPageType: Service
@@ -3310,12 +3464,12 @@
     landingPageType: Service
     items:
     - name: Tables
+      href: ~/api/overview/azure/preview/data.tables-readme.md
       children:
       - Azure.Data.Tables
       - Azure.Data.Tables.Models
       - Azure.Data.Tables.Sas
       - Microsoft.Extensions.Azure
-      landingPageType: Service
   - name: Terraform
     href: ~/api/overview/azure/preview/terraform.md
     landingPageType: Service
@@ -3372,6 +3526,18 @@
         - Azure.ResourceManager.VirtualEnclaves
         - Azure.ResourceManager.VirtualEnclaves.Mocking
         - Azure.ResourceManager.VirtualEnclaves.Models
+  - name: Voice Services
+    href: ~/api/overview/azure/preview/voice-services.md
+    landingPageType: Service
+    items:
+    - name: Management
+      items:
+      - name: Resource Management - Voice Services
+        href: ~/api/overview/azure/preview/resourcemanager.voiceservices-readme.md
+        children:
+        - Azure.ResourceManager.VoiceServices
+        - Azure.ResourceManager.VoiceServices.Mocking
+        - Azure.ResourceManager.VoiceServices.Models
   - name: Web PubSub
     href: ~/api/overview/azure/preview/web-pubsub.md
     landingPageType: Service
@@ -3423,6 +3589,18 @@
         - Azure.ResourceManager.WorkloadMonitor
         - Azure.ResourceManager.WorkloadMonitor.Mocking
         - Azure.ResourceManager.WorkloadMonitor.Models
+  - name: Workloadorchestration
+    href: ~/api/overview/azure/preview/workloadorchestration.md
+    landingPageType: Service
+    items:
+    - name: Management
+      items:
+      - name: Resource Management - Workloadorchestration
+        href: ~/api/overview/azure/preview/resourcemanager.workloadorchestration-readme.md
+        children:
+        - Azure.ResourceManager.WorkloadOrchestration
+        - Azure.ResourceManager.WorkloadOrchestration.Mocking
+        - Azure.ResourceManager.WorkloadOrchestration.Models
   - name: Workloads
     href: ~/api/overview/azure/preview/workloads.md
     landingPageType: Service
@@ -3456,7 +3634,16 @@
       - name: Client
         landingPageType: Service
         items:
+        - name: AMQP
+          href: ~/api/overview/azure/preview/core.amqp-readme.md
+          children:
+          - Azure.Core.Amqp
         - name: Core
+          href: ~/api/overview/azure/preview/core.expressions.datafactory-readme.md
+          children:
+          - Azure.Core.Expressions.DataFactory
+        - name: Core
+          href: ~/api/overview/azure/preview/core-readme.md
           children:
           - Azure
           - Azure.Core
@@ -3467,11 +3654,6 @@
           - Azure.Core.Pipeline
           - Azure.Core.Serialization
           - Azure.Messaging
-          landingPageType: Service
-        - name: Core
-          href: ~/api/overview/azure/preview/core.expressions.datafactory-readme.md
-          children:
-          - Azure.Core.Expressions.DataFactory
         - name: Spatial
           href: ~/api/overview/azure/preview/microsoft.azure.core.spatial-readme.md
           children:

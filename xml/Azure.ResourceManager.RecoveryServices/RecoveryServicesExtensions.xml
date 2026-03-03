@@ -42,19 +42,19 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> instance the method will execute against. </param>
-        <param name="location"> Location of the resource. </param>
+        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> the method will execute against. </param>
+        <param name="location"> The name of the Azure region. </param>
         <param name="content"> Contains information about Resource type and Resource name. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
         <summary>
             API to check for resource name availability.
             A name is available if no other resource exists that has the same SubscriptionId, Resource Name and Type
             or if one or more such resources exist, each of these must be GC'd and their time of deletion be more than 24 Hours Ago
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/locations/{location}/checkNameAvailability</description></item><item><term>Operation Id</term><description>RecoveryServices_CheckNameAvailability</description></item><item><term>Default Api Version</term><description>2023-04-01</description></item></list><item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesResourceGroupResource.CheckRecoveryServicesNameAvailability(Azure.Core.AzureLocation,Azure.ResourceManager.RecoveryServices.Models.RecoveryServicesNameAvailabilityContent,System.Threading.CancellationToken)" /> instead.</description></item></summary>
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesResourceGroupResource.CheckRecoveryServicesNameAvailability(Azure.Core.AzureLocation,Azure.ResourceManager.RecoveryServices.Models.RecoveryServicesNameAvailabilityContent,System.Threading.CancellationToken)" /> instead. </description></item></summary>
         <returns>To be added.</returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
-          <paramref name="resourceGroupResource" /> or <paramref name="content" /> is null. </exception>
+          <paramref name="resourceGroupResource" /> is null. </exception>
       </Docs>
     </Member>
     <Member MemberName="CheckRecoveryServicesNameAvailabilityAsync">
@@ -79,19 +79,19 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> instance the method will execute against. </param>
-        <param name="location"> Location of the resource. </param>
+        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> the method will execute against. </param>
+        <param name="location"> The name of the Azure region. </param>
         <param name="content"> Contains information about Resource type and Resource name. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
         <summary>
             API to check for resource name availability.
             A name is available if no other resource exists that has the same SubscriptionId, Resource Name and Type
             or if one or more such resources exist, each of these must be GC'd and their time of deletion be more than 24 Hours Ago
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/locations/{location}/checkNameAvailability</description></item><item><term>Operation Id</term><description>RecoveryServices_CheckNameAvailability</description></item><item><term>Default Api Version</term><description>2023-04-01</description></item></list><item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesResourceGroupResource.CheckRecoveryServicesNameAvailability(Azure.Core.AzureLocation,Azure.ResourceManager.RecoveryServices.Models.RecoveryServicesNameAvailabilityContent,System.Threading.CancellationToken)" /> instead.</description></item></summary>
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesResourceGroupResource.CheckRecoveryServicesNameAvailabilityAsync(Azure.Core.AzureLocation,Azure.ResourceManager.RecoveryServices.Models.RecoveryServicesNameAvailabilityContent,System.Threading.CancellationToken)" /> instead. </description></item></summary>
         <returns>To be added.</returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
-          <paramref name="resourceGroupResource" /> or <paramref name="content" /> is null. </exception>
+          <paramref name="resourceGroupResource" /> is null. </exception>
       </Docs>
     </Member>
     <Member MemberName="GetRecoveryServiceCapabilities">
@@ -116,17 +116,17 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="subscriptionResource"> The <see cref="T:Azure.ResourceManager.Resources.SubscriptionResource" /> instance the method will execute against. </param>
-        <param name="location"> Location of the resource. </param>
-        <param name="input"> Contains information about Resource type and properties to get capabilities. </param>
+        <param name="subscriptionResource"> The <see cref="T:Azure.ResourceManager.Resources.SubscriptionResource" /> the method will execute against. </param>
+        <param name="location"> The location of the resource. </param>
+        <param name="input"> The request body. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
         <summary>
             API to get details about capabilities provided by Microsoft.RecoveryServices RP
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.RecoveryServices/locations/{location}/capabilities</description></item><item><term>Operation Id</term><description>RecoveryServices_Capabilities</description></item><item><term>Default Api Version</term><description>2023-04-01</description></item></list><item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesSubscriptionResource.GetRecoveryServiceCapabilities(Azure.Core.AzureLocation,Azure.ResourceManager.RecoveryServices.Models.ResourceCapabilities,System.Threading.CancellationToken)" /> instead.</description></item></summary>
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesSubscriptionResource.GetRecoveryServiceCapabilities(Azure.Core.AzureLocation,Azure.ResourceManager.RecoveryServices.Models.ResourceCapabilities,System.Threading.CancellationToken)" /> instead. </description></item></summary>
         <returns>To be added.</returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
-          <paramref name="subscriptionResource" /> or <paramref name="input" /> is null. </exception>
+          <paramref name="subscriptionResource" /> is null. </exception>
       </Docs>
     </Member>
     <Member MemberName="GetRecoveryServiceCapabilitiesAsync">
@@ -151,17 +151,144 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="subscriptionResource"> The <see cref="T:Azure.ResourceManager.Resources.SubscriptionResource" /> instance the method will execute against. </param>
-        <param name="location"> Location of the resource. </param>
-        <param name="input"> Contains information about Resource type and properties to get capabilities. </param>
+        <param name="subscriptionResource"> The <see cref="T:Azure.ResourceManager.Resources.SubscriptionResource" /> the method will execute against. </param>
+        <param name="location"> The location of the resource. </param>
+        <param name="input"> The request body. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
         <summary>
             API to get details about capabilities provided by Microsoft.RecoveryServices RP
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.RecoveryServices/locations/{location}/capabilities</description></item><item><term>Operation Id</term><description>RecoveryServices_Capabilities</description></item><item><term>Default Api Version</term><description>2023-04-01</description></item></list><item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesSubscriptionResource.GetRecoveryServiceCapabilities(Azure.Core.AzureLocation,Azure.ResourceManager.RecoveryServices.Models.ResourceCapabilities,System.Threading.CancellationToken)" /> instead.</description></item></summary>
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesSubscriptionResource.GetRecoveryServiceCapabilitiesAsync(Azure.Core.AzureLocation,Azure.ResourceManager.RecoveryServices.Models.ResourceCapabilities,System.Threading.CancellationToken)" /> instead. </description></item></summary>
         <returns>To be added.</returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
-          <paramref name="subscriptionResource" /> or <paramref name="input" /> is null. </exception>
+          <paramref name="subscriptionResource" /> is null. </exception>
+      </Docs>
+    </Member>
+    <Member MemberName="GetRecoveryServicesDeletedVault">
+      <MemberSignature Language="C#" Value="public static Azure.Response&lt;Azure.ResourceManager.RecoveryServices.RecoveryServicesDeletedVaultResource&gt; GetRecoveryServicesDeletedVault (this Azure.ResourceManager.Resources.SubscriptionResource subscriptionResource, Azure.Core.AzureLocation location, string deletedVaultName, System.Threading.CancellationToken cancellationToken = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.Response`1&lt;class Azure.ResourceManager.RecoveryServices.RecoveryServicesDeletedVaultResource&gt; GetRecoveryServicesDeletedVault(class Azure.ResourceManager.Resources.SubscriptionResource subscriptionResource, valuetype Azure.Core.AzureLocation location, string deletedVaultName, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.RecoveryServices.RecoveryServicesExtensions.GetRecoveryServicesDeletedVault(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)" />
+      <MemberSignature Language="VB.NET" Value="&lt;Extension()&gt;&#xA;Public Function GetRecoveryServicesDeletedVault (subscriptionResource As SubscriptionResource, location As AzureLocation, deletedVaultName As String, Optional cancellationToken As CancellationToken = Nothing) As Response(Of RecoveryServicesDeletedVaultResource)" />
+      <MemberSignature Language="F#" Value="static member GetRecoveryServicesDeletedVault : Azure.ResourceManager.Resources.SubscriptionResource * Azure.Core.AzureLocation * string * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.ResourceManager.RecoveryServices.RecoveryServicesDeletedVaultResource&gt;" Usage="Azure.ResourceManager.RecoveryServices.RecoveryServicesExtensions.GetRecoveryServicesDeletedVault (subscriptionResource, location, deletedVaultName, cancellationToken)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.RecoveryServices</AssemblyName>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.Response&lt;Azure.ResourceManager.RecoveryServices.RecoveryServicesDeletedVaultResource&gt;</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="subscriptionResource" Type="Azure.ResourceManager.Resources.SubscriptionResource" Index="0" FrameworkAlternate="azure-dotnet-preview" RefType="this" />
+        <Parameter Name="location" Type="Azure.Core.AzureLocation" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="deletedVaultName" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="subscriptionResource"> The <see cref="T:Azure.ResourceManager.Resources.SubscriptionResource" /> the method will execute against. </param>
+        <param name="location"> The location for the resource. </param>
+        <param name="deletedVaultName"> The name of the DeletedVault. </param>
+        <param name="cancellationToken"> The cancellation token to use. </param>
+        <summary>
+            Get a specific deleted vault.
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesSubscriptionResource.GetRecoveryServicesDeletedVault(Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)" /> instead. </description></item></summary>
+        <returns>To be added.</returns>
+        <remarks>To be added.</remarks>
+        <exception cref="T:System.ArgumentNullException">
+          <paramref name="subscriptionResource" /> is null. </exception>
+      </Docs>
+    </Member>
+    <Member MemberName="GetRecoveryServicesDeletedVaultAsync">
+      <MemberSignature Language="C#" Value="public static System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.RecoveryServices.RecoveryServicesDeletedVaultResource&gt;&gt; GetRecoveryServicesDeletedVaultAsync (this Azure.ResourceManager.Resources.SubscriptionResource subscriptionResource, Azure.Core.AzureLocation location, string deletedVaultName, System.Threading.CancellationToken cancellationToken = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class System.Threading.Tasks.Task`1&lt;class Azure.Response`1&lt;class Azure.ResourceManager.RecoveryServices.RecoveryServicesDeletedVaultResource&gt;&gt; GetRecoveryServicesDeletedVaultAsync(class Azure.ResourceManager.Resources.SubscriptionResource subscriptionResource, valuetype Azure.Core.AzureLocation location, string deletedVaultName, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.RecoveryServices.RecoveryServicesExtensions.GetRecoveryServicesDeletedVaultAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)" />
+      <MemberSignature Language="VB.NET" Value="&lt;Extension()&gt;&#xA;Public Function GetRecoveryServicesDeletedVaultAsync (subscriptionResource As SubscriptionResource, location As AzureLocation, deletedVaultName As String, Optional cancellationToken As CancellationToken = Nothing) As Task(Of Response(Of RecoveryServicesDeletedVaultResource))" />
+      <MemberSignature Language="F#" Value="static member GetRecoveryServicesDeletedVaultAsync : Azure.ResourceManager.Resources.SubscriptionResource * Azure.Core.AzureLocation * string * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.RecoveryServices.RecoveryServicesDeletedVaultResource&gt;&gt;" Usage="Azure.ResourceManager.RecoveryServices.RecoveryServicesExtensions.GetRecoveryServicesDeletedVaultAsync (subscriptionResource, location, deletedVaultName, cancellationToken)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.RecoveryServices</AssemblyName>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.RecoveryServices.RecoveryServicesDeletedVaultResource&gt;&gt;</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="subscriptionResource" Type="Azure.ResourceManager.Resources.SubscriptionResource" Index="0" FrameworkAlternate="azure-dotnet-preview" RefType="this" />
+        <Parameter Name="location" Type="Azure.Core.AzureLocation" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="deletedVaultName" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="subscriptionResource"> The <see cref="T:Azure.ResourceManager.Resources.SubscriptionResource" /> the method will execute against. </param>
+        <param name="location"> The location for the resource. </param>
+        <param name="deletedVaultName"> The name of the DeletedVault. </param>
+        <param name="cancellationToken"> The cancellation token to use. </param>
+        <summary>
+            Get a specific deleted vault.
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesSubscriptionResource.GetRecoveryServicesDeletedVaultAsync(Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)" /> instead. </description></item></summary>
+        <returns>To be added.</returns>
+        <remarks>To be added.</remarks>
+        <exception cref="T:System.ArgumentNullException">
+          <paramref name="subscriptionResource" /> is null. </exception>
+      </Docs>
+    </Member>
+    <Member MemberName="GetRecoveryServicesDeletedVaultResource">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.RecoveryServices.RecoveryServicesDeletedVaultResource GetRecoveryServicesDeletedVaultResource (this Azure.ResourceManager.ArmClient client, Azure.Core.ResourceIdentifier id);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.RecoveryServices.RecoveryServicesDeletedVaultResource GetRecoveryServicesDeletedVaultResource(class Azure.ResourceManager.ArmClient client, class Azure.Core.ResourceIdentifier id) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.RecoveryServices.RecoveryServicesExtensions.GetRecoveryServicesDeletedVaultResource(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier)" />
+      <MemberSignature Language="VB.NET" Value="&lt;Extension()&gt;&#xA;Public Function GetRecoveryServicesDeletedVaultResource (client As ArmClient, id As ResourceIdentifier) As RecoveryServicesDeletedVaultResource" />
+      <MemberSignature Language="F#" Value="static member GetRecoveryServicesDeletedVaultResource : Azure.ResourceManager.ArmClient * Azure.Core.ResourceIdentifier -&gt; Azure.ResourceManager.RecoveryServices.RecoveryServicesDeletedVaultResource" Usage="Azure.ResourceManager.RecoveryServices.RecoveryServicesExtensions.GetRecoveryServicesDeletedVaultResource (client, id)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.RecoveryServices</AssemblyName>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.RecoveryServices.RecoveryServicesDeletedVaultResource</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="client" Type="Azure.ResourceManager.ArmClient" Index="0" FrameworkAlternate="azure-dotnet-preview" RefType="this" />
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> the method will execute against. </param>
+        <param name="id"> The resource ID of the resource to get. </param>
+        <summary>
+            Gets an object representing a <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesDeletedVaultResource" /> along with the instance operations that can be performed on it but with no data.
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesArmClient.GetRecoveryServicesDeletedVaultResource(Azure.Core.ResourceIdentifier)" /> instead. </description></item></summary>
+        <returns> Returns a <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesDeletedVaultResource" /> object. </returns>
+        <remarks>To be added.</remarks>
+        <exception cref="T:System.ArgumentNullException">
+          <paramref name="client" /> is null. </exception>
+      </Docs>
+    </Member>
+    <Member MemberName="GetRecoveryServicesDeletedVaults">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.RecoveryServices.RecoveryServicesDeletedVaultCollection GetRecoveryServicesDeletedVaults (this Azure.ResourceManager.Resources.SubscriptionResource subscriptionResource, Azure.Core.AzureLocation location);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.RecoveryServices.RecoveryServicesDeletedVaultCollection GetRecoveryServicesDeletedVaults(class Azure.ResourceManager.Resources.SubscriptionResource subscriptionResource, valuetype Azure.Core.AzureLocation location) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.RecoveryServices.RecoveryServicesExtensions.GetRecoveryServicesDeletedVaults(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation)" />
+      <MemberSignature Language="VB.NET" Value="&lt;Extension()&gt;&#xA;Public Function GetRecoveryServicesDeletedVaults (subscriptionResource As SubscriptionResource, location As AzureLocation) As RecoveryServicesDeletedVaultCollection" />
+      <MemberSignature Language="F#" Value="static member GetRecoveryServicesDeletedVaults : Azure.ResourceManager.Resources.SubscriptionResource * Azure.Core.AzureLocation -&gt; Azure.ResourceManager.RecoveryServices.RecoveryServicesDeletedVaultCollection" Usage="Azure.ResourceManager.RecoveryServices.RecoveryServicesExtensions.GetRecoveryServicesDeletedVaults (subscriptionResource, location)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.RecoveryServices</AssemblyName>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.RecoveryServices.RecoveryServicesDeletedVaultCollection</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="subscriptionResource" Type="Azure.ResourceManager.Resources.SubscriptionResource" Index="0" FrameworkAlternate="azure-dotnet-preview" RefType="this" />
+        <Parameter Name="location" Type="Azure.Core.AzureLocation" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="subscriptionResource"> The <see cref="T:Azure.ResourceManager.Resources.SubscriptionResource" /> the method will execute against. </param>
+        <param name="location"> The location for the resource. </param>
+        <summary>
+            Gets a collection of RecoveryServicesDeletedVaults in the <see cref="T:Azure.ResourceManager.Resources.SubscriptionResource" /><item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesSubscriptionResource.GetRecoveryServicesDeletedVaults(Azure.Core.AzureLocation)" /> instead. </description></item></summary>
+        <returns> An object representing collection of RecoveryServicesDeletedVaults and their operations over a RecoveryServicesDeletedVaultResource. </returns>
+        <remarks>To be added.</remarks>
+        <exception cref="T:System.ArgumentNullException">
+          <paramref name="subscriptionResource" /> is null. </exception>
       </Docs>
     </Member>
     <Member MemberName="GetRecoveryServicesPrivateLinkResource">
@@ -184,12 +311,11 @@
         <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" />
       </Parameters>
       <Docs>
-        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> instance the method will execute against. </param>
+        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> the method will execute against. </param>
         <param name="id"> The resource ID of the resource to get. </param>
         <summary>
             Gets an object representing a <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesPrivateLinkResource" /> along with the instance operations that can be performed on it but with no data.
-            You can use <see cref="M:Azure.ResourceManager.RecoveryServices.RecoveryServicesPrivateLinkResource.CreateResourceIdentifier(System.String,System.String,System.String,System.String)" /> to create a <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesPrivateLinkResource" /><see cref="T:Azure.Core.ResourceIdentifier" /> from its components.
-            <item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesArmClient.GetRecoveryServicesPrivateLinkResource(Azure.Core.ResourceIdentifier)" /> instead.</description></item></summary>
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesArmClient.GetRecoveryServicesPrivateLinkResource(Azure.Core.ResourceIdentifier)" /> instead. </description></item></summary>
         <returns> Returns a <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesPrivateLinkResource" /> object. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
@@ -217,18 +343,18 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> instance the method will execute against. </param>
-        <param name="vaultName"> The name of the recovery services vault. </param>
+        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> the method will execute against. </param>
+        <param name="vaultName"> The name of the Vault. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
         <summary>
             Get the Vault details.
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}</description></item><item><term>Operation Id</term><description>Vaults_Get</description></item><item><term>Default Api Version</term><description>2023-04-01</description></item><item><term>Resource</term><description><see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesVaultResource" /></description></item></list><item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesResourceGroupResource.GetRecoveryServicesVault(System.String,System.Threading.CancellationToken)" /> instead.</description></item></summary>
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesResourceGroupResource.GetRecoveryServicesVault(System.String,System.Threading.CancellationToken)" /> instead. </description></item></summary>
         <returns>To be added.</returns>
         <remarks>To be added.</remarks>
-        <exception cref="T:System.ArgumentNullException">
-          <paramref name="resourceGroupResource" /> or <paramref name="vaultName" /> is null. </exception>
         <exception cref="T:System.ArgumentException">
           <paramref name="vaultName" /> is an empty string, and was expected to be non-empty. </exception>
+        <exception cref="T:System.ArgumentNullException">
+          <paramref name="resourceGroupResource" /> is null. </exception>
       </Docs>
     </Member>
     <Member MemberName="GetRecoveryServicesVaultAsync">
@@ -252,18 +378,18 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> instance the method will execute against. </param>
-        <param name="vaultName"> The name of the recovery services vault. </param>
+        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> the method will execute against. </param>
+        <param name="vaultName"> The name of the Vault. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
         <summary>
             Get the Vault details.
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}</description></item><item><term>Operation Id</term><description>Vaults_Get</description></item><item><term>Default Api Version</term><description>2023-04-01</description></item><item><term>Resource</term><description><see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesVaultResource" /></description></item></list><item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesResourceGroupResource.GetRecoveryServicesVaultAsync(System.String,System.Threading.CancellationToken)" /> instead.</description></item></summary>
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesResourceGroupResource.GetRecoveryServicesVaultAsync(System.String,System.Threading.CancellationToken)" /> instead. </description></item></summary>
         <returns>To be added.</returns>
         <remarks>To be added.</remarks>
-        <exception cref="T:System.ArgumentNullException">
-          <paramref name="resourceGroupResource" /> or <paramref name="vaultName" /> is null. </exception>
         <exception cref="T:System.ArgumentException">
           <paramref name="vaultName" /> is an empty string, and was expected to be non-empty. </exception>
+        <exception cref="T:System.ArgumentNullException">
+          <paramref name="resourceGroupResource" /> is null. </exception>
       </Docs>
     </Member>
     <Member MemberName="GetRecoveryServicesVaultExtendedInfoResource">
@@ -286,12 +412,11 @@
         <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" />
       </Parameters>
       <Docs>
-        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> instance the method will execute against. </param>
+        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> the method will execute against. </param>
         <param name="id"> The resource ID of the resource to get. </param>
         <summary>
             Gets an object representing a <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesVaultExtendedInfoResource" /> along with the instance operations that can be performed on it but with no data.
-            You can use <see cref="M:Azure.ResourceManager.RecoveryServices.RecoveryServicesVaultExtendedInfoResource.CreateResourceIdentifier(System.String,System.String,System.String)" /> to create a <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesVaultExtendedInfoResource" /><see cref="T:Azure.Core.ResourceIdentifier" /> from its components.
-            <item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesArmClient.GetRecoveryServicesVaultExtendedInfoResource(Azure.Core.ResourceIdentifier)" /> instead.</description></item></summary>
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesArmClient.GetRecoveryServicesVaultExtendedInfoResource(Azure.Core.ResourceIdentifier)" /> instead. </description></item></summary>
         <returns> Returns a <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesVaultExtendedInfoResource" /> object. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
@@ -318,12 +443,11 @@
         <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" />
       </Parameters>
       <Docs>
-        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> instance the method will execute against. </param>
+        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> the method will execute against. </param>
         <param name="id"> The resource ID of the resource to get. </param>
         <summary>
             Gets an object representing a <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesVaultResource" /> along with the instance operations that can be performed on it but with no data.
-            You can use <see cref="M:Azure.ResourceManager.RecoveryServices.RecoveryServicesVaultResource.CreateResourceIdentifier(System.String,System.String,System.String)" /> to create a <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesVaultResource" /><see cref="T:Azure.Core.ResourceIdentifier" /> from its components.
-            <item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesArmClient.GetRecoveryServicesVaultResource(Azure.Core.ResourceIdentifier)" /> instead.</description></item></summary>
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesArmClient.GetRecoveryServicesVaultResource(Azure.Core.ResourceIdentifier)" /> instead. </description></item></summary>
         <returns> Returns a <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesVaultResource" /> object. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
@@ -349,11 +473,10 @@
         <Parameter Name="resourceGroupResource" Type="Azure.ResourceManager.Resources.ResourceGroupResource" RefType="this" />
       </Parameters>
       <Docs>
-        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> instance the method will execute against. </param>
+        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> the method will execute against. </param>
         <summary>
-            Gets a collection of RecoveryServicesVaultResources in the ResourceGroupResource.
-            <item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesResourceGroupResource.GetRecoveryServicesVaults" /> instead.</description></item></summary>
-        <returns> An object representing collection of RecoveryServicesVaultResources and their operations over a RecoveryServicesVaultResource. </returns>
+            Gets a collection of RecoveryServicesVaults in the <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /><item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesResourceGroupResource.GetRecoveryServicesVaults" /> instead. </description></item></summary>
+        <returns> An object representing collection of RecoveryServicesVaults and their operations over a RecoveryServicesVaultResource. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
           <paramref name="resourceGroupResource" /> is null. </exception>
@@ -379,11 +502,11 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="subscriptionResource"> The <see cref="T:Azure.ResourceManager.Resources.SubscriptionResource" /> instance the method will execute against. </param>
+        <param name="subscriptionResource"> The <see cref="T:Azure.ResourceManager.Resources.SubscriptionResource" /> the method will execute against. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
         <summary>
             Fetches all the resources of the specified type in the subscription.
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.RecoveryServices/vaults</description></item><item><term>Operation Id</term><description>Vaults_ListBySubscriptionId</description></item><item><term>Default Api Version</term><description>2023-04-01</description></item><item><term>Resource</term><description><see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesVaultResource" /></description></item></list><item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesSubscriptionResource.GetRecoveryServicesVaults(System.Threading.CancellationToken)" /> instead.</description></item></summary>
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesSubscriptionResource.GetRecoveryServicesVaults(System.Threading.CancellationToken)" /> instead. </description></item></summary>
         <returns> A collection of <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesVaultResource" /> that may take multiple service requests to iterate over. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
@@ -410,12 +533,12 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="subscriptionResource"> The <see cref="T:Azure.ResourceManager.Resources.SubscriptionResource" /> instance the method will execute against. </param>
+        <param name="subscriptionResource"> The <see cref="T:Azure.ResourceManager.Resources.SubscriptionResource" /> the method will execute against. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
         <summary>
             Fetches all the resources of the specified type in the subscription.
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.RecoveryServices/vaults</description></item><item><term>Operation Id</term><description>Vaults_ListBySubscriptionId</description></item><item><term>Default Api Version</term><description>2023-04-01</description></item><item><term>Resource</term><description><see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesVaultResource" /></description></item></list><item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesSubscriptionResource.GetRecoveryServicesVaults(System.Threading.CancellationToken)" /> instead.</description></item></summary>
-        <returns> An async collection of <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesVaultResource" /> that may take multiple service requests to iterate over. </returns>
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesSubscriptionResource.GetRecoveryServicesVaultsAsync(System.Threading.CancellationToken)" /> instead. </description></item></summary>
+        <returns> A collection of <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesVaultResource" /> that may take multiple service requests to iterate over. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
           <paramref name="subscriptionResource" /> is null. </exception>
