@@ -338,10 +338,7 @@
       href: ~/api/overview/azure/{moniker}/microsoft.azure.webjobs.extensions.authenticationevents-readme.md
       children:
       - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents
-      - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents.Framework
       - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents.TokenIssuanceStart
-      - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents.TokenIssuanceStart.Actions
-      - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents.TokenIssuanceStart.Data
   - name: Authorization
     href: ~/api/overview/azure/{moniker}/authorization.md
     landingPageType: Service
@@ -712,7 +709,6 @@
       href: ~/api/overview/azure/{moniker}/ai.language.questionanswering.inference-readme.md
       children:
       - Azure.AI.Language.QuestionAnswering.Inference
-      - Microsoft.Extensions.Azure
     - name: Language Text
       href: ~/api/overview/azure/{moniker}/ai.language.text-readme.md
       children:
@@ -2491,6 +2487,7 @@
       href: ~/api/overview/azure/{moniker}/iot.deviceupdate-readme.md
       children:
       - Azure.IoT.DeviceUpdate
+      - Microsoft.Extensions.Azure
     - name: Models Repository
       href: ~/api/overview/azure/{moniker}/iot.modelsrepository-readme.md
       children:
@@ -4020,6 +4017,7 @@
       href: ~/api/overview/azure/{moniker}/analytics.purview.account-readme.md
       children:
       - Azure.Analytics.Purview.Account
+      - Microsoft.Extensions.Azure
     - name: Purview Administration
       href: ~/api/overview/azure/{moniker}/analytics.purview.administration-readme.md
       children:
@@ -4028,6 +4026,7 @@
       href: ~/api/overview/azure/{moniker}/analytics.purview.catalog-readme.md
       children:
       - Azure.Analytics.Purview.Catalog
+      - Microsoft.Extensions.Azure
     - name: Purview Data Map
       href: ~/api/overview/azure/{moniker}/analytics.purview.datamap-readme.md
       children:
@@ -4037,6 +4036,7 @@
       href: ~/api/overview/azure/{moniker}/analytics.purview.scanning-readme.md
       children:
       - Azure.Analytics.Purview.Scanning
+      - Microsoft.Extensions.Azure
     - name: Purview Share (deprecated)
       href: ~/api/overview/azure/{moniker}/analytics.purview.share-readme.md
       children:
@@ -4423,6 +4423,7 @@
       children:
       - Azure.Data.SchemaRegistry
       - Azure.Data.SchemaRegistry.Serialization
+      - Microsoft.Extensions.Azure
     - name: Schema Registry - Avro
       href: ~/api/overview/azure/{moniker}/microsoft.azure.data.schemaregistry.apacheavro-readme.md
       children:
@@ -5240,7 +5241,7 @@
       href: ~/api/overview/azure/{moniker}/analytics.synapse.accesscontrol-readme.md
       children:
       - Azure.Analytics.Synapse.AccessControl
-      - Azure.Analytics.Synapse.AccessControl.Models
+      - Microsoft.Extensions.Azure
     - name: Synapse - Artifacts
       href: ~/api/overview/azure/{moniker}/analytics.synapse.artifacts-readme.md
       children:
@@ -5535,6 +5536,10 @@
           children:
           - Azure.Core.Amqp
         - name: Core
+          href: ~/api/overview/azure/{moniker}/core.expressions.datafactory-readme.md
+          children:
+          - Azure.Core.Expressions.DataFactory
+        - name: Core
           href: ~/api/overview/azure/{moniker}/core-readme.md
           children:
           - Azure
@@ -5546,10 +5551,6 @@
           - Azure.Core.Pipeline
           - Azure.Core.Serialization
           - Azure.Messaging
-        - name: Core
-          href: ~/api/overview/azure/{moniker}/core.expressions.datafactory-readme.md
-          children:
-          - Azure.Core.Expressions.DataFactory
         - name: Spatial
           href: ~/api/overview/azure/{moniker}/microsoft.azure.core.spatial-readme.md
           children:
