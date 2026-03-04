@@ -1,7 +1,7 @@
 {
   "Name": "Azure.ResourceManager.ImpactReporting",
-  "Version": "1.0.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20260303.1",
+  "DevVersion": "1.0.0-alpha.20260303.1",
   "DirectoryPath": "sdk/impactreporting/Azure.ResourceManager.ImpactReporting",
   "ServiceDirectory": "impactreporting",
   "ReadMePath": "sdk/impactreporting/Azure.ResourceManager.ImpactReporting/README.md",
@@ -10,7 +10,7 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "Azure.ResourceManager.ImpactReporting",
-  "ReleaseStatus": "2025-10-23",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
@@ -21,11 +21,10 @@
     ]
   },
   "CIParameters": {
-    "CheckAOTCompat": true,
     "CIMatrixConfigs": [],
-    "AOTTestInputs": [],
     "BuildSnippets": true
   },
+  "SpecProjectPath": "specification/impact/Impact.Management",
   "Namespaces": [
     "Azure.ResourceManager.ImpactReporting",
     "Azure.ResourceManager.ImpactReporting.Mocking",
