@@ -14,7 +14,7 @@
   </Base>
   <Interfaces />
   <Docs>
-    <summary> A class to add extension methods to ArmClient. </summary>
+    <summary> A class to add extension methods to <see cref="T:Azure.ResourceManager.ArmClient" />. </summary>
     <remarks>To be added.</remarks>
   </Docs>
   <Members>
@@ -31,7 +31,31 @@
       </AssemblyInfo>
       <Parameters />
       <Docs>
-        <summary> Initializes a new instance of the <see cref="T:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesArmClient" /> class for mocking. </summary>
+        <summary> Initializes a new instance of MockableRecoveryServicesArmClient for mocking. </summary>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="GetRecoveryServicesDeletedVaultResource">
+      <MemberSignature Language="C#" Value="public virtual Azure.ResourceManager.RecoveryServices.RecoveryServicesDeletedVaultResource GetRecoveryServicesDeletedVaultResource (Azure.Core.ResourceIdentifier id);" />
+      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class Azure.ResourceManager.RecoveryServices.RecoveryServicesDeletedVaultResource GetRecoveryServicesDeletedVaultResource(class Azure.Core.ResourceIdentifier id) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.RecoveryServices.Mocking.MockableRecoveryServicesArmClient.GetRecoveryServicesDeletedVaultResource(Azure.Core.ResourceIdentifier)" />
+      <MemberSignature Language="VB.NET" Value="Public Overridable Function GetRecoveryServicesDeletedVaultResource (id As ResourceIdentifier) As RecoveryServicesDeletedVaultResource" />
+      <MemberSignature Language="F#" Value="abstract member GetRecoveryServicesDeletedVaultResource : Azure.Core.ResourceIdentifier -&gt; Azure.ResourceManager.RecoveryServices.RecoveryServicesDeletedVaultResource&#xA;override this.GetRecoveryServicesDeletedVaultResource : Azure.Core.ResourceIdentifier -&gt; Azure.ResourceManager.RecoveryServices.RecoveryServicesDeletedVaultResource" Usage="mockableRecoveryServicesArmClient.GetRecoveryServicesDeletedVaultResource id" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.RecoveryServices</AssemblyName>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.RecoveryServices.RecoveryServicesDeletedVaultResource</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="id"> The resource ID of the resource to get. </param>
+        <summary> Gets an object representing a <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesDeletedVaultResource" /> along with the instance operations that can be performed on it but with no data. </summary>
+        <returns> Returns a <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesDeletedVaultResource" /> object. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -55,10 +79,7 @@
       </Parameters>
       <Docs>
         <param name="id"> The resource ID of the resource to get. </param>
-        <summary>
-            Gets an object representing a <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesPrivateLinkResource" /> along with the instance operations that can be performed on it but with no data.
-            You can use <see cref="M:Azure.ResourceManager.RecoveryServices.RecoveryServicesPrivateLinkResource.CreateResourceIdentifier(System.String,System.String,System.String,System.String)" /> to create a <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesPrivateLinkResource" /><see cref="T:Azure.Core.ResourceIdentifier" /> from its components.
-            </summary>
+        <summary> Gets an object representing a <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesPrivateLinkResource" /> along with the instance operations that can be performed on it but with no data. </summary>
         <returns> Returns a <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesPrivateLinkResource" /> object. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -83,10 +104,7 @@
       </Parameters>
       <Docs>
         <param name="id"> The resource ID of the resource to get. </param>
-        <summary>
-            Gets an object representing a <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesVaultExtendedInfoResource" /> along with the instance operations that can be performed on it but with no data.
-            You can use <see cref="M:Azure.ResourceManager.RecoveryServices.RecoveryServicesVaultExtendedInfoResource.CreateResourceIdentifier(System.String,System.String,System.String)" /> to create a <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesVaultExtendedInfoResource" /><see cref="T:Azure.Core.ResourceIdentifier" /> from its components.
-            </summary>
+        <summary> Gets an object representing a <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesVaultExtendedInfoResource" /> along with the instance operations that can be performed on it but with no data. </summary>
         <returns> Returns a <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesVaultExtendedInfoResource" /> object. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -111,10 +129,7 @@
       </Parameters>
       <Docs>
         <param name="id"> The resource ID of the resource to get. </param>
-        <summary>
-            Gets an object representing a <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesVaultResource" /> along with the instance operations that can be performed on it but with no data.
-            You can use <see cref="M:Azure.ResourceManager.RecoveryServices.RecoveryServicesVaultResource.CreateResourceIdentifier(System.String,System.String,System.String)" /> to create a <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesVaultResource" /><see cref="T:Azure.Core.ResourceIdentifier" /> from its components.
-            </summary>
+        <summary> Gets an object representing a <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesVaultResource" /> along with the instance operations that can be performed on it but with no data. </summary>
         <returns> Returns a <see cref="T:Azure.ResourceManager.RecoveryServices.RecoveryServicesVaultResource" /> object. </returns>
         <remarks>To be added.</remarks>
       </Docs>

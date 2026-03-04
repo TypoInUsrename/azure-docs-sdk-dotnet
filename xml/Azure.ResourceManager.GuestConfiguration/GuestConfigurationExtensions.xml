@@ -11,6 +11,7 @@
     <AssemblyVersion>1.1.0.0</AssemblyVersion>
     <AssemblyVersion>1.2.0.0</AssemblyVersion>
     <AssemblyVersion>1.2.1.0</AssemblyVersion>
+    <AssemblyVersion>1.3.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>System.Object</BaseTypeName>
@@ -30,9 +31,15 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.1.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.Pageable&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationAssignmentData&gt;</ReturnType>
       </ReturnValue>
@@ -41,11 +48,9 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> instance the method will execute against. </param>
+        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> the method will execute against. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            List all guest configuration assignments for a resource group.
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.GuestConfiguration/guestConfigurationAssignments</description></item><item><term>Operation Id</term><description>GuestConfigurationAssignments_RGList</description></item></list></summary>
+        <summary> List all guest configuration assignments for a resource group. </summary>
         <returns> A collection of <see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationAssignmentData" /> that may take multiple service requests to iterate over. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -59,9 +64,15 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.1.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.Pageable&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationAssignmentData&gt;</ReturnType>
       </ReturnValue>
@@ -70,11 +81,9 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="subscriptionResource"> The <see cref="T:Azure.ResourceManager.Resources.SubscriptionResource" /> instance the method will execute against. </param>
+        <param name="subscriptionResource"> The <see cref="T:Azure.ResourceManager.Resources.SubscriptionResource" /> the method will execute against. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            List all guest configuration assignments for a subscription.
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.GuestConfiguration/guestConfigurationAssignments</description></item><item><term>Operation Id</term><description>GuestConfigurationAssignments_SubscriptionList</description></item></list></summary>
+        <summary> List all guest configuration assignments for a subscription. </summary>
         <returns> A collection of <see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationAssignmentData" /> that may take multiple service requests to iterate over. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -88,9 +97,15 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.1.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.AsyncPageable&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationAssignmentData&gt;</ReturnType>
       </ReturnValue>
@@ -99,11 +114,9 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> instance the method will execute against. </param>
+        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> the method will execute against. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            List all guest configuration assignments for a resource group.
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.GuestConfiguration/guestConfigurationAssignments</description></item><item><term>Operation Id</term><description>GuestConfigurationAssignments_RGList</description></item></list></summary>
+        <summary> List all guest configuration assignments for a resource group. </summary>
         <returns> An async collection of <see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationAssignmentData" /> that may take multiple service requests to iterate over. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -117,9 +130,15 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.1.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.AsyncPageable&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationAssignmentData&gt;</ReturnType>
       </ReturnValue>
@@ -128,11 +147,9 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="subscriptionResource"> The <see cref="T:Azure.ResourceManager.Resources.SubscriptionResource" /> instance the method will execute against. </param>
+        <param name="subscriptionResource"> The <see cref="T:Azure.ResourceManager.Resources.SubscriptionResource" /> the method will execute against. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            List all guest configuration assignments for a subscription.
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.GuestConfiguration/guestConfigurationAssignments</description></item><item><term>Operation Id</term><description>GuestConfigurationAssignments_SubscriptionList</description></item></list></summary>
+        <summary> List all guest configuration assignments for a subscription. </summary>
         <returns> An async collection of <see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationAssignmentData" /> that may take multiple service requests to iterate over. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -146,9 +163,15 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.1.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationHcrpAssignmentResource&gt;</ReturnType>
       </ReturnValue>
@@ -159,19 +182,51 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> instance the method will execute against. </param>
-        <param name="scope"> The scope that the resource will apply against. Expected resource type includes the following: Microsoft.HybridCompute/machines. </param>
+        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> the method will execute against. </param>
+        <param name="scope"> The scope that the resource will apply against. </param>
         <param name="guestConfigurationAssignmentName"> The guest configuration assignment name. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            Get information about a guest configuration assignment
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.HybridCompute/machines/{machineName}/providers/Microsoft.GuestConfiguration/guestConfigurationAssignments/{guestConfigurationAssignmentName}</description></item><item><term>Operation Id</term><description>GuestConfigurationHCRPAssignments_Get</description></item><item><term>Default Api Version</term><description>2024-04-05</description></item><item><term>Resource</term><description><see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationHcrpAssignmentResource" /></description></item></list><item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationArmClient.GetGuestConfigurationHcrpAssignment(Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)" /> instead.</description></item></summary>
+        <summary> Gets a specific GuestConfigurationHcrpAssignment. </summary>
         <returns>To be added.</returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
           <paramref name="client" /> or <paramref name="guestConfigurationAssignmentName" /> is null. </exception>
         <exception cref="T:System.ArgumentException">
           <paramref name="guestConfigurationAssignmentName" /> is an empty string, and was expected to be non-empty. </exception>
+      </Docs>
+    </Member>
+    <Member MemberName="GetGuestConfigurationHcrpAssignment">
+      <MemberSignature Language="C#" Value="public static Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationHcrpAssignmentResource&gt; GetGuestConfigurationHcrpAssignment (this Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, string machineName, string guestConfigurationAssignmentName, System.Threading.CancellationToken cancellationToken = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.Response`1&lt;class Azure.ResourceManager.GuestConfiguration.GuestConfigurationHcrpAssignmentResource&gt; GetGuestConfigurationHcrpAssignment(class Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, string machineName, string guestConfigurationAssignmentName, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationHcrpAssignment(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)" />
+      <MemberSignature Language="VB.NET" Value="&lt;Extension()&gt;&#xA;Public Function GetGuestConfigurationHcrpAssignment (resourceGroupResource As ResourceGroupResource, machineName As String, guestConfigurationAssignmentName As String, Optional cancellationToken As CancellationToken = Nothing) As Response(Of GuestConfigurationHcrpAssignmentResource)" />
+      <MemberSignature Language="F#" Value="static member GetGuestConfigurationHcrpAssignment : Azure.ResourceManager.Resources.ResourceGroupResource * string * string * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationHcrpAssignmentResource&gt;" Usage="Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationHcrpAssignment (resourceGroupResource, machineName, guestConfigurationAssignmentName, cancellationToken)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationHcrpAssignmentResource&gt;</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="resourceGroupResource" Type="Azure.ResourceManager.Resources.ResourceGroupResource" Index="0" FrameworkAlternate="azure-dotnet-preview" RefType="this" />
+        <Parameter Name="machineName" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="guestConfigurationAssignmentName" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> the method will execute against. </param>
+        <param name="machineName"> The machineName for the resource. </param>
+        <param name="guestConfigurationAssignmentName"> The guest configuration assignment name. </param>
+        <param name="cancellationToken"> The cancellation token to use. </param>
+        <summary>
+            Get information about a guest configuration assignment
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationResourceGroupResource.GetGuestConfigurationHcrpAssignment(System.String,System.String,System.Threading.CancellationToken)" /> instead. </description></item></summary>
+        <returns>To be added.</returns>
+        <remarks>To be added.</remarks>
+        <exception cref="T:System.ArgumentNullException">
+          <paramref name="resourceGroupResource" /> is null. </exception>
       </Docs>
     </Member>
     <Member MemberName="GetGuestConfigurationHcrpAssignmentAsync">
@@ -183,9 +238,15 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.1.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationHcrpAssignmentResource&gt;&gt;</ReturnType>
       </ReturnValue>
@@ -196,19 +257,51 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> instance the method will execute against. </param>
-        <param name="scope"> The scope that the resource will apply against. Expected resource type includes the following: Microsoft.HybridCompute/machines. </param>
+        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> the method will execute against. </param>
+        <param name="scope"> The scope that the resource will apply against. </param>
         <param name="guestConfigurationAssignmentName"> The guest configuration assignment name. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            Get information about a guest configuration assignment
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.HybridCompute/machines/{machineName}/providers/Microsoft.GuestConfiguration/guestConfigurationAssignments/{guestConfigurationAssignmentName}</description></item><item><term>Operation Id</term><description>GuestConfigurationHCRPAssignments_Get</description></item><item><term>Default Api Version</term><description>2024-04-05</description></item><item><term>Resource</term><description><see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationHcrpAssignmentResource" /></description></item></list><item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationArmClient.GetGuestConfigurationHcrpAssignmentAsync(Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)" /> instead.</description></item></summary>
+        <summary> Gets a specific GuestConfigurationHcrpAssignment. </summary>
         <returns>To be added.</returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
           <paramref name="client" /> or <paramref name="guestConfigurationAssignmentName" /> is null. </exception>
         <exception cref="T:System.ArgumentException">
           <paramref name="guestConfigurationAssignmentName" /> is an empty string, and was expected to be non-empty. </exception>
+      </Docs>
+    </Member>
+    <Member MemberName="GetGuestConfigurationHcrpAssignmentAsync">
+      <MemberSignature Language="C#" Value="public static System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationHcrpAssignmentResource&gt;&gt; GetGuestConfigurationHcrpAssignmentAsync (this Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, string machineName, string guestConfigurationAssignmentName, System.Threading.CancellationToken cancellationToken = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class System.Threading.Tasks.Task`1&lt;class Azure.Response`1&lt;class Azure.ResourceManager.GuestConfiguration.GuestConfigurationHcrpAssignmentResource&gt;&gt; GetGuestConfigurationHcrpAssignmentAsync(class Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, string machineName, string guestConfigurationAssignmentName, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationHcrpAssignmentAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)" />
+      <MemberSignature Language="VB.NET" Value="&lt;Extension()&gt;&#xA;Public Function GetGuestConfigurationHcrpAssignmentAsync (resourceGroupResource As ResourceGroupResource, machineName As String, guestConfigurationAssignmentName As String, Optional cancellationToken As CancellationToken = Nothing) As Task(Of Response(Of GuestConfigurationHcrpAssignmentResource))" />
+      <MemberSignature Language="F#" Value="static member GetGuestConfigurationHcrpAssignmentAsync : Azure.ResourceManager.Resources.ResourceGroupResource * string * string * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationHcrpAssignmentResource&gt;&gt;" Usage="Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationHcrpAssignmentAsync (resourceGroupResource, machineName, guestConfigurationAssignmentName, cancellationToken)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationHcrpAssignmentResource&gt;&gt;</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="resourceGroupResource" Type="Azure.ResourceManager.Resources.ResourceGroupResource" Index="0" FrameworkAlternate="azure-dotnet-preview" RefType="this" />
+        <Parameter Name="machineName" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="guestConfigurationAssignmentName" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> the method will execute against. </param>
+        <param name="machineName"> The machineName for the resource. </param>
+        <param name="guestConfigurationAssignmentName"> The guest configuration assignment name. </param>
+        <param name="cancellationToken"> The cancellation token to use. </param>
+        <summary>
+            Get information about a guest configuration assignment
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationResourceGroupResource.GetGuestConfigurationHcrpAssignmentAsync(System.String,System.String,System.Threading.CancellationToken)" /> instead. </description></item></summary>
+        <returns>To be added.</returns>
+        <remarks>To be added.</remarks>
+        <exception cref="T:System.ArgumentNullException">
+          <paramref name="resourceGroupResource" /> is null. </exception>
       </Docs>
     </Member>
     <Member MemberName="GetGuestConfigurationHcrpAssignmentResource">
@@ -220,8 +313,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.1.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.GuestConfiguration.GuestConfigurationHcrpAssignmentResource</ReturnType>
@@ -231,12 +324,11 @@
         <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" />
       </Parameters>
       <Docs>
-        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> instance the method will execute against. </param>
+        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> the method will execute against. </param>
         <param name="id"> The resource ID of the resource to get. </param>
         <summary>
             Gets an object representing a <see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationHcrpAssignmentResource" /> along with the instance operations that can be performed on it but with no data.
-            You can use <see cref="M:Azure.ResourceManager.GuestConfiguration.GuestConfigurationHcrpAssignmentResource.CreateResourceIdentifier(System.String,System.String,System.String,System.String)" /> to create a <see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationHcrpAssignmentResource" /><see cref="T:Azure.Core.ResourceIdentifier" /> from its components.
-            <item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationArmClient.GetGuestConfigurationHcrpAssignmentResource(Azure.Core.ResourceIdentifier)" /> instead.</description></item></summary>
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationArmClient.GetGuestConfigurationHcrpAssignmentResource(Azure.Core.ResourceIdentifier)" /> instead. </description></item></summary>
         <returns> Returns a <see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationHcrpAssignmentResource" /> object. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
@@ -252,9 +344,15 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.1.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.GuestConfiguration.GuestConfigurationHcrpAssignmentCollection</ReturnType>
       </ReturnValue>
@@ -263,15 +361,42 @@
         <Parameter Name="scope" Type="Azure.Core.ResourceIdentifier" />
       </Parameters>
       <Docs>
-        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> instance the method will execute against. </param>
-        <param name="scope"> The scope that the resource will apply against. Expected resource type includes the following: Microsoft.HybridCompute/machines. </param>
-        <summary>
-            Gets a collection of GuestConfigurationHcrpAssignmentResources in the ArmClient.
-            <item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationArmClient.GetGuestConfigurationHcrpAssignments(Azure.Core.ResourceIdentifier)" /> instead.</description></item></summary>
+        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> the method will execute against. </param>
+        <param name="scope"> The scope that the resource will apply against. </param>
+        <summary> Gets a collection of GuestConfigurationHcrpAssignmentResources in the ArmClient. </summary>
         <returns> An object representing collection of GuestConfigurationHcrpAssignmentResources and their operations over a GuestConfigurationHcrpAssignmentResource. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
           <paramref name="client" /> is null. </exception>
+      </Docs>
+    </Member>
+    <Member MemberName="GetGuestConfigurationHcrpAssignments">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.GuestConfiguration.GuestConfigurationHcrpAssignmentCollection GetGuestConfigurationHcrpAssignments (this Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, string machineName);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.GuestConfiguration.GuestConfigurationHcrpAssignmentCollection GetGuestConfigurationHcrpAssignments(class Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, string machineName) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationHcrpAssignments(Azure.ResourceManager.Resources.ResourceGroupResource,System.String)" />
+      <MemberSignature Language="VB.NET" Value="&lt;Extension()&gt;&#xA;Public Function GetGuestConfigurationHcrpAssignments (resourceGroupResource As ResourceGroupResource, machineName As String) As GuestConfigurationHcrpAssignmentCollection" />
+      <MemberSignature Language="F#" Value="static member GetGuestConfigurationHcrpAssignments : Azure.ResourceManager.Resources.ResourceGroupResource * string -&gt; Azure.ResourceManager.GuestConfiguration.GuestConfigurationHcrpAssignmentCollection" Usage="Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationHcrpAssignments (resourceGroupResource, machineName)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.GuestConfiguration.GuestConfigurationHcrpAssignmentCollection</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="resourceGroupResource" Type="Azure.ResourceManager.Resources.ResourceGroupResource" Index="0" FrameworkAlternate="azure-dotnet-preview" RefType="this" />
+        <Parameter Name="machineName" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> the method will execute against. </param>
+        <param name="machineName"> The machineName for the resource. </param>
+        <summary>
+            Gets a collection of GuestConfigurationHcrpAssignments in the <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /><item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationResourceGroupResource.GetGuestConfigurationHcrpAssignments(System.String)" /> instead. </description></item></summary>
+        <returns> An object representing collection of GuestConfigurationHcrpAssignments and their operations over a GuestConfigurationHcrpAssignmentResource. </returns>
+        <remarks>To be added.</remarks>
+        <exception cref="T:System.ArgumentNullException">
+          <paramref name="resourceGroupResource" /> is null. </exception>
       </Docs>
     </Member>
     <Member MemberName="GetGuestConfigurationVmAssignment">
@@ -283,9 +408,15 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.1.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource&gt;</ReturnType>
       </ReturnValue>
@@ -296,19 +427,51 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> instance the method will execute against. </param>
-        <param name="scope"> The scope that the resource will apply against. Expected resource type includes the following: Microsoft.Compute/virtualMachines. </param>
+        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> the method will execute against. </param>
+        <param name="scope"> The scope that the resource will apply against. </param>
         <param name="guestConfigurationAssignmentName"> The guest configuration assignment name. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            Get information about a guest configuration assignment
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachines/{vmName}/providers/Microsoft.GuestConfiguration/guestConfigurationAssignments/{guestConfigurationAssignmentName}</description></item><item><term>Operation Id</term><description>GuestConfigurationAssignments_Get</description></item><item><term>Default Api Version</term><description>2024-04-05</description></item><item><term>Resource</term><description><see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource" /></description></item></list><item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationArmClient.GetGuestConfigurationVmAssignment(Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)" /> instead.</description></item></summary>
+        <summary> Gets a specific GuestConfigurationVmAssignment. </summary>
         <returns>To be added.</returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
           <paramref name="client" /> or <paramref name="guestConfigurationAssignmentName" /> is null. </exception>
         <exception cref="T:System.ArgumentException">
           <paramref name="guestConfigurationAssignmentName" /> is an empty string, and was expected to be non-empty. </exception>
+      </Docs>
+    </Member>
+    <Member MemberName="GetGuestConfigurationVmAssignment">
+      <MemberSignature Language="C#" Value="public static Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource&gt; GetGuestConfigurationVmAssignment (this Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, string vmName, string guestConfigurationAssignmentName, System.Threading.CancellationToken cancellationToken = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.Response`1&lt;class Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource&gt; GetGuestConfigurationVmAssignment(class Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, string vmName, string guestConfigurationAssignmentName, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationVmAssignment(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)" />
+      <MemberSignature Language="VB.NET" Value="&lt;Extension()&gt;&#xA;Public Function GetGuestConfigurationVmAssignment (resourceGroupResource As ResourceGroupResource, vmName As String, guestConfigurationAssignmentName As String, Optional cancellationToken As CancellationToken = Nothing) As Response(Of GuestConfigurationVmAssignmentResource)" />
+      <MemberSignature Language="F#" Value="static member GetGuestConfigurationVmAssignment : Azure.ResourceManager.Resources.ResourceGroupResource * string * string * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource&gt;" Usage="Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationVmAssignment (resourceGroupResource, vmName, guestConfigurationAssignmentName, cancellationToken)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource&gt;</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="resourceGroupResource" Type="Azure.ResourceManager.Resources.ResourceGroupResource" Index="0" FrameworkAlternate="azure-dotnet-preview" RefType="this" />
+        <Parameter Name="vmName" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="guestConfigurationAssignmentName" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> the method will execute against. </param>
+        <param name="vmName"> The vmName for the resource. </param>
+        <param name="guestConfigurationAssignmentName"> The guest configuration assignment name. </param>
+        <param name="cancellationToken"> The cancellation token to use. </param>
+        <summary>
+            Get information about a guest configuration assignment
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationResourceGroupResource.GetGuestConfigurationVmAssignment(System.String,System.String,System.Threading.CancellationToken)" /> instead. </description></item></summary>
+        <returns>To be added.</returns>
+        <remarks>To be added.</remarks>
+        <exception cref="T:System.ArgumentNullException">
+          <paramref name="resourceGroupResource" /> is null. </exception>
       </Docs>
     </Member>
     <Member MemberName="GetGuestConfigurationVmAssignmentAsync">
@@ -320,9 +483,15 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.1.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource&gt;&gt;</ReturnType>
       </ReturnValue>
@@ -333,19 +502,51 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> instance the method will execute against. </param>
-        <param name="scope"> The scope that the resource will apply against. Expected resource type includes the following: Microsoft.Compute/virtualMachines. </param>
+        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> the method will execute against. </param>
+        <param name="scope"> The scope that the resource will apply against. </param>
         <param name="guestConfigurationAssignmentName"> The guest configuration assignment name. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            Get information about a guest configuration assignment
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachines/{vmName}/providers/Microsoft.GuestConfiguration/guestConfigurationAssignments/{guestConfigurationAssignmentName}</description></item><item><term>Operation Id</term><description>GuestConfigurationAssignments_Get</description></item><item><term>Default Api Version</term><description>2024-04-05</description></item><item><term>Resource</term><description><see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource" /></description></item></list><item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationArmClient.GetGuestConfigurationVmAssignmentAsync(Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)" /> instead.</description></item></summary>
+        <summary> Gets a specific GuestConfigurationVmAssignment. </summary>
         <returns>To be added.</returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
           <paramref name="client" /> or <paramref name="guestConfigurationAssignmentName" /> is null. </exception>
         <exception cref="T:System.ArgumentException">
           <paramref name="guestConfigurationAssignmentName" /> is an empty string, and was expected to be non-empty. </exception>
+      </Docs>
+    </Member>
+    <Member MemberName="GetGuestConfigurationVmAssignmentAsync">
+      <MemberSignature Language="C#" Value="public static System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource&gt;&gt; GetGuestConfigurationVmAssignmentAsync (this Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, string vmName, string guestConfigurationAssignmentName, System.Threading.CancellationToken cancellationToken = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class System.Threading.Tasks.Task`1&lt;class Azure.Response`1&lt;class Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource&gt;&gt; GetGuestConfigurationVmAssignmentAsync(class Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, string vmName, string guestConfigurationAssignmentName, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationVmAssignmentAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)" />
+      <MemberSignature Language="VB.NET" Value="&lt;Extension()&gt;&#xA;Public Function GetGuestConfigurationVmAssignmentAsync (resourceGroupResource As ResourceGroupResource, vmName As String, guestConfigurationAssignmentName As String, Optional cancellationToken As CancellationToken = Nothing) As Task(Of Response(Of GuestConfigurationVmAssignmentResource))" />
+      <MemberSignature Language="F#" Value="static member GetGuestConfigurationVmAssignmentAsync : Azure.ResourceManager.Resources.ResourceGroupResource * string * string * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource&gt;&gt;" Usage="Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationVmAssignmentAsync (resourceGroupResource, vmName, guestConfigurationAssignmentName, cancellationToken)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource&gt;&gt;</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="resourceGroupResource" Type="Azure.ResourceManager.Resources.ResourceGroupResource" Index="0" FrameworkAlternate="azure-dotnet-preview" RefType="this" />
+        <Parameter Name="vmName" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="guestConfigurationAssignmentName" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> the method will execute against. </param>
+        <param name="vmName"> The vmName for the resource. </param>
+        <param name="guestConfigurationAssignmentName"> The guest configuration assignment name. </param>
+        <param name="cancellationToken"> The cancellation token to use. </param>
+        <summary>
+            Get information about a guest configuration assignment
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationResourceGroupResource.GetGuestConfigurationVmAssignmentAsync(System.String,System.String,System.Threading.CancellationToken)" /> instead. </description></item></summary>
+        <returns>To be added.</returns>
+        <remarks>To be added.</remarks>
+        <exception cref="T:System.ArgumentNullException">
+          <paramref name="resourceGroupResource" /> is null. </exception>
       </Docs>
     </Member>
     <Member MemberName="GetGuestConfigurationVmAssignmentResource">
@@ -357,8 +558,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.1.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource</ReturnType>
@@ -368,12 +569,11 @@
         <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" />
       </Parameters>
       <Docs>
-        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> instance the method will execute against. </param>
+        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> the method will execute against. </param>
         <param name="id"> The resource ID of the resource to get. </param>
         <summary>
             Gets an object representing a <see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource" /> along with the instance operations that can be performed on it but with no data.
-            You can use <see cref="M:Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource.CreateResourceIdentifier(System.String,System.String,System.String,System.String)" /> to create a <see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource" /><see cref="T:Azure.Core.ResourceIdentifier" /> from its components.
-            <item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationArmClient.GetGuestConfigurationVmAssignmentResource(Azure.Core.ResourceIdentifier)" /> instead.</description></item></summary>
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationArmClient.GetGuestConfigurationVmAssignmentResource(Azure.Core.ResourceIdentifier)" /> instead. </description></item></summary>
         <returns> Returns a <see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource" /> object. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
@@ -389,9 +589,15 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.1.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentCollection</ReturnType>
       </ReturnValue>
@@ -400,15 +606,102 @@
         <Parameter Name="scope" Type="Azure.Core.ResourceIdentifier" />
       </Parameters>
       <Docs>
-        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> instance the method will execute against. </param>
-        <param name="scope"> The scope that the resource will apply against. Expected resource type includes the following: Microsoft.Compute/virtualMachines. </param>
-        <summary>
-            Gets a collection of GuestConfigurationVmAssignmentResources in the ArmClient.
-            <item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationArmClient.GetGuestConfigurationVmAssignments(Azure.Core.ResourceIdentifier)" /> instead.</description></item></summary>
+        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> the method will execute against. </param>
+        <param name="scope"> The scope that the resource will apply against. </param>
+        <summary> Gets a collection of GuestConfigurationVmAssignmentResources in the ArmClient. </summary>
         <returns> An object representing collection of GuestConfigurationVmAssignmentResources and their operations over a GuestConfigurationVmAssignmentResource. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
           <paramref name="client" /> is null. </exception>
+      </Docs>
+    </Member>
+    <Member MemberName="GetGuestConfigurationVmAssignments">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentCollection GetGuestConfigurationVmAssignments (this Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, string vmName);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentCollection GetGuestConfigurationVmAssignments(class Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, string vmName) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationVmAssignments(Azure.ResourceManager.Resources.ResourceGroupResource,System.String)" />
+      <MemberSignature Language="VB.NET" Value="&lt;Extension()&gt;&#xA;Public Function GetGuestConfigurationVmAssignments (resourceGroupResource As ResourceGroupResource, vmName As String) As GuestConfigurationVmAssignmentCollection" />
+      <MemberSignature Language="F#" Value="static member GetGuestConfigurationVmAssignments : Azure.ResourceManager.Resources.ResourceGroupResource * string -&gt; Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentCollection" Usage="Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationVmAssignments (resourceGroupResource, vmName)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentCollection</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="resourceGroupResource" Type="Azure.ResourceManager.Resources.ResourceGroupResource" Index="0" FrameworkAlternate="azure-dotnet-preview" RefType="this" />
+        <Parameter Name="vmName" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> the method will execute against. </param>
+        <param name="vmName"> The vmName for the resource. </param>
+        <summary>
+            Gets a collection of GuestConfigurationVmAssignments in the <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /><item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationResourceGroupResource.GetGuestConfigurationVmAssignments(System.String)" /> instead. </description></item></summary>
+        <returns> An object representing collection of GuestConfigurationVmAssignments and their operations over a GuestConfigurationVmAssignmentResource. </returns>
+        <remarks>To be added.</remarks>
+        <exception cref="T:System.ArgumentNullException">
+          <paramref name="resourceGroupResource" /> is null. </exception>
+      </Docs>
+    </Member>
+    <Member MemberName="GetGuestConfigurationVmAssignments">
+      <MemberSignature Language="C#" Value="public static Azure.Pageable&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource&gt; GetGuestConfigurationVmAssignments (this Azure.ResourceManager.Resources.SubscriptionResource subscriptionResource, System.Threading.CancellationToken cancellationToken = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.Pageable`1&lt;class Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource&gt; GetGuestConfigurationVmAssignments(class Azure.ResourceManager.Resources.SubscriptionResource subscriptionResource, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationVmAssignments(Azure.ResourceManager.Resources.SubscriptionResource,System.Threading.CancellationToken)" />
+      <MemberSignature Language="VB.NET" Value="&lt;Extension()&gt;&#xA;Public Function GetGuestConfigurationVmAssignments (subscriptionResource As SubscriptionResource, Optional cancellationToken As CancellationToken = Nothing) As Pageable(Of GuestConfigurationVmAssignmentResource)" />
+      <MemberSignature Language="F#" Value="static member GetGuestConfigurationVmAssignments : Azure.ResourceManager.Resources.SubscriptionResource * System.Threading.CancellationToken -&gt; Azure.Pageable&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource&gt;" Usage="Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationVmAssignments (subscriptionResource, cancellationToken)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.Pageable&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource&gt;</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="subscriptionResource" Type="Azure.ResourceManager.Resources.SubscriptionResource" Index="0" FrameworkAlternate="azure-dotnet-preview" RefType="this" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="subscriptionResource"> The <see cref="T:Azure.ResourceManager.Resources.SubscriptionResource" /> the method will execute against. </param>
+        <param name="cancellationToken"> The cancellation token to use. </param>
+        <summary>
+            List all guest configuration assignments for a subscription.
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationSubscriptionResource.GetGuestConfigurationVmAssignments(System.Threading.CancellationToken)" /> instead. </description></item></summary>
+        <returns> A collection of <see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource" /> that may take multiple service requests to iterate over. </returns>
+        <remarks>To be added.</remarks>
+        <exception cref="T:System.ArgumentNullException">
+          <paramref name="subscriptionResource" /> is null. </exception>
+      </Docs>
+    </Member>
+    <Member MemberName="GetGuestConfigurationVmAssignmentsAsync">
+      <MemberSignature Language="C#" Value="public static Azure.AsyncPageable&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource&gt; GetGuestConfigurationVmAssignmentsAsync (this Azure.ResourceManager.Resources.SubscriptionResource subscriptionResource, System.Threading.CancellationToken cancellationToken = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AsyncPageable`1&lt;class Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource&gt; GetGuestConfigurationVmAssignmentsAsync(class Azure.ResourceManager.Resources.SubscriptionResource subscriptionResource, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationVmAssignmentsAsync(Azure.ResourceManager.Resources.SubscriptionResource,System.Threading.CancellationToken)" />
+      <MemberSignature Language="VB.NET" Value="&lt;Extension()&gt;&#xA;Public Function GetGuestConfigurationVmAssignmentsAsync (subscriptionResource As SubscriptionResource, Optional cancellationToken As CancellationToken = Nothing) As AsyncPageable(Of GuestConfigurationVmAssignmentResource)" />
+      <MemberSignature Language="F#" Value="static member GetGuestConfigurationVmAssignmentsAsync : Azure.ResourceManager.Resources.SubscriptionResource * System.Threading.CancellationToken -&gt; Azure.AsyncPageable&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource&gt;" Usage="Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationVmAssignmentsAsync (subscriptionResource, cancellationToken)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.AsyncPageable&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource&gt;</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="subscriptionResource" Type="Azure.ResourceManager.Resources.SubscriptionResource" Index="0" FrameworkAlternate="azure-dotnet-preview" RefType="this" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="subscriptionResource"> The <see cref="T:Azure.ResourceManager.Resources.SubscriptionResource" /> the method will execute against. </param>
+        <param name="cancellationToken"> The cancellation token to use. </param>
+        <summary>
+            List all guest configuration assignments for a subscription.
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationSubscriptionResource.GetGuestConfigurationVmAssignmentsAsync(System.Threading.CancellationToken)" /> instead. </description></item></summary>
+        <returns> A collection of <see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource" /> that may take multiple service requests to iterate over. </returns>
+        <remarks>To be added.</remarks>
+        <exception cref="T:System.ArgumentNullException">
+          <paramref name="subscriptionResource" /> is null. </exception>
       </Docs>
     </Member>
     <Member MemberName="GetGuestConfigurationVmssAssignment">
@@ -420,9 +713,15 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.1.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmssAssignmentResource&gt;</ReturnType>
       </ReturnValue>
@@ -433,19 +732,51 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> instance the method will execute against. </param>
-        <param name="scope"> The scope that the resource will apply against. Expected resource type includes the following: Microsoft.Compute/virtualMachineScaleSets. </param>
+        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> the method will execute against. </param>
+        <param name="scope"> The scope that the resource will apply against. </param>
         <param name="name"> The guest configuration assignment name. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            Get information about a guest configuration assignment for VMSS
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{vmssName}/providers/Microsoft.GuestConfiguration/guestConfigurationAssignments/{name}</description></item><item><term>Operation Id</term><description>GuestConfigurationAssignmentsVMSS_Get</description></item><item><term>Default Api Version</term><description>2024-04-05</description></item><item><term>Resource</term><description><see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmssAssignmentResource" /></description></item></list><item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationArmClient.GetGuestConfigurationVmssAssignment(Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)" /> instead.</description></item></summary>
+        <summary> Gets a specific GuestConfigurationVmssAssignment. </summary>
         <returns>To be added.</returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
           <paramref name="client" /> or <paramref name="name" /> is null. </exception>
         <exception cref="T:System.ArgumentException">
           <paramref name="name" /> is an empty string, and was expected to be non-empty. </exception>
+      </Docs>
+    </Member>
+    <Member MemberName="GetGuestConfigurationVmssAssignment">
+      <MemberSignature Language="C#" Value="public static Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmssAssignmentResource&gt; GetGuestConfigurationVmssAssignment (this Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, string vmssName, string name, System.Threading.CancellationToken cancellationToken = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.Response`1&lt;class Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmssAssignmentResource&gt; GetGuestConfigurationVmssAssignment(class Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, string vmssName, string name, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationVmssAssignment(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)" />
+      <MemberSignature Language="VB.NET" Value="&lt;Extension()&gt;&#xA;Public Function GetGuestConfigurationVmssAssignment (resourceGroupResource As ResourceGroupResource, vmssName As String, name As String, Optional cancellationToken As CancellationToken = Nothing) As Response(Of GuestConfigurationVmssAssignmentResource)" />
+      <MemberSignature Language="F#" Value="static member GetGuestConfigurationVmssAssignment : Azure.ResourceManager.Resources.ResourceGroupResource * string * string * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmssAssignmentResource&gt;" Usage="Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationVmssAssignment (resourceGroupResource, vmssName, name, cancellationToken)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmssAssignmentResource&gt;</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="resourceGroupResource" Type="Azure.ResourceManager.Resources.ResourceGroupResource" Index="0" FrameworkAlternate="azure-dotnet-preview" RefType="this" />
+        <Parameter Name="vmssName" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="name" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> the method will execute against. </param>
+        <param name="vmssName"> The vmssName for the resource. </param>
+        <param name="name"> The guest configuration assignment name. </param>
+        <param name="cancellationToken"> The cancellation token to use. </param>
+        <summary>
+            Get information about a guest configuration assignment for VMSS
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationResourceGroupResource.GetGuestConfigurationVmssAssignment(System.String,System.String,System.Threading.CancellationToken)" /> instead. </description></item></summary>
+        <returns>To be added.</returns>
+        <remarks>To be added.</remarks>
+        <exception cref="T:System.ArgumentNullException">
+          <paramref name="resourceGroupResource" /> is null. </exception>
       </Docs>
     </Member>
     <Member MemberName="GetGuestConfigurationVmssAssignmentAsync">
@@ -457,9 +788,15 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.1.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmssAssignmentResource&gt;&gt;</ReturnType>
       </ReturnValue>
@@ -470,19 +807,51 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> instance the method will execute against. </param>
-        <param name="scope"> The scope that the resource will apply against. Expected resource type includes the following: Microsoft.Compute/virtualMachineScaleSets. </param>
+        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> the method will execute against. </param>
+        <param name="scope"> The scope that the resource will apply against. </param>
         <param name="name"> The guest configuration assignment name. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            Get information about a guest configuration assignment for VMSS
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{vmssName}/providers/Microsoft.GuestConfiguration/guestConfigurationAssignments/{name}</description></item><item><term>Operation Id</term><description>GuestConfigurationAssignmentsVMSS_Get</description></item><item><term>Default Api Version</term><description>2024-04-05</description></item><item><term>Resource</term><description><see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmssAssignmentResource" /></description></item></list><item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationArmClient.GetGuestConfigurationVmssAssignmentAsync(Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)" /> instead.</description></item></summary>
+        <summary> Gets a specific GuestConfigurationVmssAssignment. </summary>
         <returns>To be added.</returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
           <paramref name="client" /> or <paramref name="name" /> is null. </exception>
         <exception cref="T:System.ArgumentException">
           <paramref name="name" /> is an empty string, and was expected to be non-empty. </exception>
+      </Docs>
+    </Member>
+    <Member MemberName="GetGuestConfigurationVmssAssignmentAsync">
+      <MemberSignature Language="C#" Value="public static System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmssAssignmentResource&gt;&gt; GetGuestConfigurationVmssAssignmentAsync (this Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, string vmssName, string name, System.Threading.CancellationToken cancellationToken = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class System.Threading.Tasks.Task`1&lt;class Azure.Response`1&lt;class Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmssAssignmentResource&gt;&gt; GetGuestConfigurationVmssAssignmentAsync(class Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, string vmssName, string name, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationVmssAssignmentAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)" />
+      <MemberSignature Language="VB.NET" Value="&lt;Extension()&gt;&#xA;Public Function GetGuestConfigurationVmssAssignmentAsync (resourceGroupResource As ResourceGroupResource, vmssName As String, name As String, Optional cancellationToken As CancellationToken = Nothing) As Task(Of Response(Of GuestConfigurationVmssAssignmentResource))" />
+      <MemberSignature Language="F#" Value="static member GetGuestConfigurationVmssAssignmentAsync : Azure.ResourceManager.Resources.ResourceGroupResource * string * string * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmssAssignmentResource&gt;&gt;" Usage="Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationVmssAssignmentAsync (resourceGroupResource, vmssName, name, cancellationToken)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmssAssignmentResource&gt;&gt;</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="resourceGroupResource" Type="Azure.ResourceManager.Resources.ResourceGroupResource" Index="0" FrameworkAlternate="azure-dotnet-preview" RefType="this" />
+        <Parameter Name="vmssName" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="name" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> the method will execute against. </param>
+        <param name="vmssName"> The vmssName for the resource. </param>
+        <param name="name"> The guest configuration assignment name. </param>
+        <param name="cancellationToken"> The cancellation token to use. </param>
+        <summary>
+            Get information about a guest configuration assignment for VMSS
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationResourceGroupResource.GetGuestConfigurationVmssAssignmentAsync(System.String,System.String,System.Threading.CancellationToken)" /> instead. </description></item></summary>
+        <returns>To be added.</returns>
+        <remarks>To be added.</remarks>
+        <exception cref="T:System.ArgumentNullException">
+          <paramref name="resourceGroupResource" /> is null. </exception>
       </Docs>
     </Member>
     <Member MemberName="GetGuestConfigurationVmssAssignmentResource">
@@ -494,8 +863,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.1.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmssAssignmentResource</ReturnType>
@@ -505,12 +874,11 @@
         <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" />
       </Parameters>
       <Docs>
-        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> instance the method will execute against. </param>
+        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> the method will execute against. </param>
         <param name="id"> The resource ID of the resource to get. </param>
         <summary>
             Gets an object representing a <see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmssAssignmentResource" /> along with the instance operations that can be performed on it but with no data.
-            You can use <see cref="M:Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmssAssignmentResource.CreateResourceIdentifier(System.String,System.String,System.String,System.String)" /> to create a <see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmssAssignmentResource" /><see cref="T:Azure.Core.ResourceIdentifier" /> from its components.
-            <item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationArmClient.GetGuestConfigurationVmssAssignmentResource(Azure.Core.ResourceIdentifier)" /> instead.</description></item></summary>
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationArmClient.GetGuestConfigurationVmssAssignmentResource(Azure.Core.ResourceIdentifier)" /> instead. </description></item></summary>
         <returns> Returns a <see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmssAssignmentResource" /> object. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
@@ -526,9 +894,15 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.1.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmssAssignmentCollection</ReturnType>
       </ReturnValue>
@@ -537,15 +911,42 @@
         <Parameter Name="scope" Type="Azure.Core.ResourceIdentifier" />
       </Parameters>
       <Docs>
-        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> instance the method will execute against. </param>
-        <param name="scope"> The scope that the resource will apply against. Expected resource type includes the following: Microsoft.Compute/virtualMachineScaleSets. </param>
-        <summary>
-            Gets a collection of GuestConfigurationVmssAssignmentResources in the ArmClient.
-            <item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationArmClient.GetGuestConfigurationVmssAssignments(Azure.Core.ResourceIdentifier)" /> instead.</description></item></summary>
+        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> the method will execute against. </param>
+        <param name="scope"> The scope that the resource will apply against. </param>
+        <summary> Gets a collection of GuestConfigurationVmssAssignmentResources in the ArmClient. </summary>
         <returns> An object representing collection of GuestConfigurationVmssAssignmentResources and their operations over a GuestConfigurationVmssAssignmentResource. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
           <paramref name="client" /> is null. </exception>
+      </Docs>
+    </Member>
+    <Member MemberName="GetGuestConfigurationVmssAssignments">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmssAssignmentCollection GetGuestConfigurationVmssAssignments (this Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, string vmssName);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmssAssignmentCollection GetGuestConfigurationVmssAssignments(class Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, string vmssName) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationVmssAssignments(Azure.ResourceManager.Resources.ResourceGroupResource,System.String)" />
+      <MemberSignature Language="VB.NET" Value="&lt;Extension()&gt;&#xA;Public Function GetGuestConfigurationVmssAssignments (resourceGroupResource As ResourceGroupResource, vmssName As String) As GuestConfigurationVmssAssignmentCollection" />
+      <MemberSignature Language="F#" Value="static member GetGuestConfigurationVmssAssignments : Azure.ResourceManager.Resources.ResourceGroupResource * string -&gt; Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmssAssignmentCollection" Usage="Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationVmssAssignments (resourceGroupResource, vmssName)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmssAssignmentCollection</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="resourceGroupResource" Type="Azure.ResourceManager.Resources.ResourceGroupResource" Index="0" FrameworkAlternate="azure-dotnet-preview" RefType="this" />
+        <Parameter Name="vmssName" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> the method will execute against. </param>
+        <param name="vmssName"> The vmssName for the resource. </param>
+        <summary>
+            Gets a collection of GuestConfigurationVmssAssignments in the <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /><item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationResourceGroupResource.GetGuestConfigurationVmssAssignments(System.String)" /> instead. </description></item></summary>
+        <returns> An object representing collection of GuestConfigurationVmssAssignments and their operations over a GuestConfigurationVmssAssignmentResource. </returns>
+        <remarks>To be added.</remarks>
+        <exception cref="T:System.ArgumentNullException">
+          <paramref name="resourceGroupResource" /> is null. </exception>
       </Docs>
     </Member>
     <Member MemberName="GetGuestConfigurationVMwarevSphereAssignment">
@@ -558,30 +959,69 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
         <AssemblyVersion>1.2.1.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVMwarevSphereAssignmentResource&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="client" Type="Azure.ResourceManager.ArmClient" Index="0" FrameworkAlternate="azure-dotnet" RefType="this" />
-        <Parameter Name="scope" Type="Azure.Core.ResourceIdentifier" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="guestConfigurationAssignmentName" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="3" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="client" Type="Azure.ResourceManager.ArmClient" RefType="this" />
+        <Parameter Name="scope" Type="Azure.Core.ResourceIdentifier" />
+        <Parameter Name="guestConfigurationAssignmentName" Type="System.String" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> instance the method will execute against. </param>
-        <param name="scope"> The scope that the resource will apply against. Expected resource type includes the following: Microsoft.ConnectedVMwarevSphere/virtualmachines. </param>
+        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> the method will execute against. </param>
+        <param name="scope"> The scope that the resource will apply against. </param>
         <param name="guestConfigurationAssignmentName"> The guest configuration assignment name. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            Get information about a guest configuration assignment
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ConnectedVMwarevSphere/virtualmachines/{vmName}/providers/Microsoft.GuestConfiguration/guestConfigurationAssignments/{guestConfigurationAssignmentName}</description></item><item><term>Operation Id</term><description>GuestConfigurationConnectedVMwarevSphereAssignments_Get</description></item><item><term>Default Api Version</term><description>2024-04-05</description></item><item><term>Resource</term><description><see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationVMwarevSphereAssignmentResource" /></description></item></list><item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationArmClient.GetGuestConfigurationVMwarevSphereAssignment(Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)" /> instead.</description></item></summary>
+        <summary> Gets a specific GuestConfigurationVMwarevSphereAssignment. </summary>
         <returns>To be added.</returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
           <paramref name="client" /> or <paramref name="guestConfigurationAssignmentName" /> is null. </exception>
         <exception cref="T:System.ArgumentException">
           <paramref name="guestConfigurationAssignmentName" /> is an empty string, and was expected to be non-empty. </exception>
+      </Docs>
+    </Member>
+    <Member MemberName="GetGuestConfigurationVMwarevSphereAssignment">
+      <MemberSignature Language="C#" Value="public static Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVMwarevSphereAssignmentResource&gt; GetGuestConfigurationVMwarevSphereAssignment (this Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, string vmName, string guestConfigurationAssignmentName, System.Threading.CancellationToken cancellationToken = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.Response`1&lt;class Azure.ResourceManager.GuestConfiguration.GuestConfigurationVMwarevSphereAssignmentResource&gt; GetGuestConfigurationVMwarevSphereAssignment(class Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, string vmName, string guestConfigurationAssignmentName, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationVMwarevSphereAssignment(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)" />
+      <MemberSignature Language="VB.NET" Value="&lt;Extension()&gt;&#xA;Public Function GetGuestConfigurationVMwarevSphereAssignment (resourceGroupResource As ResourceGroupResource, vmName As String, guestConfigurationAssignmentName As String, Optional cancellationToken As CancellationToken = Nothing) As Response(Of GuestConfigurationVMwarevSphereAssignmentResource)" />
+      <MemberSignature Language="F#" Value="static member GetGuestConfigurationVMwarevSphereAssignment : Azure.ResourceManager.Resources.ResourceGroupResource * string * string * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVMwarevSphereAssignmentResource&gt;" Usage="Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationVMwarevSphereAssignment (resourceGroupResource, vmName, guestConfigurationAssignmentName, cancellationToken)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVMwarevSphereAssignmentResource&gt;</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="resourceGroupResource" Type="Azure.ResourceManager.Resources.ResourceGroupResource" Index="0" FrameworkAlternate="azure-dotnet-preview" RefType="this" />
+        <Parameter Name="vmName" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="guestConfigurationAssignmentName" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> the method will execute against. </param>
+        <param name="vmName"> The vmName for the resource. </param>
+        <param name="guestConfigurationAssignmentName"> The guest configuration assignment name. </param>
+        <param name="cancellationToken"> The cancellation token to use. </param>
+        <summary>
+            Get information about a guest configuration assignment
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationResourceGroupResource.GetGuestConfigurationVMwarevSphereAssignment(System.String,System.String,System.Threading.CancellationToken)" /> instead. </description></item></summary>
+        <returns>To be added.</returns>
+        <remarks>To be added.</remarks>
+        <exception cref="T:System.ArgumentNullException">
+          <paramref name="resourceGroupResource" /> is null. </exception>
       </Docs>
     </Member>
     <Member MemberName="GetGuestConfigurationVMwarevSphereAssignmentAsync">
@@ -594,30 +1034,69 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
         <AssemblyVersion>1.2.1.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVMwarevSphereAssignmentResource&gt;&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="client" Type="Azure.ResourceManager.ArmClient" Index="0" FrameworkAlternate="azure-dotnet" RefType="this" />
-        <Parameter Name="scope" Type="Azure.Core.ResourceIdentifier" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="guestConfigurationAssignmentName" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="3" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="client" Type="Azure.ResourceManager.ArmClient" RefType="this" />
+        <Parameter Name="scope" Type="Azure.Core.ResourceIdentifier" />
+        <Parameter Name="guestConfigurationAssignmentName" Type="System.String" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> instance the method will execute against. </param>
-        <param name="scope"> The scope that the resource will apply against. Expected resource type includes the following: Microsoft.ConnectedVMwarevSphere/virtualmachines. </param>
+        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> the method will execute against. </param>
+        <param name="scope"> The scope that the resource will apply against. </param>
         <param name="guestConfigurationAssignmentName"> The guest configuration assignment name. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            Get information about a guest configuration assignment
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ConnectedVMwarevSphere/virtualmachines/{vmName}/providers/Microsoft.GuestConfiguration/guestConfigurationAssignments/{guestConfigurationAssignmentName}</description></item><item><term>Operation Id</term><description>GuestConfigurationConnectedVMwarevSphereAssignments_Get</description></item><item><term>Default Api Version</term><description>2024-04-05</description></item><item><term>Resource</term><description><see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationVMwarevSphereAssignmentResource" /></description></item></list><item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationArmClient.GetGuestConfigurationVMwarevSphereAssignmentAsync(Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)" /> instead.</description></item></summary>
+        <summary> Gets a specific GuestConfigurationVMwarevSphereAssignment. </summary>
         <returns>To be added.</returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
           <paramref name="client" /> or <paramref name="guestConfigurationAssignmentName" /> is null. </exception>
         <exception cref="T:System.ArgumentException">
           <paramref name="guestConfigurationAssignmentName" /> is an empty string, and was expected to be non-empty. </exception>
+      </Docs>
+    </Member>
+    <Member MemberName="GetGuestConfigurationVMwarevSphereAssignmentAsync">
+      <MemberSignature Language="C#" Value="public static System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVMwarevSphereAssignmentResource&gt;&gt; GetGuestConfigurationVMwarevSphereAssignmentAsync (this Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, string vmName, string guestConfigurationAssignmentName, System.Threading.CancellationToken cancellationToken = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class System.Threading.Tasks.Task`1&lt;class Azure.Response`1&lt;class Azure.ResourceManager.GuestConfiguration.GuestConfigurationVMwarevSphereAssignmentResource&gt;&gt; GetGuestConfigurationVMwarevSphereAssignmentAsync(class Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, string vmName, string guestConfigurationAssignmentName, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationVMwarevSphereAssignmentAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)" />
+      <MemberSignature Language="VB.NET" Value="&lt;Extension()&gt;&#xA;Public Function GetGuestConfigurationVMwarevSphereAssignmentAsync (resourceGroupResource As ResourceGroupResource, vmName As String, guestConfigurationAssignmentName As String, Optional cancellationToken As CancellationToken = Nothing) As Task(Of Response(Of GuestConfigurationVMwarevSphereAssignmentResource))" />
+      <MemberSignature Language="F#" Value="static member GetGuestConfigurationVMwarevSphereAssignmentAsync : Azure.ResourceManager.Resources.ResourceGroupResource * string * string * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVMwarevSphereAssignmentResource&gt;&gt;" Usage="Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationVMwarevSphereAssignmentAsync (resourceGroupResource, vmName, guestConfigurationAssignmentName, cancellationToken)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVMwarevSphereAssignmentResource&gt;&gt;</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="resourceGroupResource" Type="Azure.ResourceManager.Resources.ResourceGroupResource" Index="0" FrameworkAlternate="azure-dotnet-preview" RefType="this" />
+        <Parameter Name="vmName" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="guestConfigurationAssignmentName" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> the method will execute against. </param>
+        <param name="vmName"> The vmName for the resource. </param>
+        <param name="guestConfigurationAssignmentName"> The guest configuration assignment name. </param>
+        <param name="cancellationToken"> The cancellation token to use. </param>
+        <summary>
+            Get information about a guest configuration assignment
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationResourceGroupResource.GetGuestConfigurationVMwarevSphereAssignmentAsync(System.String,System.String,System.Threading.CancellationToken)" /> instead. </description></item></summary>
+        <returns>To be added.</returns>
+        <remarks>To be added.</remarks>
+        <exception cref="T:System.ArgumentNullException">
+          <paramref name="resourceGroupResource" /> is null. </exception>
       </Docs>
     </Member>
     <Member MemberName="GetGuestConfigurationVMwarevSphereAssignmentResource">
@@ -630,21 +1109,21 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
         <AssemblyVersion>1.2.1.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.GuestConfiguration.GuestConfigurationVMwarevSphereAssignmentResource</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="client" Type="Azure.ResourceManager.ArmClient" Index="0" FrameworkAlternate="azure-dotnet" RefType="this" />
-        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="client" Type="Azure.ResourceManager.ArmClient" RefType="this" />
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" />
       </Parameters>
       <Docs>
-        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> instance the method will execute against. </param>
+        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> the method will execute against. </param>
         <param name="id"> The resource ID of the resource to get. </param>
         <summary>
             Gets an object representing a <see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationVMwarevSphereAssignmentResource" /> along with the instance operations that can be performed on it but with no data.
-            You can use <see cref="M:Azure.ResourceManager.GuestConfiguration.GuestConfigurationVMwarevSphereAssignmentResource.CreateResourceIdentifier(System.String,System.String,System.String,System.String)" /> to create a <see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationVMwarevSphereAssignmentResource" /><see cref="T:Azure.Core.ResourceIdentifier" /> from its components.
-            <item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationArmClient.GetGuestConfigurationVMwarevSphereAssignmentResource(Azure.Core.ResourceIdentifier)" /> instead.</description></item></summary>
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationArmClient.GetGuestConfigurationVMwarevSphereAssignmentResource(Azure.Core.ResourceIdentifier)" /> instead. </description></item></summary>
         <returns> Returns a <see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationVMwarevSphereAssignmentResource" /> object. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
@@ -661,24 +1140,118 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
         <AssemblyVersion>1.2.1.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.GuestConfiguration.GuestConfigurationVMwarevSphereAssignmentCollection</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="client" Type="Azure.ResourceManager.ArmClient" RefType="this" />
+        <Parameter Name="scope" Type="Azure.Core.ResourceIdentifier" />
+      </Parameters>
+      <Docs>
+        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> the method will execute against. </param>
+        <param name="scope"> The scope that the resource will apply against. </param>
+        <summary> Gets a collection of GuestConfigurationVMwarevSphereAssignmentResources in the ArmClient. </summary>
+        <returns> An object representing collection of GuestConfigurationVMwarevSphereAssignmentResources and their operations over a GuestConfigurationVMwarevSphereAssignmentResource. </returns>
+        <remarks>To be added.</remarks>
+        <exception cref="T:System.ArgumentNullException">
+          <paramref name="client" /> is null. </exception>
+      </Docs>
+    </Member>
+    <Member MemberName="GetGuestConfigurationVMwarevSphereAssignments">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.GuestConfiguration.GuestConfigurationVMwarevSphereAssignmentCollection GetGuestConfigurationVMwarevSphereAssignments (this Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, string vmName);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.GuestConfiguration.GuestConfigurationVMwarevSphereAssignmentCollection GetGuestConfigurationVMwarevSphereAssignments(class Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, string vmName) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationVMwarevSphereAssignments(Azure.ResourceManager.Resources.ResourceGroupResource,System.String)" />
+      <MemberSignature Language="VB.NET" Value="&lt;Extension()&gt;&#xA;Public Function GetGuestConfigurationVMwarevSphereAssignments (resourceGroupResource As ResourceGroupResource, vmName As String) As GuestConfigurationVMwarevSphereAssignmentCollection" />
+      <MemberSignature Language="F#" Value="static member GetGuestConfigurationVMwarevSphereAssignments : Azure.ResourceManager.Resources.ResourceGroupResource * string -&gt; Azure.ResourceManager.GuestConfiguration.GuestConfigurationVMwarevSphereAssignmentCollection" Usage="Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationVMwarevSphereAssignments (resourceGroupResource, vmName)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.GuestConfiguration.GuestConfigurationVMwarevSphereAssignmentCollection</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="client" Type="Azure.ResourceManager.ArmClient" Index="0" FrameworkAlternate="azure-dotnet" RefType="this" />
-        <Parameter Name="scope" Type="Azure.Core.ResourceIdentifier" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="resourceGroupResource" Type="Azure.ResourceManager.Resources.ResourceGroupResource" Index="0" FrameworkAlternate="azure-dotnet-preview" RefType="this" />
+        <Parameter Name="vmName" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
       </Parameters>
       <Docs>
-        <param name="client"> The <see cref="T:Azure.ResourceManager.ArmClient" /> instance the method will execute against. </param>
-        <param name="scope"> The scope that the resource will apply against. Expected resource type includes the following: Microsoft.ConnectedVMwarevSphere/virtualmachines. </param>
+        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> the method will execute against. </param>
+        <param name="vmName"> The vmName for the resource. </param>
         <summary>
-            Gets a collection of GuestConfigurationVMwarevSphereAssignmentResources in the ArmClient.
-            <item><term>Mocking</term><description>To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationArmClient.GetGuestConfigurationVMwarevSphereAssignments(Azure.Core.ResourceIdentifier)" /> instead.</description></item></summary>
-        <returns> An object representing collection of GuestConfigurationVMwarevSphereAssignmentResources and their operations over a GuestConfigurationVMwarevSphereAssignmentResource. </returns>
+            Gets a collection of GuestConfigurationVMwarevSphereAssignments in the <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /><item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationResourceGroupResource.GetGuestConfigurationVMwarevSphereAssignments(System.String)" /> instead. </description></item></summary>
+        <returns> An object representing collection of GuestConfigurationVMwarevSphereAssignments and their operations over a GuestConfigurationVMwarevSphereAssignmentResource. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
-          <paramref name="client" /> is null. </exception>
+          <paramref name="resourceGroupResource" /> is null. </exception>
+      </Docs>
+    </Member>
+    <Member MemberName="RGList">
+      <MemberSignature Language="C#" Value="public static Azure.Pageable&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource&gt; RGList (this Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, System.Threading.CancellationToken cancellationToken = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.Pageable`1&lt;class Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource&gt; RGList(class Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.RGList(Azure.ResourceManager.Resources.ResourceGroupResource,System.Threading.CancellationToken)" />
+      <MemberSignature Language="VB.NET" Value="&lt;Extension()&gt;&#xA;Public Function RGList (resourceGroupResource As ResourceGroupResource, Optional cancellationToken As CancellationToken = Nothing) As Pageable(Of GuestConfigurationVmAssignmentResource)" />
+      <MemberSignature Language="F#" Value="static member RGList : Azure.ResourceManager.Resources.ResourceGroupResource * System.Threading.CancellationToken -&gt; Azure.Pageable&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource&gt;" Usage="Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.RGList (resourceGroupResource, cancellationToken)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.Pageable&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource&gt;</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="resourceGroupResource" Type="Azure.ResourceManager.Resources.ResourceGroupResource" Index="0" FrameworkAlternate="azure-dotnet-preview" RefType="this" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> the method will execute against. </param>
+        <param name="cancellationToken"> The cancellation token to use. </param>
+        <summary>
+            List all guest configuration assignments for a resource group.
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationResourceGroupResource.RGList(System.Threading.CancellationToken)" /> instead. </description></item></summary>
+        <returns> A collection of <see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource" /> that may take multiple service requests to iterate over. </returns>
+        <remarks>To be added.</remarks>
+        <exception cref="T:System.ArgumentNullException">
+          <paramref name="resourceGroupResource" /> is null. </exception>
+      </Docs>
+    </Member>
+    <Member MemberName="RGListAsync">
+      <MemberSignature Language="C#" Value="public static Azure.AsyncPageable&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource&gt; RGListAsync (this Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, System.Threading.CancellationToken cancellationToken = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AsyncPageable`1&lt;class Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource&gt; RGListAsync(class Azure.ResourceManager.Resources.ResourceGroupResource resourceGroupResource, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.RGListAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.Threading.CancellationToken)" />
+      <MemberSignature Language="VB.NET" Value="&lt;Extension()&gt;&#xA;Public Function RGListAsync (resourceGroupResource As ResourceGroupResource, Optional cancellationToken As CancellationToken = Nothing) As AsyncPageable(Of GuestConfigurationVmAssignmentResource)" />
+      <MemberSignature Language="F#" Value="static member RGListAsync : Azure.ResourceManager.Resources.ResourceGroupResource * System.Threading.CancellationToken -&gt; Azure.AsyncPageable&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource&gt;" Usage="Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.RGListAsync (resourceGroupResource, cancellationToken)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.GuestConfiguration</AssemblyName>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.AsyncPageable&lt;Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource&gt;</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="resourceGroupResource" Type="Azure.ResourceManager.Resources.ResourceGroupResource" Index="0" FrameworkAlternate="azure-dotnet-preview" RefType="this" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="resourceGroupResource"> The <see cref="T:Azure.ResourceManager.Resources.ResourceGroupResource" /> the method will execute against. </param>
+        <param name="cancellationToken"> The cancellation token to use. </param>
+        <summary>
+            List all guest configuration assignments for a resource group.
+            <item><term> Mocking. </term><description> To mock this method, please mock <see cref="M:Azure.ResourceManager.GuestConfiguration.Mocking.MockableGuestConfigurationResourceGroupResource.RGListAsync(System.Threading.CancellationToken)" /> instead. </description></item></summary>
+        <returns> A collection of <see cref="T:Azure.ResourceManager.GuestConfiguration.GuestConfigurationVmAssignmentResource" /> that may take multiple service requests to iterate over. </returns>
+        <remarks>To be added.</remarks>
+        <exception cref="T:System.ArgumentNullException">
+          <paramref name="resourceGroupResource" /> is null. </exception>
       </Docs>
     </Member>
   </Members>

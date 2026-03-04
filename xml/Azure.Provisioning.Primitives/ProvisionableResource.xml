@@ -57,18 +57,18 @@
       </Docs>
     </Member>
     <Member MemberName="BicepMetadata">
-      <MemberSignature Language="C#" Value="public Azure.Provisioning.Primitives.BicepMetadata BicepMetadata { get; }" />
-      <MemberSignature Language="ILAsm" Value=".property instance class Azure.Provisioning.Primitives.BicepMetadata BicepMetadata" />
+      <MemberSignature Language="C#" Value="public Azure.Provisioning.Primitives.ResourceBicepMetadata BicepMetadata { get; }" />
+      <MemberSignature Language="ILAsm" Value=".property instance class Azure.Provisioning.Primitives.ResourceBicepMetadata BicepMetadata" />
       <MemberSignature Language="DocId" Value="P:Azure.Provisioning.Primitives.ProvisionableResource.BicepMetadata" />
-      <MemberSignature Language="VB.NET" Value="Public ReadOnly Property BicepMetadata As BicepMetadata" />
-      <MemberSignature Language="F#" Value="member this.BicepMetadata : Azure.Provisioning.Primitives.BicepMetadata" Usage="Azure.Provisioning.Primitives.ProvisionableResource.BicepMetadata" />
+      <MemberSignature Language="VB.NET" Value="Public ReadOnly Property BicepMetadata As ResourceBicepMetadata" />
+      <MemberSignature Language="F#" Value="member this.BicepMetadata : Azure.Provisioning.Primitives.ResourceBicepMetadata" Usage="Azure.Provisioning.Primitives.ProvisionableResource.BicepMetadata" />
       <MemberType>Property</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning</AssemblyName>
         <AssemblyVersion>1.5.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
-        <ReturnType>Azure.Provisioning.Primitives.BicepMetadata</ReturnType>
+        <ReturnType>Azure.Provisioning.Primitives.ResourceBicepMetadata</ReturnType>
       </ReturnValue>
       <Docs>
         <summary>

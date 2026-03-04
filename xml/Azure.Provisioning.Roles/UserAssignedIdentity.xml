@@ -190,6 +190,29 @@
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
+    <Member MemberName="IsolationScope">
+      <MemberSignature Language="C#" Value="public Azure.Provisioning.BicepValue&lt;Azure.Provisioning.Roles.IsolationScope&gt; IsolationScope { get; set; }" />
+      <MemberSignature Language="ILAsm" Value=".property instance class Azure.Provisioning.BicepValue`1&lt;valuetype Azure.Provisioning.Roles.IsolationScope&gt; IsolationScope" />
+      <MemberSignature Language="DocId" Value="P:Azure.Provisioning.Roles.UserAssignedIdentity.IsolationScope" />
+      <MemberSignature Language="VB.NET" Value="Public Property IsolationScope As BicepValue(Of IsolationScope)" />
+      <MemberSignature Language="F#" Value="member this.IsolationScope : Azure.Provisioning.BicepValue&lt;Azure.Provisioning.Roles.IsolationScope&gt; with get, set" Usage="Azure.Provisioning.Roles.UserAssignedIdentity.IsolationScope" />
+      <MemberType>Property</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.Provisioning</AssemblyName>
+        <AssemblyVersion>1.5.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.Provisioning.BicepValue&lt;Azure.Provisioning.Roles.IsolationScope&gt;</ReturnType>
+      </ReturnValue>
+      <Docs>
+        <summary>
+            Enum to configure regional restrictions on identity assignment, as
+            necessary.
+            </summary>
+        <value>To be added.</value>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
     <Member MemberName="Location">
       <MemberSignature Language="C#" Value="public Azure.Provisioning.BicepValue&lt;Azure.Core.AzureLocation&gt; Location { get; set; }" />
       <MemberSignature Language="ILAsm" Value=".property instance class Azure.Provisioning.BicepValue`1&lt;valuetype Azure.Core.AzureLocation&gt; Location" />

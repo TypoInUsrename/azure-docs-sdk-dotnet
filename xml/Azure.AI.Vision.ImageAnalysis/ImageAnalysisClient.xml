@@ -7,6 +7,7 @@
   <AssemblyInfo>
     <AssemblyName>Azure.AI.Vision.ImageAnalysis</AssemblyName>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <AssemblyVersion>1.1.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>System.Object</BaseTypeName>
@@ -26,6 +27,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.Vision.ImageAnalysis</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Parameters />
       <Docs>
@@ -43,17 +45,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.Vision.ImageAnalysis</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Parameters>
         <Parameter Name="endpoint" Type="System.Uri" />
         <Parameter Name="credential" Type="Azure.AzureKeyCredential" />
       </Parameters>
       <Docs>
-        <param name="endpoint">
-            Azure AI Computer Vision endpoint (protocol and hostname, for example:
-            https://&lt;resource-name&gt;.cognitiveservices.azure.com).
-            </param>
-        <param name="credential"> A credential used to authenticate to an Azure Service. </param>
+        <param name="endpoint"> Service endpoint. </param>
+        <param name="credential"> A credential used to authenticate to the service. </param>
         <summary> Initializes a new instance of ImageAnalysisClient. </summary>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
@@ -70,17 +70,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.Vision.ImageAnalysis</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Parameters>
         <Parameter Name="endpoint" Type="System.Uri" />
         <Parameter Name="credential" Type="Azure.Core.TokenCredential" />
       </Parameters>
       <Docs>
-        <param name="endpoint">
-            Azure AI Computer Vision endpoint (protocol and hostname, for example:
-            https://&lt;resource-name&gt;.cognitiveservices.azure.com).
-            </param>
-        <param name="credential"> A credential used to authenticate to an Azure Service. </param>
+        <param name="endpoint"> Service endpoint. </param>
+        <param name="credential"> A credential used to authenticate to the service. </param>
         <summary> Initializes a new instance of ImageAnalysisClient. </summary>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
@@ -97,6 +95,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.Vision.ImageAnalysis</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Parameters>
         <Parameter Name="endpoint" Type="System.Uri" />
@@ -104,11 +103,8 @@
         <Parameter Name="options" Type="Azure.AI.Vision.ImageAnalysis.ImageAnalysisClientOptions" />
       </Parameters>
       <Docs>
-        <param name="endpoint">
-            Azure AI Computer Vision endpoint (protocol and hostname, for example:
-            https://&lt;resource-name&gt;.cognitiveservices.azure.com).
-            </param>
-        <param name="credential"> A credential used to authenticate to an Azure Service. </param>
+        <param name="endpoint"> Service endpoint. </param>
+        <param name="credential"> A credential used to authenticate to the service. </param>
         <param name="options"> The options for configuring the client. </param>
         <summary> Initializes a new instance of ImageAnalysisClient. </summary>
         <remarks>To be added.</remarks>
@@ -126,6 +122,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.Vision.ImageAnalysis</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Parameters>
         <Parameter Name="endpoint" Type="System.Uri" />
@@ -133,11 +130,8 @@
         <Parameter Name="options" Type="Azure.AI.Vision.ImageAnalysis.ImageAnalysisClientOptions" />
       </Parameters>
       <Docs>
-        <param name="endpoint">
-            Azure AI Computer Vision endpoint (protocol and hostname, for example:
-            https://&lt;resource-name&gt;.cognitiveservices.azure.com).
-            </param>
-        <param name="credential"> A credential used to authenticate to an Azure Service. </param>
+        <param name="endpoint"> Service endpoint. </param>
+        <param name="credential"> A credential used to authenticate to the service. </param>
         <param name="options"> The options for configuring the client. </param>
         <summary> Initializes a new instance of ImageAnalysisClient. </summary>
         <remarks>To be added.</remarks>
@@ -155,6 +149,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.Vision.ImageAnalysis</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.AI.Vision.ImageAnalysis.ImageAnalysisResult&gt;</ReturnType>
@@ -187,6 +182,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.Vision.ImageAnalysis</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.AI.Vision.ImageAnalysis.ImageAnalysisResult&gt;</ReturnType>
@@ -219,6 +215,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.Vision.ImageAnalysis</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.AI.Vision.ImageAnalysis.ImageAnalysisResult&gt;&gt;</ReturnType>
@@ -251,6 +248,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.Vision.ImageAnalysis</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.AI.Vision.ImageAnalysis.ImageAnalysisResult&gt;&gt;</ReturnType>
@@ -283,6 +281,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.Vision.ImageAnalysis</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Core.Pipeline.HttpPipeline</ReturnType>
