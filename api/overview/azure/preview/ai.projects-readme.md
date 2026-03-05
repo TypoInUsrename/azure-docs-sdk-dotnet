@@ -1,12 +1,12 @@
 ---
 title: Azure AI Projects client library for .NET
 keywords: Azure, dotnet, SDK, API, Azure.AI.Projects, ai
-ms.date: 02/25/2026
+ms.date: 03/05/2026
 ms.topic: reference
 ms.devlang: dotnet
 ms.service: ai
 ---
-# Azure AI Projects client library for .NET - version 2.0.0-beta.1 
+# Azure AI Projects client library for .NET - version 2.0.0-alpha.20260305.1 
 
 The AI Projects client library is part of the Azure AI Foundry SDK and provides easy access to resources in your Azure AI Foundry Project. Use it to:
 
@@ -665,7 +665,7 @@ status = deleteResponse.Deleted ? "" : " not";
 Console.WriteLine($"The memory store {deleteResponse.Name} was{status} deleted.");
 ```
 
-For more information abouit memory stores please refer [this article](https://learn.microsoft.com/azure/ai-foundry/agents/concepts/agent-memory)
+For more information about memory stores please refer [this article](https://learn.microsoft.com/azure/ai-foundry/agents/concepts/agent-memory)
 
 ### Evaluations
 
@@ -815,7 +815,7 @@ if (runStatus == "failed")
 
 Get the results using `GetResultsListAsync` method. It calls `GetEvaluationRunOutputItemsAsync` on the `EvaluationClient` returning the object representing `ClientResult`, which contains binary encoded JSON response that can be retrieved using `GetRawResponse()`.
 
-```C# Snippet:Sampple_GetResultsList_Evaluations_Async
+```C# Snippet:Sample_GetResultsList_Evaluations_Async
 private static async Task<List<string>> GetResultsListAsync(EvaluationClient client, string evaluationId, string evaluationRunId)
 {
     List<string> resultJsons = [];
@@ -942,7 +942,7 @@ evaluator has been created and uploaded to catalog, it can be used as a regular 
 
 Create a prompt-based evaluator.
 
-```C# Snippet:Sampple_PromptEvaluator_EvaluationsCatalogPromptBased
+```C# Snippet:Sample_PromptEvaluator_EvaluationsCatalogPromptBased
 private EvaluatorVersion promptVersion = new(
     categories: [EvaluatorCategory.Quality],
     definition: new PromptBasedEvaluatorDefinition(
@@ -1028,7 +1028,7 @@ object[] testingCriteria = [
 
 Custom evaluators may rely on code-based rules as shown below.
 
-```C# Snippet:Sampple_CodeEvaluator_EvaluationsCatalogCodeBased
+```C# Snippet:Sample_CodeEvaluator_EvaluationsCatalogCodeBased
 private EvaluatorVersion GetCodeEvaluatorVersion()
 {
     EvaluatorMetric resultMetric = new()
@@ -1252,6 +1252,8 @@ Console.WriteLine($"Continuous Evaluation Rule created (id: {continuousEvalRule.
 
 **Note:** Tracing functionality is in preliminary preview and is subject to change. Spans, attributes, and events may be modified in future versions.
 
+> **Environment variable values:** All tracing-related environment variables accept `true` (case-insensitive) or `1` as equivalent enabling values.
+
 ### Enabling GenAI Tracing
 
 Tracing requires enabling GenAI-specific OpenTelemetry support. One way to do this is to set the `AZURE_EXPERIMENTAL_ENABLE_GENAI_TRACING` environment variable value to `true`. You can also enable the feature with the following code:
@@ -1274,7 +1276,7 @@ For tracing to Azure Monitor from your application, the preferred option is to u
 dotnet add package Azure.Monitor.OpenTelemetry.AspNetCore
 ```
 
-More information about using the Azure.Monitor.OpenTelemetry.AspNetCore package can be found [here](https://github.com/Azure/azure-sdk-for-net/blob/Azure.AI.Projects_2.0.0-beta.1/sdk/monitor/Azure.Monitor.OpenTelemetry.AspNetCore/README.md).
+More information about using the Azure.Monitor.OpenTelemetry.AspNetCore package can be found [here](https://github.com/Azure/azure-sdk-for-net/blob/main/sdk/monitor/Azure.Monitor.OpenTelemetry.AspNetCore/README.md).
 
 Another option is to use Azure.Monitor.OpenTelemetry.Exporter package. Install the package with [NuGet](https://www.nuget.org/ ):
 ```dotnetcli
@@ -1297,7 +1299,6 @@ For tracing to console from your application, install the OpenTelemetry.Exporter
 dotnet add package OpenTelemetry.Exporter.Console
 ```
 
-Here is an example how to set up tracing to console:
 ```C# Snippet:Sample_SetupTracingToConsole
 var tracerProvider = Sdk.CreateTracerProviderBuilder()
                 .AddSource("Azure.AI.Projects.*") // Add the required sources name
@@ -1401,7 +1402,7 @@ This project has adopted the [Microsoft Open Source Code of Conduct][code_of_con
 [product_doc]: https://aka.ms/azsdk/azure-ai-projects-v2/product-doc
 [azure_identity]: https://learn.microsoft.com/dotnet/api/overview/azure/identity-readme?view=azure-dotnet
 [azure_identity_dac]: https://learn.microsoft.com/dotnet/api/azure.identity.defaultazurecredential?view=azure-dotnet
-[aiprojects_contrib]: https://github.com/Azure/azure-sdk-for-net/blob/Azure.AI.Projects_2.0.0-beta.1/CONTRIBUTING.md
+[aiprojects_contrib]: https://github.com/Azure/azure-sdk-for-net/blob/main/CONTRIBUTING.md
 [cla]: https://cla.microsoft.com
 [code_of_conduct]: https://opensource.microsoft.com/codeofconduct/
 [code_of_conduct_faq]: https://opensource.microsoft.com/codeofconduct/faq/
