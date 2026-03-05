@@ -1,7 +1,7 @@
 {
   "Name": "Azure.Provisioning.PrivateDns",
-  "Version": "1.0.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20260304.4",
+  "DevVersion": "1.0.0-alpha.20260304.4",
   "DirectoryPath": "sdk/provisioning/Azure.Provisioning.PrivateDns",
   "ServiceDirectory": "provisioning",
   "ReadMePath": "sdk/provisioning/Azure.Provisioning.PrivateDns/README.md",
@@ -10,7 +10,7 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "Azure.Provisioning.PrivateDns",
-  "ReleaseStatus": "2026-01-08",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
@@ -21,10 +21,8 @@
     ]
   },
   "CIParameters": {
-    "AOTTestInputs": [],
-    "CIMatrixConfigs": [],
     "BuildSnippets": true,
-    "CheckAOTCompat": true
+    "CIMatrixConfigs": []
   },
   "SpecProjectPath": null,
   "Namespaces": [
