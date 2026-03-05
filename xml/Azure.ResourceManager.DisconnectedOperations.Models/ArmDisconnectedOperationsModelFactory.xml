@@ -13,7 +13,7 @@
   </Base>
   <Interfaces />
   <Docs>
-    <summary> Model factory for models. </summary>
+    <summary> A factory class for creating instances of the models for mocking. </summary>
     <remarks>To be added.</remarks>
   </Docs>
   <Members>
@@ -41,14 +41,14 @@
         <Parameter Name="properties" Type="Azure.ResourceManager.DisconnectedOperations.Models.DisconnectedOperationProperties" />
       </Parameters>
       <Docs>
-        <param name="id"> The id. </param>
-        <param name="name"> The name. </param>
-        <param name="resourceType"> The resourceType. </param>
-        <param name="systemData"> The systemData. </param>
-        <param name="tags"> The tags. </param>
-        <param name="location"> The location. </param>
+        <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
+        <param name="name"> The name of the resource. </param>
+        <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
+        <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
+        <param name="tags"> Resource tags. </param>
+        <param name="location"> The geo-location where the resource lives. </param>
         <param name="properties"> The resource-specific properties for this resource. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.DisconnectedOperations.DisconnectedOperationData" />. </summary>
+        <summary> Disconnected operation resource. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.DisconnectedOperations.DisconnectedOperationData" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -84,8 +84,34 @@
         <param name="billingModel"> The billing model. </param>
         <param name="connectionIntent"> The connection intent. </param>
         <param name="cloud"> The cloud in which the resource is registered. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.DisconnectedOperations.Models.DisconnectedOperationDeploymentManifest" />. </summary>
+        <summary> The disconnected operation manifest. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.DisconnectedOperations.Models.DisconnectedOperationDeploymentManifest" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="DisconnectedOperationPatch">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.DisconnectedOperations.Models.DisconnectedOperationPatch DisconnectedOperationPatch (System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.ResourceManager.DisconnectedOperations.Models.DisconnectedOperationUpdateProperties properties = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.DisconnectedOperations.Models.DisconnectedOperationPatch DisconnectedOperationPatch(class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, class Azure.ResourceManager.DisconnectedOperations.Models.DisconnectedOperationUpdateProperties properties) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.DisconnectedOperations.Models.ArmDisconnectedOperationsModelFactory.DisconnectedOperationPatch(System.Collections.Generic.IDictionary{System.String,System.String},Azure.ResourceManager.DisconnectedOperations.Models.DisconnectedOperationUpdateProperties)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function DisconnectedOperationPatch (Optional tags As IDictionary(Of String, String) = Nothing, Optional properties As DisconnectedOperationUpdateProperties = Nothing) As DisconnectedOperationPatch" />
+      <MemberSignature Language="F#" Value="static member DisconnectedOperationPatch : System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.ResourceManager.DisconnectedOperations.Models.DisconnectedOperationUpdateProperties -&gt; Azure.ResourceManager.DisconnectedOperations.Models.DisconnectedOperationPatch" Usage="Azure.ResourceManager.DisconnectedOperations.Models.ArmDisconnectedOperationsModelFactory.DisconnectedOperationPatch (tags, properties)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.DisconnectedOperations</AssemblyName>
+        <AssemblyVersion>1.0.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.DisconnectedOperations.Models.DisconnectedOperationPatch</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
+        <Parameter Name="properties" Type="Azure.ResourceManager.DisconnectedOperations.Models.DisconnectedOperationUpdateProperties" />
+      </Parameters>
+      <Docs>
+        <param name="tags"> Resource tags. </param>
+        <param name="properties"> The resource-specific properties for this resource. </param>
+        <summary> The type used for update operations of the DisconnectedOperation. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.DisconnectedOperations.Models.DisconnectedOperationPatch" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -120,7 +146,7 @@
         <param name="connectionStatus"> The connection status. </param>
         <param name="registrationStatus"> The registration intent. </param>
         <param name="deviceVersion"> The device version. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.DisconnectedOperations.Models.DisconnectedOperationProperties" />. </summary>
+        <summary> The disconnected operation properties. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.DisconnectedOperations.Models.DisconnectedOperationProperties" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -147,12 +173,12 @@
         <Parameter Name="properties" Type="Azure.ResourceManager.DisconnectedOperations.Models.DisconnectedOperationsArtifactProperties" />
       </Parameters>
       <Docs>
-        <param name="id"> The id. </param>
-        <param name="name"> The name. </param>
-        <param name="resourceType"> The resourceType. </param>
-        <param name="systemData"> The systemData. </param>
+        <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
+        <param name="name"> The name of the resource. </param>
+        <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
+        <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
         <param name="properties"> The resource-specific properties for this resource. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.DisconnectedOperations.DisconnectedOperationsArtifactData" />. </summary>
+        <summary> Disconnected operations artifact resource. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.DisconnectedOperations.DisconnectedOperationsArtifactData" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -188,7 +214,7 @@
         <param name="size"> The artifact size in MB. </param>
         <param name="downloadLink"> The download URI. </param>
         <param name="linkExpiry"> The download link expiry time. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.DisconnectedOperations.Models.DisconnectedOperationsArtifactDownloadResult" />. </summary>
+        <summary> The artifact download properties. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.DisconnectedOperations.Models.DisconnectedOperationsArtifactDownloadResult" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -220,7 +246,7 @@
         <param name="title"> The artifact title. </param>
         <param name="description"> The artifact description. </param>
         <param name="size"> The artifact size in MB. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.DisconnectedOperations.Models.DisconnectedOperationsArtifactProperties" />. </summary>
+        <summary> The artifact properties. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.DisconnectedOperations.Models.DisconnectedOperationsArtifactProperties" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -247,12 +273,12 @@
         <Parameter Name="properties" Type="Azure.ResourceManager.DisconnectedOperations.Models.DisconnectedOperationsImageProperties" />
       </Parameters>
       <Docs>
-        <param name="id"> The id. </param>
-        <param name="name"> The name. </param>
-        <param name="resourceType"> The resourceType. </param>
-        <param name="systemData"> The systemData. </param>
+        <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
+        <param name="name"> The name of the resource. </param>
+        <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
+        <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
         <param name="properties"> The resource-specific properties for this resource. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.DisconnectedOperations.DisconnectedOperationsImageData" />. </summary>
+        <summary> Holds the release information of a disconnected operations image. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.DisconnectedOperations.DisconnectedOperationsImageData" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -294,7 +320,7 @@
         <param name="transactionId"> The unique identifier of the download. </param>
         <param name="downloadLink"> The download URI. </param>
         <param name="linkExpiry"> The download link expiry time. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.DisconnectedOperations.Models.DisconnectedOperationsImageDownloadResult" />. </summary>
+        <summary> The image download properties. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.DisconnectedOperations.Models.DisconnectedOperationsImageDownloadResult" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -330,7 +356,7 @@
         <param name="releaseOn"> The release date. </param>
         <param name="releaseType"> The release type. </param>
         <param name="compatibleVersions"> The versions that are compatible for this update package. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.DisconnectedOperations.Models.DisconnectedOperationsImageProperties" />. </summary>
+        <summary> The image properties. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.DisconnectedOperations.Models.DisconnectedOperationsImageProperties" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>

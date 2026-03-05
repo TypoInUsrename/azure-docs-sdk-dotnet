@@ -7,6 +7,7 @@
   <AssemblyInfo>
     <AssemblyName>Azure.ResourceManager.Datadog</AssemblyName>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <AssemblyVersion>1.1.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>System.Object</BaseTypeName>
@@ -36,6 +37,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Datadog</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Parameters />
       <Docs>
@@ -53,6 +55,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Datadog</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.String</ReturnType>
@@ -73,6 +76,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Datadog</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Void</ReturnType>
@@ -89,23 +93,19 @@
       </Docs>
     </Member>
     <Member MemberName="ProvisioningState">
-      <MemberSignature Language="C#" Value="public Azure.ResourceManager.Datadog.Models.DatadogProvisioningState? ProvisioningState { get; }" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="ILAsm" Value=".property instance valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.Datadog.Models.DatadogProvisioningState&gt; ProvisioningState" FrameworkAlternate="azure-dotnet" />
+      <MemberSignature Language="C#" Value="public Azure.ResourceManager.Datadog.Models.DatadogProvisioningState? ProvisioningState { get; }" />
+      <MemberSignature Language="ILAsm" Value=".property instance valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.Datadog.Models.DatadogProvisioningState&gt; ProvisioningState" />
       <MemberSignature Language="DocId" Value="P:Azure.ResourceManager.Datadog.Models.DatadogSingleSignOnProperties.ProvisioningState" />
-      <MemberSignature Language="VB.NET" Value="Public ReadOnly Property ProvisioningState As Nullable(Of DatadogProvisioningState)" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="F#" Value="member this.ProvisioningState : Nullable&lt;Azure.ResourceManager.Datadog.Models.DatadogProvisioningState&gt;" Usage="Azure.ResourceManager.Datadog.Models.DatadogSingleSignOnProperties.ProvisioningState" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="C#" Value="public Azure.ResourceManager.Datadog.Models.ProvisioningState? ProvisioningState { get; }" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="ILAsm" Value=".property instance valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.Datadog.Models.ProvisioningState&gt; ProvisioningState" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="VB.NET" Value="Public ReadOnly Property ProvisioningState As Nullable(Of ProvisioningState)" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="F#" Value="member this.ProvisioningState : Nullable&lt;Azure.ResourceManager.Datadog.Models.ProvisioningState&gt;" Usage="Azure.ResourceManager.Datadog.Models.DatadogSingleSignOnProperties.ProvisioningState" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="VB.NET" Value="Public ReadOnly Property ProvisioningState As Nullable(Of DatadogProvisioningState)" />
+      <MemberSignature Language="F#" Value="member this.ProvisioningState : Nullable&lt;Azure.ResourceManager.Datadog.Models.DatadogProvisioningState&gt;" Usage="Azure.ResourceManager.Datadog.Models.DatadogSingleSignOnProperties.ProvisioningState" />
       <MemberType>Property</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Datadog</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
-        <ReturnType FrameworkAlternate="azure-dotnet">System.Nullable&lt;Azure.ResourceManager.Datadog.Models.DatadogProvisioningState&gt;</ReturnType>
-        <ReturnType FrameworkAlternate="azure-dotnet-preview">System.Nullable&lt;Azure.ResourceManager.Datadog.Models.ProvisioningState&gt;</ReturnType>
+        <ReturnType>System.Nullable&lt;Azure.ResourceManager.Datadog.Models.DatadogProvisioningState&gt;</ReturnType>
       </ReturnValue>
       <Docs>
         <summary> Gets the provisioning state. </summary>
@@ -114,23 +114,19 @@
       </Docs>
     </Member>
     <Member MemberName="SingleSignOnState">
-      <MemberSignature Language="C#" Value="public Azure.ResourceManager.Datadog.Models.DatadogSingleSignOnState? SingleSignOnState { get; set; }" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="ILAsm" Value=".property instance valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.Datadog.Models.DatadogSingleSignOnState&gt; SingleSignOnState" FrameworkAlternate="azure-dotnet" />
+      <MemberSignature Language="C#" Value="public Azure.ResourceManager.Datadog.Models.DatadogSingleSignOnState? SingleSignOnState { get; set; }" />
+      <MemberSignature Language="ILAsm" Value=".property instance valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.Datadog.Models.DatadogSingleSignOnState&gt; SingleSignOnState" />
       <MemberSignature Language="DocId" Value="P:Azure.ResourceManager.Datadog.Models.DatadogSingleSignOnProperties.SingleSignOnState" />
-      <MemberSignature Language="VB.NET" Value="Public Property SingleSignOnState As Nullable(Of DatadogSingleSignOnState)" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="F#" Value="member this.SingleSignOnState : Nullable&lt;Azure.ResourceManager.Datadog.Models.DatadogSingleSignOnState&gt; with get, set" Usage="Azure.ResourceManager.Datadog.Models.DatadogSingleSignOnProperties.SingleSignOnState" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="C#" Value="public Azure.ResourceManager.Datadog.Models.SingleSignOnState? SingleSignOnState { get; set; }" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="ILAsm" Value=".property instance valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.Datadog.Models.SingleSignOnState&gt; SingleSignOnState" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="VB.NET" Value="Public Property SingleSignOnState As Nullable(Of SingleSignOnState)" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="F#" Value="member this.SingleSignOnState : Nullable&lt;Azure.ResourceManager.Datadog.Models.SingleSignOnState&gt; with get, set" Usage="Azure.ResourceManager.Datadog.Models.DatadogSingleSignOnProperties.SingleSignOnState" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="VB.NET" Value="Public Property SingleSignOnState As Nullable(Of DatadogSingleSignOnState)" />
+      <MemberSignature Language="F#" Value="member this.SingleSignOnState : Nullable&lt;Azure.ResourceManager.Datadog.Models.DatadogSingleSignOnState&gt; with get, set" Usage="Azure.ResourceManager.Datadog.Models.DatadogSingleSignOnProperties.SingleSignOnState" />
       <MemberType>Property</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Datadog</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
-        <ReturnType FrameworkAlternate="azure-dotnet">System.Nullable&lt;Azure.ResourceManager.Datadog.Models.DatadogSingleSignOnState&gt;</ReturnType>
-        <ReturnType FrameworkAlternate="azure-dotnet-preview">System.Nullable&lt;Azure.ResourceManager.Datadog.Models.SingleSignOnState&gt;</ReturnType>
+        <ReturnType>System.Nullable&lt;Azure.ResourceManager.Datadog.Models.DatadogSingleSignOnState&gt;</ReturnType>
       </ReturnValue>
       <Docs>
         <summary> Various states of the SSO resource. </summary>
@@ -148,6 +144,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Datadog</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Uri</ReturnType>
@@ -171,6 +168,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Datadog</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Datadog.Models.DatadogSingleSignOnProperties</ReturnType>
@@ -203,6 +201,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Datadog</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Void</ReturnType>
@@ -234,6 +233,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Datadog</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Datadog.Models.DatadogSingleSignOnProperties</ReturnType>
@@ -266,6 +266,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Datadog</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.String</ReturnType>
@@ -295,6 +296,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Datadog</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.BinaryData</ReturnType>

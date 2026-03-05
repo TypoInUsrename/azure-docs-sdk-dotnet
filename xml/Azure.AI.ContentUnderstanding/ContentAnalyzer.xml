@@ -7,6 +7,7 @@
   <AssemblyInfo>
     <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <AssemblyVersion>1.1.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>System.Object</BaseTypeName>
@@ -36,6 +37,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Parameters />
       <Docs>
@@ -53,6 +55,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.String</ReturnType>
@@ -73,6 +76,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.String</ReturnType>
@@ -93,6 +97,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.AI.ContentUnderstanding.ContentAnalyzerConfig</ReturnType>
@@ -113,6 +118,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.DateTimeOffset</ReturnType>
@@ -133,32 +139,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.String</ReturnType>
       </ReturnValue>
       <Docs>
         <summary> A description of the analyzer. </summary>
-        <value>To be added.</value>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="DynamicFieldSchema">
-      <MemberSignature Language="C#" Value="public bool? DynamicFieldSchema { get; set; }" />
-      <MemberSignature Language="ILAsm" Value=".property instance valuetype System.Nullable`1&lt;bool&gt; DynamicFieldSchema" />
-      <MemberSignature Language="DocId" Value="P:Azure.AI.ContentUnderstanding.ContentAnalyzer.DynamicFieldSchema" />
-      <MemberSignature Language="VB.NET" Value="Public Property DynamicFieldSchema As Nullable(Of Boolean)" />
-      <MemberSignature Language="F#" Value="member this.DynamicFieldSchema : Nullable&lt;bool&gt; with get, set" Usage="Azure.AI.ContentUnderstanding.ContentAnalyzer.DynamicFieldSchema" />
-      <MemberType>Property</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
-        <AssemblyVersion>1.0.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>System.Nullable&lt;System.Boolean&gt;</ReturnType>
-      </ReturnValue>
-      <Docs>
-        <summary> Indicates whether the result may contain additional fields outside of the defined schema. </summary>
         <value>To be added.</value>
         <remarks>To be added.</remarks>
       </Docs>
@@ -173,6 +160,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.AI.ContentUnderstanding.ContentFieldSchema</ReturnType>
@@ -193,6 +181,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Nullable&lt;System.Boolean&gt;</ReturnType>
@@ -213,6 +202,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.AI.ContentUnderstanding.ContentAnalyzer</ReturnType>
@@ -239,6 +229,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Void</ReturnType>
@@ -264,6 +255,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Collections.Generic.IList&lt;Azure.AI.ContentUnderstanding.KnowledgeSource&gt;</ReturnType>
@@ -284,6 +276,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.DateTimeOffset</ReturnType>
@@ -304,6 +297,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;</ReturnType>
@@ -327,6 +321,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.AI.ContentUnderstanding.ContentAnalyzer</ReturnType>
@@ -351,6 +346,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Core.RequestContent</ReturnType>
@@ -375,6 +371,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.AI.ContentUnderstanding.ContentAnalyzer</ReturnType>
@@ -401,6 +398,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.BinaryData</ReturnType>
@@ -425,6 +423,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Nullable&lt;Azure.AI.ContentUnderstanding.ProcessingLocation&gt;</ReturnType>
@@ -445,6 +444,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.AI.ContentUnderstanding.ContentAnalyzerStatus</ReturnType>
@@ -465,6 +465,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.AI.ContentUnderstanding.SupportedModels</ReturnType>
@@ -488,6 +489,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.AI.ContentUnderstanding.ContentAnalyzer</ReturnType>
@@ -517,6 +519,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Void</ReturnType>
@@ -545,6 +548,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.AI.ContentUnderstanding.ContentAnalyzer</ReturnType>
@@ -574,6 +578,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.String</ReturnType>
@@ -601,6 +606,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.BinaryData</ReturnType>
@@ -625,6 +631,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;</ReturnType>
@@ -645,6 +652,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.AI.ContentUnderstanding</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Collections.Generic.IReadOnlyList&lt;Azure.ResponseError&gt;</ReturnType>

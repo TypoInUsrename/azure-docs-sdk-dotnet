@@ -7,6 +7,7 @@
   <AssemblyInfo>
     <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <AssemblyVersion>1.1.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>System.Object</BaseTypeName>
@@ -27,6 +28,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DurableTask.DurableTaskHubData</ReturnType>
@@ -59,6 +61,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DurableTask.Models.DurableTaskHubProperties</ReturnType>
@@ -85,6 +88,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DurableTask.DurableTaskRetentionPolicyData</ReturnType>
@@ -117,6 +121,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DurableTask.Models.DurableTaskRetentionPolicyProperties</ReturnType>
@@ -143,6 +148,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DurableTask.DurableTaskSchedulerData</ReturnType>
@@ -179,13 +185,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerPatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="properties" Type="Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerPatchProperties" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="properties" Type="Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerPatchProperties" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="properties"> The resource-specific properties for this resource. </param>
@@ -205,6 +212,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerPatchProperties</ReturnType>
@@ -235,6 +243,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerProperties</ReturnType>
@@ -265,48 +274,21 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSku</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="name" Type="Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSkuName" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="capacity" Type="System.Nullable&lt;System.Int32&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="redundancyState" Type="System.Nullable&lt;Azure.ResourceManager.DurableTask.Models.DurableTaskResourceRedundancyState&gt;" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="name" Type="Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSkuName" />
+        <Parameter Name="capacity" Type="System.Nullable&lt;System.Int32&gt;" />
+        <Parameter Name="redundancyState" Type="System.Nullable&lt;Azure.ResourceManager.DurableTask.Models.DurableTaskResourceRedundancyState&gt;" />
       </Parameters>
       <Docs>
         <param name="name"> The name of the SKU. </param>
         <param name="capacity"> The SKU capacity. This allows scale out/in for the resource and impacts zone redundancy. </param>
         <param name="redundancyState"> Indicates whether the current SKU configuration is zone redundant. </param>
         <summary> The SKU (Stock Keeping Unit) assigned to this durable task scheduler. </summary>
-        <returns> A new <see cref="T:Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSku" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="DurableTaskSchedulerSku">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSku DurableTaskSchedulerSku (string name = default, int? capacity = default, Azure.ResourceManager.DurableTask.Models.DurableTaskResourceRedundancyState? redundancyState = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSku DurableTaskSchedulerSku(string name, valuetype System.Nullable`1&lt;int32&gt; capacity, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.DurableTask.Models.DurableTaskResourceRedundancyState&gt; redundancyState) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.DurableTask.Models.ArmDurableTaskModelFactory.DurableTaskSchedulerSku(System.String,System.Nullable{System.Int32},System.Nullable{Azure.ResourceManager.DurableTask.Models.DurableTaskResourceRedundancyState})" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function DurableTaskSchedulerSku (Optional name As String = Nothing, Optional capacity As Nullable(Of Integer) = Nothing, Optional redundancyState As Nullable(Of DurableTaskResourceRedundancyState) = Nothing) As DurableTaskSchedulerSku" />
-      <MemberSignature Language="F#" Value="static member DurableTaskSchedulerSku : string * Nullable&lt;int&gt; * Nullable&lt;Azure.ResourceManager.DurableTask.Models.DurableTaskResourceRedundancyState&gt; -&gt; Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSku" Usage="Azure.ResourceManager.DurableTask.Models.ArmDurableTaskModelFactory.DurableTaskSchedulerSku (name, capacity, redundancyState)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
-        <AssemblyVersion>1.0.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSku</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="name" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="capacity" Type="System.Nullable&lt;System.Int32&gt;" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="redundancyState" Type="System.Nullable&lt;Azure.ResourceManager.DurableTask.Models.DurableTaskResourceRedundancyState&gt;" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="name"> The name of the SKU. </param>
-        <param name="capacity"> The SKU capacity. This allows scale out/in for the resource and impacts zone redundancy. </param>
-        <param name="redundancyState"> Indicates whether the current SKU configuration is zone redundant. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSku" />. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSku" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -321,48 +303,21 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSkuUpdate</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="name" Type="System.Nullable&lt;Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSkuName&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="capacity" Type="System.Nullable&lt;System.Int32&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="redundancyState" Type="System.Nullable&lt;Azure.ResourceManager.DurableTask.Models.DurableTaskResourceRedundancyState&gt;" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="name" Type="System.Nullable&lt;Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSkuName&gt;" />
+        <Parameter Name="capacity" Type="System.Nullable&lt;System.Int32&gt;" />
+        <Parameter Name="redundancyState" Type="System.Nullable&lt;Azure.ResourceManager.DurableTask.Models.DurableTaskResourceRedundancyState&gt;" />
       </Parameters>
       <Docs>
         <param name="name"> The name of the SKU. </param>
         <param name="capacity"> The SKU capacity. This allows scale out/in for the resource and impacts zone redundancy. </param>
         <param name="redundancyState"> Indicates whether the current SKU configuration is zone redundant. </param>
         <summary> The SKU (Stock Keeping Unit) properties to be updated. </summary>
-        <returns> A new <see cref="T:Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSkuUpdate" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="DurableTaskSchedulerSkuUpdate">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSkuUpdate DurableTaskSchedulerSkuUpdate (string name = default, int? capacity = default, Azure.ResourceManager.DurableTask.Models.DurableTaskResourceRedundancyState? redundancyState = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSkuUpdate DurableTaskSchedulerSkuUpdate(string name, valuetype System.Nullable`1&lt;int32&gt; capacity, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.DurableTask.Models.DurableTaskResourceRedundancyState&gt; redundancyState) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.DurableTask.Models.ArmDurableTaskModelFactory.DurableTaskSchedulerSkuUpdate(System.String,System.Nullable{System.Int32},System.Nullable{Azure.ResourceManager.DurableTask.Models.DurableTaskResourceRedundancyState})" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function DurableTaskSchedulerSkuUpdate (Optional name As String = Nothing, Optional capacity As Nullable(Of Integer) = Nothing, Optional redundancyState As Nullable(Of DurableTaskResourceRedundancyState) = Nothing) As DurableTaskSchedulerSkuUpdate" />
-      <MemberSignature Language="F#" Value="static member DurableTaskSchedulerSkuUpdate : string * Nullable&lt;int&gt; * Nullable&lt;Azure.ResourceManager.DurableTask.Models.DurableTaskResourceRedundancyState&gt; -&gt; Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSkuUpdate" Usage="Azure.ResourceManager.DurableTask.Models.ArmDurableTaskModelFactory.DurableTaskSchedulerSkuUpdate (name, capacity, redundancyState)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
-        <AssemblyVersion>1.0.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSkuUpdate</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="name" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="capacity" Type="System.Nullable&lt;System.Int32&gt;" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="redundancyState" Type="System.Nullable&lt;Azure.ResourceManager.DurableTask.Models.DurableTaskResourceRedundancyState&gt;" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="name"> The name of the SKU. </param>
-        <param name="capacity"> The SKU capacity. This allows scale out/in for the resource and impacts zone redundancy. </param>
-        <param name="redundancyState"> Indicates whether the current SKU configuration is zone redundant. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSkuUpdate" />. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSkuUpdate" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
