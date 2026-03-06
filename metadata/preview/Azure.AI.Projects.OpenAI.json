@@ -1,7 +1,7 @@
 {
   "Name": "Azure.AI.Projects.OpenAI",
-  "Version": "2.0.0-beta.1",
-  "DevVersion": null,
+  "Version": "2.0.0-alpha.20260306.1",
+  "DevVersion": "2.0.0-alpha.20260306.1",
   "DirectoryPath": "sdk/ai/Azure.AI.Projects.OpenAI",
   "ServiceDirectory": "ai",
   "ReadMePath": "sdk/ai/Azure.AI.Projects.OpenAI/README.md",
@@ -10,19 +10,19 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "Azure.AI.Projects.OpenAI",
-  "ReleaseStatus": "2026-02-24",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
     "safeName": "AzureAIProjectsOpenAI",
+    "name": "Azure.AI.Projects.OpenAI",
     "triggeringPaths": [
       "/sdk/ai/ci.projects.yml"
-    ],
-    "name": "Azure.AI.Projects.OpenAI"
+    ]
   },
   "CIParameters": {
-    "BuildSnippets": true,
-    "CIMatrixConfigs": []
+    "CIMatrixConfigs": [],
+    "BuildSnippets": true
   },
   "SpecProjectPath": null,
   "Namespaces": [
