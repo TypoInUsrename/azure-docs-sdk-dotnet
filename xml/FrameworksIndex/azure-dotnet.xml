@@ -38,7 +38,7 @@
     <Assembly Name="Azure.Developer.Playwright" Version="1.0.0.0" />
     <Assembly Name="Azure.Developer.Playwright.NUnit" Version="1.0.0.0" />
     <Assembly Name="Azure.DigitalTwins.Core" Version="1.6.0.0" />
-    <Assembly Name="Azure.Extensions.AspNetCore.Configuration.Secrets" Version="1.4.0.0" />
+    <Assembly Name="Azure.Extensions.AspNetCore.Configuration.Secrets" Version="1.5.0.0" />
     <Assembly Name="Azure.Extensions.AspNetCore.DataProtection.Blobs" Version="1.5.1.0" />
     <Assembly Name="Azure.Extensions.AspNetCore.DataProtection.Keys" Version="1.6.1.0" />
     <Assembly Name="Azure.Health.Deidentification" Version="1.0.0.0" />
@@ -249,9 +249,9 @@
     <Assembly Name="Azure.Search.Documents" Version="11.7.0.0" />
     <Assembly Name="Azure.Security.Attestation" Version="1.0.0.0" />
     <Assembly Name="Azure.Security.ConfidentialLedger" Version="1.3.0.0" />
-    <Assembly Name="Azure.Security.KeyVault.Administration" Version="4.6.0.0" />
+    <Assembly Name="Azure.Security.KeyVault.Administration" Version="4.7.0.0" />
     <Assembly Name="Azure.Security.KeyVault.Certificates" Version="4.8.0.0" />
-    <Assembly Name="Azure.Security.KeyVault.Keys" Version="4.8.0.0" />
+    <Assembly Name="Azure.Security.KeyVault.Keys" Version="4.9.0.0" />
     <Assembly Name="Azure.Security.KeyVault.Secrets" Version="4.9.0.0" />
     <Assembly Name="Azure.Storage.Blobs.Batch" Version="12.24.0.0" />
     <Assembly Name="Azure.Storage.Blobs" Version="12.27.0.0" />
@@ -359925,6 +359925,16 @@
       <Member Id="P:Azure.Security.KeyVault.Administration.CreateOrUpdateRoleDefinitionOptions.RoleScope" />
     </Type>
     <Type Name="Azure.Security.KeyVault.Administration.GetSettingsResult" Id="T:Azure.Security.KeyVault.Administration.GetSettingsResult">
+      <Member Id="M:Azure.Security.KeyVault.Administration.GetSettingsResult.JsonModelCreateCore(System.Text.Json.Utf8JsonReader@,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.GetSettingsResult.JsonModelWriteCore(System.Text.Json.Utf8JsonWriter,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.GetSettingsResult.op_Explicit(Azure.Response)~Azure.Security.KeyVault.Administration.GetSettingsResult" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.GetSettingsResult.PersistableModelCreateCore(System.BinaryData,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.GetSettingsResult.PersistableModelWriteCore(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.GetSettingsResult.System#ClientModel#Primitives#IJsonModel&lt;Azure#Security#KeyVault#Administration#GetSettingsResult&gt;#Create(System.Text.Json.Utf8JsonReader@,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.GetSettingsResult.System#ClientModel#Primitives#IJsonModel&lt;Azure#Security#KeyVault#Administration#GetSettingsResult&gt;#Write(System.Text.Json.Utf8JsonWriter,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.GetSettingsResult.System#ClientModel#Primitives#IPersistableModel&lt;Azure#Security#KeyVault#Administration#GetSettingsResult&gt;#Create(System.BinaryData,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.GetSettingsResult.System#ClientModel#Primitives#IPersistableModel&lt;Azure#Security#KeyVault#Administration#GetSettingsResult&gt;#GetFormatFromOptions(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.GetSettingsResult.System#ClientModel#Primitives#IPersistableModel&lt;Azure#Security#KeyVault#Administration#GetSettingsResult&gt;#Write(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
       <Member Id="P:Azure.Security.KeyVault.Administration.GetSettingsResult.Settings" />
     </Type>
     <Type Name="Azure.Security.KeyVault.Administration.KeyVaultAccessControlClient" Id="T:Azure.Security.KeyVault.Administration.KeyVaultAccessControlClient">
@@ -359949,6 +359959,7 @@
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultAccessControlClient.GetRoleDefinitionAsync(Azure.Security.KeyVault.Administration.KeyVaultRoleScope,System.Guid,System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultAccessControlClient.GetRoleDefinitions(Azure.Security.KeyVault.Administration.KeyVaultRoleScope,System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultAccessControlClient.GetRoleDefinitionsAsync(Azure.Security.KeyVault.Administration.KeyVaultRoleScope,System.Threading.CancellationToken)" />
+      <Member Id="P:Azure.Security.KeyVault.Administration.KeyVaultAccessControlClient.Pipeline" />
       <Member Id="P:Azure.Security.KeyVault.Administration.KeyVaultAccessControlClient.VaultUri" />
     </Type>
     <Type Name="Azure.Security.KeyVault.Administration.KeyVaultAdministrationClientOptions" Id="T:Azure.Security.KeyVault.Administration.KeyVaultAdministrationClientOptions">
@@ -359957,6 +359968,7 @@
       <Member Id="P:Azure.Security.KeyVault.Administration.KeyVaultAdministrationClientOptions.Version" />
     </Type>
     <Type Name="Azure.Security.KeyVault.Administration.KeyVaultAdministrationClientOptions/ServiceVersion" Id="T:Azure.Security.KeyVault.Administration.KeyVaultAdministrationClientOptions.ServiceVersion">
+      <Member Id="F:Azure.Security.KeyVault.Administration.KeyVaultAdministrationClientOptions.ServiceVersion.V2025_07_01" />
       <Member Id="F:Azure.Security.KeyVault.Administration.KeyVaultAdministrationClientOptions.ServiceVersion.V7_2" />
       <Member Id="F:Azure.Security.KeyVault.Administration.KeyVaultAdministrationClientOptions.ServiceVersion.V7_3" />
       <Member Id="F:Azure.Security.KeyVault.Administration.KeyVaultAdministrationClientOptions.ServiceVersion.V7_4" />
@@ -359967,6 +359979,7 @@
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultAdministrationModelFactory.BackupOperation(Azure.Response,Azure.Security.KeyVault.Administration.KeyVaultBackupClient,System.String,System.Uri,System.Nullable{System.DateTimeOffset},System.Nullable{System.DateTimeOffset},System.String)" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultAdministrationModelFactory.BackupResult(System.Uri,System.DateTimeOffset,System.DateTimeOffset)" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultAdministrationModelFactory.GetSettingsResult(System.Collections.Generic.IEnumerable{Azure.Security.KeyVault.Administration.KeyVaultSetting})" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultAdministrationModelFactory.KeyVaultPermission(System.Collections.Generic.IEnumerable{System.String},System.Collections.Generic.IEnumerable{System.String},System.Collections.Generic.IEnumerable{Azure.Security.KeyVault.Administration.KeyVaultDataAction},System.Collections.Generic.IEnumerable{Azure.Security.KeyVault.Administration.KeyVaultDataAction})" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultAdministrationModelFactory.KeyVaultRoleAssignment(System.String,System.String,System.String,Azure.Security.KeyVault.Administration.KeyVaultRoleAssignmentProperties)" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultAdministrationModelFactory.KeyVaultRoleAssignmentProperties(System.Nullable{Azure.Security.KeyVault.Administration.KeyVaultRoleScope},System.String,System.String)" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultAdministrationModelFactory.KeyVaultRoleDefinition(System.String,System.String,System.Nullable{Azure.Security.KeyVault.Administration.KeyVaultRoleDefinitionType},System.String,System.String,System.Nullable{Azure.Security.KeyVault.Administration.KeyVaultRoleType},System.Collections.Generic.IEnumerable{Azure.Security.KeyVault.Administration.KeyVaultPermission},System.Collections.Generic.IEnumerable{Azure.Security.KeyVault.Administration.KeyVaultRoleScope})" />
@@ -360021,6 +360034,7 @@
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultDataAction.GetHashCode" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultDataAction.op_Equality(Azure.Security.KeyVault.Administration.KeyVaultDataAction,Azure.Security.KeyVault.Administration.KeyVaultDataAction)" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultDataAction.op_Implicit(System.String)~Azure.Security.KeyVault.Administration.KeyVaultDataAction" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultDataAction.op_Implicit(System.String)~System.Nullable{Azure.Security.KeyVault.Administration.KeyVaultDataAction}" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultDataAction.op_Inequality(Azure.Security.KeyVault.Administration.KeyVaultDataAction,Azure.Security.KeyVault.Administration.KeyVaultDataAction)" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultDataAction.ToString" />
       <Member Id="P:Azure.Security.KeyVault.Administration.KeyVaultDataAction.BackupHsmKeys" />
@@ -360060,6 +360074,15 @@
     </Type>
     <Type Name="Azure.Security.KeyVault.Administration.KeyVaultPermission" Id="T:Azure.Security.KeyVault.Administration.KeyVaultPermission">
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultPermission.#ctor" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultPermission.JsonModelCreateCore(System.Text.Json.Utf8JsonReader@,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultPermission.JsonModelWriteCore(System.Text.Json.Utf8JsonWriter,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultPermission.PersistableModelCreateCore(System.BinaryData,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultPermission.PersistableModelWriteCore(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultPermission.System#ClientModel#Primitives#IJsonModel&lt;Azure#Security#KeyVault#Administration#KeyVaultPermission&gt;#Create(System.Text.Json.Utf8JsonReader@,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultPermission.System#ClientModel#Primitives#IJsonModel&lt;Azure#Security#KeyVault#Administration#KeyVaultPermission&gt;#Write(System.Text.Json.Utf8JsonWriter,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultPermission.System#ClientModel#Primitives#IPersistableModel&lt;Azure#Security#KeyVault#Administration#KeyVaultPermission&gt;#Create(System.BinaryData,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultPermission.System#ClientModel#Primitives#IPersistableModel&lt;Azure#Security#KeyVault#Administration#KeyVaultPermission&gt;#GetFormatFromOptions(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultPermission.System#ClientModel#Primitives#IPersistableModel&lt;Azure#Security#KeyVault#Administration#KeyVaultPermission&gt;#Write(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
       <Member Id="P:Azure.Security.KeyVault.Administration.KeyVaultPermission.Actions" />
       <Member Id="P:Azure.Security.KeyVault.Administration.KeyVaultPermission.DataActions" />
       <Member Id="P:Azure.Security.KeyVault.Administration.KeyVaultPermission.NotActions" />
@@ -360085,18 +360108,47 @@
       <Member Id="P:Azure.Security.KeyVault.Administration.KeyVaultRestoreResult.StartTime" />
     </Type>
     <Type Name="Azure.Security.KeyVault.Administration.KeyVaultRoleAssignment" Id="T:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignment">
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignment.JsonModelCreateCore(System.Text.Json.Utf8JsonReader@,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignment.JsonModelWriteCore(System.Text.Json.Utf8JsonWriter,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignment.op_Explicit(Azure.Response)~Azure.Security.KeyVault.Administration.KeyVaultRoleAssignment" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignment.PersistableModelCreateCore(System.BinaryData,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignment.PersistableModelWriteCore(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignment.System#ClientModel#Primitives#IJsonModel&lt;Azure#Security#KeyVault#Administration#KeyVaultRoleAssignment&gt;#Create(System.Text.Json.Utf8JsonReader@,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignment.System#ClientModel#Primitives#IJsonModel&lt;Azure#Security#KeyVault#Administration#KeyVaultRoleAssignment&gt;#Write(System.Text.Json.Utf8JsonWriter,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignment.System#ClientModel#Primitives#IPersistableModel&lt;Azure#Security#KeyVault#Administration#KeyVaultRoleAssignment&gt;#Create(System.BinaryData,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignment.System#ClientModel#Primitives#IPersistableModel&lt;Azure#Security#KeyVault#Administration#KeyVaultRoleAssignment&gt;#GetFormatFromOptions(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignment.System#ClientModel#Primitives#IPersistableModel&lt;Azure#Security#KeyVault#Administration#KeyVaultRoleAssignment&gt;#Write(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
       <Member Id="P:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignment.Id" />
       <Member Id="P:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignment.Name" />
       <Member Id="P:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignment.Properties" />
       <Member Id="P:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignment.Type" />
     </Type>
     <Type Name="Azure.Security.KeyVault.Administration.KeyVaultRoleAssignmentProperties" Id="T:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignmentProperties">
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignmentProperties.JsonModelCreateCore(System.Text.Json.Utf8JsonReader@,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignmentProperties.JsonModelWriteCore(System.Text.Json.Utf8JsonWriter,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignmentProperties.PersistableModelCreateCore(System.BinaryData,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignmentProperties.PersistableModelWriteCore(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignmentProperties.System#ClientModel#Primitives#IJsonModel&lt;Azure#Security#KeyVault#Administration#KeyVaultRoleAssignmentProperties&gt;#Create(System.Text.Json.Utf8JsonReader@,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignmentProperties.System#ClientModel#Primitives#IJsonModel&lt;Azure#Security#KeyVault#Administration#KeyVaultRoleAssignmentProperties&gt;#Write(System.Text.Json.Utf8JsonWriter,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignmentProperties.System#ClientModel#Primitives#IPersistableModel&lt;Azure#Security#KeyVault#Administration#KeyVaultRoleAssignmentProperties&gt;#Create(System.BinaryData,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignmentProperties.System#ClientModel#Primitives#IPersistableModel&lt;Azure#Security#KeyVault#Administration#KeyVaultRoleAssignmentProperties&gt;#GetFormatFromOptions(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignmentProperties.System#ClientModel#Primitives#IPersistableModel&lt;Azure#Security#KeyVault#Administration#KeyVaultRoleAssignmentProperties&gt;#Write(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
       <Member Id="P:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignmentProperties.PrincipalId" />
       <Member Id="P:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignmentProperties.RoleDefinitionId" />
       <Member Id="P:Azure.Security.KeyVault.Administration.KeyVaultRoleAssignmentProperties.Scope" />
     </Type>
     <Type Name="Azure.Security.KeyVault.Administration.KeyVaultRoleDefinition" Id="T:Azure.Security.KeyVault.Administration.KeyVaultRoleDefinition">
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleDefinition.#ctor" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleDefinition.JsonModelCreateCore(System.Text.Json.Utf8JsonReader@,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleDefinition.JsonModelWriteCore(System.Text.Json.Utf8JsonWriter,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleDefinition.op_Explicit(Azure.Response)~Azure.Security.KeyVault.Administration.KeyVaultRoleDefinition" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleDefinition.PersistableModelCreateCore(System.BinaryData,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleDefinition.PersistableModelWriteCore(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleDefinition.System#ClientModel#Primitives#IJsonModel&lt;Azure#Security#KeyVault#Administration#KeyVaultRoleDefinition&gt;#Create(System.Text.Json.Utf8JsonReader@,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleDefinition.System#ClientModel#Primitives#IJsonModel&lt;Azure#Security#KeyVault#Administration#KeyVaultRoleDefinition&gt;#Write(System.Text.Json.Utf8JsonWriter,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleDefinition.System#ClientModel#Primitives#IPersistableModel&lt;Azure#Security#KeyVault#Administration#KeyVaultRoleDefinition&gt;#Create(System.BinaryData,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleDefinition.System#ClientModel#Primitives#IPersistableModel&lt;Azure#Security#KeyVault#Administration#KeyVaultRoleDefinition&gt;#GetFormatFromOptions(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleDefinition.System#ClientModel#Primitives#IPersistableModel&lt;Azure#Security#KeyVault#Administration#KeyVaultRoleDefinition&gt;#Write(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
       <Member Id="P:Azure.Security.KeyVault.Administration.KeyVaultRoleDefinition.AssignableScopes" />
       <Member Id="P:Azure.Security.KeyVault.Administration.KeyVaultRoleDefinition.Description" />
       <Member Id="P:Azure.Security.KeyVault.Administration.KeyVaultRoleDefinition.Id" />
@@ -360113,6 +360165,7 @@
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleDefinitionType.GetHashCode" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleDefinitionType.op_Equality(Azure.Security.KeyVault.Administration.KeyVaultRoleDefinitionType,Azure.Security.KeyVault.Administration.KeyVaultRoleDefinitionType)" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleDefinitionType.op_Implicit(System.String)~Azure.Security.KeyVault.Administration.KeyVaultRoleDefinitionType" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleDefinitionType.op_Implicit(System.String)~System.Nullable{Azure.Security.KeyVault.Administration.KeyVaultRoleDefinitionType}" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleDefinitionType.op_Inequality(Azure.Security.KeyVault.Administration.KeyVaultRoleDefinitionType,Azure.Security.KeyVault.Administration.KeyVaultRoleDefinitionType)" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleDefinitionType.ToString" />
       <Member Id="P:Azure.Security.KeyVault.Administration.KeyVaultRoleDefinitionType.MicrosoftAuthorizationRoleDefinitions" />
@@ -360125,6 +360178,7 @@
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleScope.GetHashCode" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleScope.op_Equality(Azure.Security.KeyVault.Administration.KeyVaultRoleScope,Azure.Security.KeyVault.Administration.KeyVaultRoleScope)" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleScope.op_Implicit(System.String)~Azure.Security.KeyVault.Administration.KeyVaultRoleScope" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleScope.op_Implicit(System.String)~System.Nullable{Azure.Security.KeyVault.Administration.KeyVaultRoleScope}" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleScope.op_Inequality(Azure.Security.KeyVault.Administration.KeyVaultRoleScope,Azure.Security.KeyVault.Administration.KeyVaultRoleScope)" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleScope.ToString" />
       <Member Id="P:Azure.Security.KeyVault.Administration.KeyVaultRoleScope.Global" />
@@ -360137,6 +360191,7 @@
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleType.GetHashCode" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleType.op_Equality(Azure.Security.KeyVault.Administration.KeyVaultRoleType,Azure.Security.KeyVault.Administration.KeyVaultRoleType)" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleType.op_Implicit(System.String)~Azure.Security.KeyVault.Administration.KeyVaultRoleType" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleType.op_Implicit(System.String)~System.Nullable{Azure.Security.KeyVault.Administration.KeyVaultRoleType}" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleType.op_Inequality(Azure.Security.KeyVault.Administration.KeyVaultRoleType,Azure.Security.KeyVault.Administration.KeyVaultRoleType)" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultRoleType.ToString" />
       <Member Id="P:Azure.Security.KeyVault.Administration.KeyVaultRoleType.BuiltInRole" />
@@ -360163,6 +360218,16 @@
     </Type>
     <Type Name="Azure.Security.KeyVault.Administration.KeyVaultSetting" Id="T:Azure.Security.KeyVault.Administration.KeyVaultSetting">
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultSetting.#ctor(System.String,System.Boolean)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultSetting.JsonModelCreateCore(System.Text.Json.Utf8JsonReader@,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultSetting.JsonModelWriteCore(System.Text.Json.Utf8JsonWriter,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultSetting.op_Explicit(Azure.Response)~Azure.Security.KeyVault.Administration.KeyVaultSetting" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultSetting.PersistableModelCreateCore(System.BinaryData,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultSetting.PersistableModelWriteCore(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultSetting.System#ClientModel#Primitives#IJsonModel&lt;Azure#Security#KeyVault#Administration#KeyVaultSetting&gt;#Create(System.Text.Json.Utf8JsonReader@,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultSetting.System#ClientModel#Primitives#IJsonModel&lt;Azure#Security#KeyVault#Administration#KeyVaultSetting&gt;#Write(System.Text.Json.Utf8JsonWriter,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultSetting.System#ClientModel#Primitives#IPersistableModel&lt;Azure#Security#KeyVault#Administration#KeyVaultSetting&gt;#Create(System.BinaryData,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultSetting.System#ClientModel#Primitives#IPersistableModel&lt;Azure#Security#KeyVault#Administration#KeyVaultSetting&gt;#GetFormatFromOptions(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultSetting.System#ClientModel#Primitives#IPersistableModel&lt;Azure#Security#KeyVault#Administration#KeyVaultSetting&gt;#Write(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultSetting.ToString" />
       <Member Id="P:Azure.Security.KeyVault.Administration.KeyVaultSetting.Name" />
       <Member Id="P:Azure.Security.KeyVault.Administration.KeyVaultSetting.SettingType" />
@@ -360187,6 +360252,7 @@
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultSettingType.GetHashCode" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultSettingType.op_Equality(Azure.Security.KeyVault.Administration.KeyVaultSettingType,Azure.Security.KeyVault.Administration.KeyVaultSettingType)" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultSettingType.op_Implicit(System.String)~Azure.Security.KeyVault.Administration.KeyVaultSettingType" />
+      <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultSettingType.op_Implicit(System.String)~System.Nullable{Azure.Security.KeyVault.Administration.KeyVaultSettingType}" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultSettingType.op_Inequality(Azure.Security.KeyVault.Administration.KeyVaultSettingType,Azure.Security.KeyVault.Administration.KeyVaultSettingType)" />
       <Member Id="M:Azure.Security.KeyVault.Administration.KeyVaultSettingType.ToString" />
       <Member Id="P:Azure.Security.KeyVault.Administration.KeyVaultSettingType.Boolean" />
@@ -360726,6 +360792,7 @@
       <Member Id="P:Azure.Security.KeyVault.Keys.KeyClientOptions.Version" />
     </Type>
     <Type Name="Azure.Security.KeyVault.Keys.KeyClientOptions/ServiceVersion" Id="T:Azure.Security.KeyVault.Keys.KeyClientOptions.ServiceVersion">
+      <Member Id="F:Azure.Security.KeyVault.Keys.KeyClientOptions.ServiceVersion.V2025_07_01" />
       <Member Id="F:Azure.Security.KeyVault.Keys.KeyClientOptions.ServiceVersion.V7_0" />
       <Member Id="F:Azure.Security.KeyVault.Keys.KeyClientOptions.ServiceVersion.V7_1" />
       <Member Id="F:Azure.Security.KeyVault.Keys.KeyClientOptions.ServiceVersion.V7_2" />
@@ -360946,6 +361013,7 @@
       <Member Id="P:Azure.Security.KeyVault.Keys.Cryptography.CryptographyClientOptions.Version" />
     </Type>
     <Type Name="Azure.Security.KeyVault.Keys.Cryptography.CryptographyClientOptions/ServiceVersion" Id="T:Azure.Security.KeyVault.Keys.Cryptography.CryptographyClientOptions.ServiceVersion">
+      <Member Id="F:Azure.Security.KeyVault.Keys.Cryptography.CryptographyClientOptions.ServiceVersion.V2025_07_01" />
       <Member Id="F:Azure.Security.KeyVault.Keys.Cryptography.CryptographyClientOptions.ServiceVersion.V7_0" />
       <Member Id="F:Azure.Security.KeyVault.Keys.Cryptography.CryptographyClientOptions.ServiceVersion.V7_1" />
       <Member Id="F:Azure.Security.KeyVault.Keys.Cryptography.CryptographyClientOptions.ServiceVersion.V7_2" />
@@ -416088,6 +416156,10 @@
       <Member Id="M:Microsoft.Extensions.Azure.KeyClientBuilderExtensions.AddKeyClient``1(``0,System.Uri)" />
       <Member Id="M:Microsoft.Extensions.Azure.KeyClientBuilderExtensions.AddKeyClient``2(``0,``1)" />
     </Type>
+    <Type Name="Microsoft.Extensions.Azure.KeyVaultAdministrationClientBuilderExtensions" Id="T:Microsoft.Extensions.Azure.KeyVaultAdministrationClientBuilderExtensions">
+      <Member Id="M:Microsoft.Extensions.Azure.KeyVaultAdministrationClientBuilderExtensions.AddKeyVaultAccessControlClient``1(``0,System.Uri)" />
+      <Member Id="M:Microsoft.Extensions.Azure.KeyVaultAdministrationClientBuilderExtensions.AddKeyVaultAccessControlClient``2(``0,``1)" />
+    </Type>
     <Type Name="Microsoft.Extensions.Azure.QuestionAnsweringClientExtensions" Id="T:Microsoft.Extensions.Azure.QuestionAnsweringClientExtensions">
       <Member Id="M:Microsoft.Extensions.Azure.QuestionAnsweringClientExtensions.AddQuestionAnsweringClient``1(``0,System.Uri,Azure.AzureKeyCredential)" />
       <Member Id="M:Microsoft.Extensions.Azure.QuestionAnsweringClientExtensions.AddQuestionAnsweringClient``2(``0,``1)" />
@@ -416279,6 +416351,8 @@
       <Member Id="M:Microsoft.Extensions.Configuration.AzureKeyVaultConfigurationExtensions.AddAzureKeyVault(Microsoft.Extensions.Configuration.IConfigurationBuilder,System.Uri,Azure.Core.TokenCredential)" />
       <Member Id="M:Microsoft.Extensions.Configuration.AzureKeyVaultConfigurationExtensions.AddAzureKeyVault(Microsoft.Extensions.Configuration.IConfigurationBuilder,System.Uri,Azure.Core.TokenCredential,Azure.Extensions.AspNetCore.Configuration.Secrets.AzureKeyVaultConfigurationOptions)" />
       <Member Id="M:Microsoft.Extensions.Configuration.AzureKeyVaultConfigurationExtensions.AddAzureKeyVault(Microsoft.Extensions.Configuration.IConfigurationBuilder,System.Uri,Azure.Core.TokenCredential,Azure.Extensions.AspNetCore.Configuration.Secrets.KeyVaultSecretManager)" />
+      <Member Id="M:Microsoft.Extensions.Configuration.AzureKeyVaultConfigurationExtensions.AddKeyVaultSecrets(Microsoft.Extensions.Configuration.IConfigurationBuilder,System.String)" />
+      <Member Id="M:Microsoft.Extensions.Configuration.AzureKeyVaultConfigurationExtensions.AddKeyVaultSecrets(Microsoft.Extensions.Configuration.IConfigurationBuilder,System.String,System.Action{Azure.Security.KeyVault.Secrets.SecretClientSettings})" />
     </Type>
   </Namespace>
   <Namespace Name="Microsoft.Extensions.DependencyInjection">

@@ -7,6 +7,7 @@
   <AssemblyInfo>
     <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <AssemblyVersion>1.1.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>System.Object</BaseTypeName>
@@ -37,36 +38,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Parameters>
-        <Parameter Name="name" Type="Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSkuName" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="name" Type="Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSkuName" />
       </Parameters>
       <Docs>
         <param name="name"> The name of the SKU. </param>
         <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSku" />. </summary>
         <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName=".ctor">
-      <MemberSignature Language="C#" Value="public DurableTaskSchedulerSku (string name);" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig specialname rtspecialname instance void .ctor(string name) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSku.#ctor(System.String)" />
-      <MemberSignature Language="VB.NET" Value="Public Sub New (name As String)" />
-      <MemberSignature Language="F#" Value="new Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSku : string -&gt; Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSku" Usage="new Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSku name" />
-      <MemberType>Constructor</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
-        <AssemblyVersion>1.0.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <Parameters>
-        <Parameter Name="name" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="name"> The name of the SKU. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSku" />. </summary>
-        <remarks>To be added.</remarks>
-        <exception cref="T:System.ArgumentNullException">
-          <paramref name="name" /> is null. </exception>
       </Docs>
     </Member>
     <Member MemberName="Capacity">
@@ -79,6 +59,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Nullable&lt;System.Int32&gt;</ReturnType>
@@ -99,13 +80,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSku</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="reader" Type="System.Text.Json.Utf8JsonReader" RefType="ref" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="options" Type="System.ClientModel.Primitives.ModelReaderWriterOptions" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="reader" Type="System.Text.Json.Utf8JsonReader" RefType="ref" />
+        <Parameter Name="options" Type="System.ClientModel.Primitives.ModelReaderWriterOptions" />
       </Parameters>
       <Docs>
         <param name="reader"> The JSON reader. </param>
@@ -125,6 +107,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Void</ReturnType>
@@ -141,23 +124,19 @@
       </Docs>
     </Member>
     <Member MemberName="Name">
-      <MemberSignature Language="C#" Value="public Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSkuName Name { get; set; }" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="ILAsm" Value=".property instance valuetype Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSkuName Name" FrameworkAlternate="azure-dotnet" />
+      <MemberSignature Language="C#" Value="public Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSkuName Name { get; set; }" />
+      <MemberSignature Language="ILAsm" Value=".property instance valuetype Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSkuName Name" />
       <MemberSignature Language="DocId" Value="P:Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSku.Name" />
-      <MemberSignature Language="VB.NET" Value="Public Property Name As DurableTaskSchedulerSkuName" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="F#" Value="member this.Name : Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSkuName with get, set" Usage="Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSku.Name" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="C#" Value="public string Name { get; set; }" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="ILAsm" Value=".property instance string Name" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="VB.NET" Value="Public Property Name As String" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="F#" Value="member this.Name : string with get, set" Usage="Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSku.Name" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="VB.NET" Value="Public Property Name As DurableTaskSchedulerSkuName" />
+      <MemberSignature Language="F#" Value="member this.Name : Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSkuName with get, set" Usage="Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSku.Name" />
       <MemberType>Property</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
-        <ReturnType FrameworkAlternate="azure-dotnet">Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSkuName</ReturnType>
-        <ReturnType FrameworkAlternate="azure-dotnet-preview">System.String</ReturnType>
+        <ReturnType>Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSkuName</ReturnType>
       </ReturnValue>
       <Docs>
         <summary> The name of the SKU. </summary>
@@ -175,13 +154,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSku</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="data" Type="System.BinaryData" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="options" Type="System.ClientModel.Primitives.ModelReaderWriterOptions" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="data" Type="System.BinaryData" />
+        <Parameter Name="options" Type="System.ClientModel.Primitives.ModelReaderWriterOptions" />
       </Parameters>
       <Docs>
         <param name="data"> The data to parse. </param>
@@ -201,12 +181,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.BinaryData</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="options" Type="System.ClientModel.Primitives.ModelReaderWriterOptions" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="options" Type="System.ClientModel.Primitives.ModelReaderWriterOptions" />
       </Parameters>
       <Docs>
         <param name="options"> The client options for reading and writing models. </param>
@@ -225,6 +206,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Nullable&lt;Azure.ResourceManager.DurableTask.Models.DurableTaskResourceRedundancyState&gt;</ReturnType>
@@ -248,6 +230,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSku</ReturnType>
@@ -280,6 +263,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Void</ReturnType>
@@ -311,6 +295,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DurableTask.Models.DurableTaskSchedulerSku</ReturnType>
@@ -343,6 +328,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.String</ReturnType>
@@ -372,6 +358,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DurableTask</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.BinaryData</ReturnType>

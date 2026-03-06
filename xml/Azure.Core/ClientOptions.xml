@@ -52,6 +52,7 @@
     <AssemblyVersion>1.50.0.0</AssemblyVersion>
     <AssemblyVersion>1.51.0.0</AssemblyVersion>
     <AssemblyVersion>1.51.1.0</AssemblyVersion>
+    <AssemblyVersion>1.52.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>System.Object</BaseTypeName>
@@ -73,6 +74,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Core</AssemblyName>
         <AssemblyVersion>1.51.1.0</AssemblyVersion>
+        <AssemblyVersion>1.52.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Parameters />
       <Docs>
@@ -92,6 +94,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Core</AssemblyName>
         <AssemblyVersion>1.51.1.0</AssemblyVersion>
+        <AssemblyVersion>1.52.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Parameters>
         <Parameter Name="diagnostics" Type="Azure.Core.DiagnosticsOptions" />
@@ -115,6 +118,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Core</AssemblyName>
         <AssemblyVersion>1.51.1.0</AssemblyVersion>
+        <AssemblyVersion>1.52.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Parameters>
         <Parameter Name="section" Type="Microsoft.Extensions.Configuration.IConfigurationSection" />
@@ -140,6 +144,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Core</AssemblyName>
         <AssemblyVersion>1.51.1.0</AssemblyVersion>
+        <AssemblyVersion>1.52.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Void</ReturnType>
@@ -169,6 +174,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Core</AssemblyName>
         <AssemblyVersion>1.51.1.0</AssemblyVersion>
+        <AssemblyVersion>1.52.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Core.ClientOptions</ReturnType>
@@ -192,6 +198,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Core</AssemblyName>
         <AssemblyVersion>1.51.1.0</AssemblyVersion>
+        <AssemblyVersion>1.52.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Core.DiagnosticsOptions</ReturnType>
@@ -214,6 +221,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Core</AssemblyName>
         <AssemblyVersion>1.51.1.0</AssemblyVersion>
+        <AssemblyVersion>1.52.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
         <Attribute>
@@ -246,6 +254,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Core</AssemblyName>
         <AssemblyVersion>1.51.1.0</AssemblyVersion>
+        <AssemblyVersion>1.52.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
         <Attribute>
@@ -264,6 +273,32 @@
         <inheritdoc />
       </Docs>
     </Member>
+    <Member MemberName="MaxApplicationIdLength">
+      <MemberSignature Language="C#" Value="protected int MaxApplicationIdLength { get; set; }" />
+      <MemberSignature Language="ILAsm" Value=".property instance int32 MaxApplicationIdLength" />
+      <MemberSignature Language="DocId" Value="P:Azure.Core.ClientOptions.MaxApplicationIdLength" />
+      <MemberSignature Language="VB.NET" Value="Protected Property MaxApplicationIdLength As Integer" />
+      <MemberSignature Language="F#" Value="member this.MaxApplicationIdLength : int with get, set" Usage="Azure.Core.ClientOptions.MaxApplicationIdLength" />
+      <MemberType>Property</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.Core</AssemblyName>
+        <AssemblyVersion>1.52.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>System.Int32</ReturnType>
+      </ReturnValue>
+      <Docs>
+        <summary>
+            Gets or sets the maximum allowed length for <see cref="P:Azure.Core.DiagnosticsOptions.ApplicationId" />.
+            </summary>
+        <value>To be added.</value>
+        <remarks>
+            The default value is 24 characters. SDK authors can increase this
+            in their derived <see cref="T:Azure.Core.ClientOptions" /> constructor to accommodate longer application identifiers.
+            </remarks>
+        <exception cref="T:System.ArgumentOutOfRangeException">Thrown when the value is less than 24.</exception>
+      </Docs>
+    </Member>
     <Member MemberName="Retry">
       <MemberSignature Language="C#" Value="public Azure.Core.RetryOptions Retry { get; }" />
       <MemberSignature Language="ILAsm" Value=".property instance class Azure.Core.RetryOptions Retry" />
@@ -274,6 +309,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Core</AssemblyName>
         <AssemblyVersion>1.51.1.0</AssemblyVersion>
+        <AssemblyVersion>1.52.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Core.RetryOptions</ReturnType>
@@ -296,6 +332,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Core</AssemblyName>
         <AssemblyVersion>1.51.1.0</AssemblyVersion>
+        <AssemblyVersion>1.52.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Core.Pipeline.HttpPipelinePolicy</ReturnType>
@@ -321,6 +358,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Core</AssemblyName>
         <AssemblyVersion>1.51.1.0</AssemblyVersion>
+        <AssemblyVersion>1.52.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
         <Attribute>
@@ -349,6 +387,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Core</AssemblyName>
         <AssemblyVersion>1.51.1.0</AssemblyVersion>
+        <AssemblyVersion>1.52.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Core.Pipeline.HttpPipelineTransport</ReturnType>
