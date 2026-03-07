@@ -1,12 +1,12 @@
 ---
 title: Azure Provisioning client library for .NET
 keywords: Azure, dotnet, SDK, API, Azure.Provisioning, provisioning
-ms.date: 01/27/2026
+ms.date: 03/07/2026
 ms.topic: reference
 ms.devlang: dotnet
 ms.service: provisioning
 ---
-# Azure Provisioning client library for .NET - version 1.5.0-beta.1 
+# Azure Provisioning client library for .NET - version 1.6.0-alpha.20260306.1 
 
 
 `Azure.Provisioning` makes it easy to declaratively specify Azure infrastructure natively in .NET.
@@ -330,7 +330,7 @@ StorageAccount storage =
         AllowBlobPublicAccess = false
     };
 infra.Add(storage);
-BlobService blobs = new(nameof(blobs)) { Parent = storage };
+BlobService blobs = new(nameof(blobs), BlobService.ResourceVersions.V2024_01_01) { Parent = storage };
 infra.Add(blobs);
 
 // Grab the endpoint
@@ -482,7 +482,7 @@ more information, see the [Code of Conduct FAQ][coc_faq] or contact
 <opencode@microsoft.com> with any other questions or comments.
 
 <!-- LINKS -->
-[cg]: https://github.com/Azure/azure-sdk-for-net/blob/Azure.Provisioning_1.5.0-beta.1/sdk/resourcemanager/Azure.ResourceManager/docs/CONTRIBUTING.md
+[cg]: https://github.com/Azure/azure-sdk-for-net/blob/main/sdk/resourcemanager/Azure.ResourceManager/docs/CONTRIBUTING.md
 [coc]: https://opensource.microsoft.com/codeofconduct/
 [coc_faq]: https://opensource.microsoft.com/codeofconduct/faq/
 
