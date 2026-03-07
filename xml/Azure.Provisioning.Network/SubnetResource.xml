@@ -7,6 +7,7 @@
   <AssemblyInfo>
     <AssemblyName>Azure.Provisioning.Network</AssemblyName>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <AssemblyVersion>1.1.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>Azure.Provisioning.Primitives.ProvisionableResource</BaseTypeName>
@@ -29,6 +30,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Parameters>
         <Parameter Name="bicepIdentifier" Type="System.String" />
@@ -58,6 +60,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.BicepValue&lt;System.String&gt;</ReturnType>
@@ -80,6 +83,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.BicepList&lt;System.String&gt;</ReturnType>
@@ -102,6 +106,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.BicepList&lt;Azure.Provisioning.Network.ApplicationGatewayIPConfiguration&gt;</ReturnType>
@@ -124,6 +129,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.BicepValue&lt;System.Boolean&gt;</ReturnType>
@@ -147,6 +153,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Void</ReturnType>
@@ -169,6 +176,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.BicepList&lt;Azure.Provisioning.Network.ServiceDelegation&gt;</ReturnType>
@@ -191,6 +199,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.BicepValue&lt;Azure.ETag&gt;</ReturnType>
@@ -213,6 +222,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.Network.SubnetResource</ReturnType>
@@ -246,6 +256,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
         <Attribute>
@@ -275,6 +286,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.BicepValue&lt;Azure.Core.ResourceIdentifier&gt;</ReturnType>
@@ -297,6 +309,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.BicepList&lt;Azure.Provisioning.Resources.WritableSubResource&gt;</ReturnType>
@@ -319,6 +332,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.BicepList&lt;Azure.Provisioning.Network.IpamPoolPrefixAllocation&gt;</ReturnType>
@@ -341,6 +355,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.BicepList&lt;Azure.Provisioning.Network.NetworkIPConfigurationProfile&gt;</ReturnType>
@@ -363,6 +378,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.BicepList&lt;Azure.Provisioning.Network.NetworkIPConfiguration&gt;</ReturnType>
@@ -386,6 +402,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.BicepValue&lt;System.String&gt;</ReturnType>
@@ -408,6 +425,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.BicepValue&lt;Azure.Core.ResourceIdentifier&gt;</ReturnType>
@@ -430,6 +448,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.Network.NetworkSecurityGroup</ReturnType>
@@ -452,6 +471,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.Network.VirtualNetwork</ReturnType>
@@ -474,6 +494,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.BicepValue&lt;Azure.Provisioning.Network.VirtualNetworkPrivateEndpointNetworkPolicy&gt;</ReturnType>
@@ -497,6 +518,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.BicepList&lt;Azure.Provisioning.Network.PrivateEndpoint&gt;</ReturnType>
@@ -519,6 +541,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.BicepValue&lt;Azure.Provisioning.Network.VirtualNetworkPrivateLinkServiceNetworkPolicy&gt;</ReturnType>
@@ -542,6 +565,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.BicepValue&lt;Azure.Provisioning.Network.NetworkProvisioningState&gt;</ReturnType>
@@ -564,6 +588,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.BicepValue&lt;System.String&gt;</ReturnType>
@@ -587,6 +612,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.BicepList&lt;Azure.Provisioning.Network.ResourceNavigationLink&gt;</ReturnType>
@@ -609,6 +635,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.Network.RouteTable</ReturnType>
@@ -631,6 +658,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.BicepList&lt;Azure.Provisioning.Network.ServiceAssociationLink&gt;</ReturnType>
@@ -653,6 +681,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.BicepList&lt;Azure.Provisioning.Network.ServiceEndpointPolicy&gt;</ReturnType>
@@ -675,6 +704,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.BicepList&lt;Azure.Provisioning.Network.ServiceEndpointProperties&gt;</ReturnType>
@@ -682,6 +712,29 @@
       <Docs>
         <summary>
             An array of service endpoints.
+            </summary>
+        <value>To be added.</value>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="ServiceGatewayId">
+      <MemberSignature Language="C#" Value="public Azure.Provisioning.BicepValue&lt;Azure.Core.ResourceIdentifier&gt; ServiceGatewayId { get; set; }" />
+      <MemberSignature Language="ILAsm" Value=".property instance class Azure.Provisioning.BicepValue`1&lt;class Azure.Core.ResourceIdentifier&gt; ServiceGatewayId" />
+      <MemberSignature Language="DocId" Value="P:Azure.Provisioning.Network.SubnetResource.ServiceGatewayId" />
+      <MemberSignature Language="VB.NET" Value="Public Property ServiceGatewayId As BicepValue(Of ResourceIdentifier)" />
+      <MemberSignature Language="F#" Value="member this.ServiceGatewayId : Azure.Provisioning.BicepValue&lt;Azure.Core.ResourceIdentifier&gt; with get, set" Usage="Azure.Provisioning.Network.SubnetResource.ServiceGatewayId" />
+      <MemberType>Property</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.Provisioning.Network</AssemblyName>
+        <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.Provisioning.BicepValue&lt;Azure.Core.ResourceIdentifier&gt;</ReturnType>
+      </ReturnValue>
+      <Docs>
+        <summary>
+            Gets or sets Id.
             </summary>
         <value>To be added.</value>
         <remarks>To be added.</remarks>
@@ -697,6 +750,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Provisioning.Network</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Provisioning.BicepValue&lt;Azure.Provisioning.Network.SharingScope&gt;</ReturnType>

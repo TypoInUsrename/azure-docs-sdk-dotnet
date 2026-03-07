@@ -25,8 +25,18 @@
       <InterfaceName>System.IEquatable&lt;Azure.Search.Documents.Indexes.Models.EntityCategory&gt;</InterfaceName>
     </Interface>
   </Interfaces>
+  <Attributes>
+    <Attribute FrameworkAlternate="azure-dotnet-preview">
+      <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+      <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+    </Attribute>
+    <Attribute FrameworkAlternate="azure-dotnet-preview">
+      <AttributeName Language="C#">[System.Obsolete("This type is deprecated. Use EntityRecognitionSkill with SkillVersion.V3 instead.")]</AttributeName>
+      <AttributeName Language="F#">[&lt;System.Obsolete("This type is deprecated. Use EntityRecognitionSkill with SkillVersion.V3 instead.")&gt;]</AttributeName>
+    </Attribute>
+  </Attributes>
   <Docs>
-    <summary> A string indicating what entity categories to return. </summary>
+    <summary> Deprecated. A string indicating what entity categories to return. </summary>
     <remarks>To be added.</remarks>
   </Docs>
   <Members>
