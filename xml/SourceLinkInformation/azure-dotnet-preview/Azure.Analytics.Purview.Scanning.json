@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.Analytics.Purview.Scanning",
   "GUID": "BDD7F059AC7045D6B4D33EC2C563D7B1FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -15,7 +15,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewClassificationRuleClient.GetPropertiesAsync(Azure.RequestOptions)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Customizations/PurviewClassificationRuleClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Generated/PurviewClassificationRuleClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewClassificationRuleClient.GetProperties(Azure.RequestOptions)",
@@ -23,7 +23,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewClassificationRuleClient.CreateOrUpdateAsync(Azure.Core.RequestContent,Azure.RequestOptions)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Customizations/PurviewClassificationRuleClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Generated/PurviewClassificationRuleClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewClassificationRuleClient.CreateOrUpdate(Azure.Core.RequestContent,Azure.RequestOptions)",
@@ -31,7 +31,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewClassificationRuleClient.DeleteAsync(Azure.RequestOptions)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Customizations/PurviewClassificationRuleClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Generated/PurviewClassificationRuleClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewClassificationRuleClient.Delete(Azure.RequestOptions)",
@@ -39,7 +39,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewClassificationRuleClient.TagVersionAsync(System.Int32,System.String,Azure.RequestOptions)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Customizations/PurviewClassificationRuleClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Generated/PurviewClassificationRuleClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewClassificationRuleClient.TagVersion(System.Int32,System.String,Azure.RequestOptions)",
@@ -77,7 +77,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewDataSourceClient.CreateOrUpdateAsync(Azure.Core.RequestContent,Azure.RequestOptions)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Customizations/PurviewDataSourceClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Generated/PurviewDataSourceClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewDataSourceClient.CreateOrUpdate(Azure.Core.RequestContent,Azure.RequestOptions)",
@@ -85,7 +85,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewDataSourceClient.GetPropertiesAsync(Azure.RequestOptions)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Customizations/PurviewDataSourceClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Generated/PurviewDataSourceClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewDataSourceClient.GetProperties(Azure.RequestOptions)",
@@ -93,7 +93,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewDataSourceClient.DeleteAsync(Azure.RequestOptions)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Customizations/PurviewDataSourceClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Generated/PurviewDataSourceClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewDataSourceClient.Delete(Azure.RequestOptions)",
@@ -127,7 +127,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewScanClient.GetFilterAsync(Azure.RequestOptions)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Customizations/PurviewScanClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Generated/PurviewScanClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewScanClient.GetFilter(Azure.RequestOptions)",
@@ -135,7 +135,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewScanClient.CreateOrUpdateFilterAsync(Azure.Core.RequestContent,Azure.RequestOptions)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Customizations/PurviewScanClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Generated/PurviewScanClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewScanClient.CreateOrUpdateFilter(Azure.Core.RequestContent,Azure.RequestOptions)",
@@ -143,7 +143,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewScanClient.CreateOrUpdateAsync(Azure.Core.RequestContent,Azure.RequestOptions)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Customizations/PurviewScanClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Generated/PurviewScanClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewScanClient.CreateOrUpdate(Azure.Core.RequestContent,Azure.RequestOptions)",
@@ -151,7 +151,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewScanClient.GetPropertiesAsync(Azure.RequestOptions)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Customizations/PurviewScanClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Generated/PurviewScanClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewScanClient.GetProperties(Azure.RequestOptions)",
@@ -159,7 +159,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewScanClient.DeleteAsync(Azure.RequestOptions)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Customizations/PurviewScanClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Generated/PurviewScanClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewScanClient.Delete(Azure.RequestOptions)",
@@ -167,7 +167,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewScanClient.RunScanAsync(System.String,Azure.RequestOptions,System.String)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Customizations/PurviewScanClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Generated/PurviewScanClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewScanClient.RunScan(System.String,Azure.RequestOptions,System.String)",
@@ -175,7 +175,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewScanClient.CancelScanAsync(System.String,Azure.RequestOptions)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Customizations/PurviewScanClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Generated/PurviewScanClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewScanClient.CancelScan(System.String,Azure.RequestOptions)",
@@ -183,7 +183,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewScanClient.GetTriggerAsync(Azure.RequestOptions)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Customizations/PurviewScanClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Generated/PurviewScanClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewScanClient.GetTrigger(Azure.RequestOptions)",
@@ -191,7 +191,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewScanClient.CreateOrUpdateTriggerAsync(Azure.Core.RequestContent,Azure.RequestOptions)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Customizations/PurviewScanClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Generated/PurviewScanClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewScanClient.CreateOrUpdateTrigger(Azure.Core.RequestContent,Azure.RequestOptions)",
@@ -199,7 +199,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewScanClient.DeleteTriggerAsync(Azure.RequestOptions)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Customizations/PurviewScanClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/13187319dc7dfc28270f41917a785fec01342775/sdk/purview/Azure.Analytics.Purview.Scanning/src/Generated/PurviewScanClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Scanning.PurviewScanClient.DeleteTrigger(Azure.RequestOptions)",

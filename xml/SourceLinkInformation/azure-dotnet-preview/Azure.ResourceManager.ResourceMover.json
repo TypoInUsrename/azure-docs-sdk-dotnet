@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.ResourceMover",
   "GUID": "6787B46879434475B5CC2C29CB713996FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -85,7 +85,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ResourceMover.MoverResourceSetResource.GetMoverResourceAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/656a54a9020e75db62effbe7a913b912259587ba/sdk/resourcemover/Azure.ResourceManager.ResourceMover/src/Customized/MoverResourceSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/656a54a9020e75db62effbe7a913b912259587ba/sdk/resourcemover/Azure.ResourceManager.ResourceMover/src/Generated/MoverResourceSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ResourceMover.MoverResourceSetResource.GetMoverResource(System.String,System.Threading.CancellationToken)",
@@ -93,7 +93,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ResourceMover.MoverResourceSetResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/656a54a9020e75db62effbe7a913b912259587ba/sdk/resourcemover/Azure.ResourceManager.ResourceMover/src/Customized/MoverResourceSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/656a54a9020e75db62effbe7a913b912259587ba/sdk/resourcemover/Azure.ResourceManager.ResourceMover/src/Generated/MoverResourceSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ResourceMover.MoverResourceSetResource.Get(System.Threading.CancellationToken)",
@@ -101,7 +101,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ResourceMover.MoverResourceSetResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/656a54a9020e75db62effbe7a913b912259587ba/sdk/resourcemover/Azure.ResourceManager.ResourceMover/src/Customized/MoverResourceSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/656a54a9020e75db62effbe7a913b912259587ba/sdk/resourcemover/Azure.ResourceManager.ResourceMover/src/Generated/MoverResourceSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ResourceMover.MoverResourceSetResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -109,7 +109,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ResourceMover.MoverResourceSetResource.UpdateAsync(Azure.ResourceManager.ResourceMover.Models.MoverResourceSetPatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/656a54a9020e75db62effbe7a913b912259587ba/sdk/resourcemover/Azure.ResourceManager.ResourceMover/src/Customized/MoverResourceSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/656a54a9020e75db62effbe7a913b912259587ba/sdk/resourcemover/Azure.ResourceManager.ResourceMover/src/Generated/MoverResourceSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ResourceMover.MoverResourceSetResource.Update(Azure.ResourceManager.ResourceMover.Models.MoverResourceSetPatch,System.Threading.CancellationToken)",
@@ -117,7 +117,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ResourceMover.MoverResourceSetResource.PrepareAsync(Azure.WaitUntil,Azure.ResourceManager.ResourceMover.Models.MoverPrepareContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/656a54a9020e75db62effbe7a913b912259587ba/sdk/resourcemover/Azure.ResourceManager.ResourceMover/src/Customized/MoverResourceSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/656a54a9020e75db62effbe7a913b912259587ba/sdk/resourcemover/Azure.ResourceManager.ResourceMover/src/Generated/MoverResourceSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ResourceMover.MoverResourceSetResource.Prepare(Azure.WaitUntil,Azure.ResourceManager.ResourceMover.Models.MoverPrepareContent,System.Threading.CancellationToken)",
@@ -125,7 +125,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ResourceMover.MoverResourceSetResource.InitiateMoveAsync(Azure.WaitUntil,Azure.ResourceManager.ResourceMover.Models.MoverResourceMoveContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/656a54a9020e75db62effbe7a913b912259587ba/sdk/resourcemover/Azure.ResourceManager.ResourceMover/src/Customized/MoverResourceSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/656a54a9020e75db62effbe7a913b912259587ba/sdk/resourcemover/Azure.ResourceManager.ResourceMover/src/Generated/MoverResourceSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ResourceMover.MoverResourceSetResource.InitiateMove(Azure.WaitUntil,Azure.ResourceManager.ResourceMover.Models.MoverResourceMoveContent,System.Threading.CancellationToken)",
@@ -133,7 +133,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ResourceMover.MoverResourceSetResource.CommitAsync(Azure.WaitUntil,Azure.ResourceManager.ResourceMover.Models.MoverCommitContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/656a54a9020e75db62effbe7a913b912259587ba/sdk/resourcemover/Azure.ResourceManager.ResourceMover/src/Customized/MoverResourceSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/656a54a9020e75db62effbe7a913b912259587ba/sdk/resourcemover/Azure.ResourceManager.ResourceMover/src/Generated/MoverResourceSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ResourceMover.MoverResourceSetResource.Commit(Azure.WaitUntil,Azure.ResourceManager.ResourceMover.Models.MoverCommitContent,System.Threading.CancellationToken)",
@@ -141,7 +141,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ResourceMover.MoverResourceSetResource.DiscardAsync(Azure.WaitUntil,Azure.ResourceManager.ResourceMover.Models.MoverDiscardContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/656a54a9020e75db62effbe7a913b912259587ba/sdk/resourcemover/Azure.ResourceManager.ResourceMover/src/Customized/MoverResourceSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/656a54a9020e75db62effbe7a913b912259587ba/sdk/resourcemover/Azure.ResourceManager.ResourceMover/src/Generated/MoverResourceSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ResourceMover.MoverResourceSetResource.Discard(Azure.WaitUntil,Azure.ResourceManager.ResourceMover.Models.MoverDiscardContent,System.Threading.CancellationToken)",
@@ -149,7 +149,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ResourceMover.MoverResourceSetResource.ResolveDependenciesAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/656a54a9020e75db62effbe7a913b912259587ba/sdk/resourcemover/Azure.ResourceManager.ResourceMover/src/Customized/MoverResourceSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/656a54a9020e75db62effbe7a913b912259587ba/sdk/resourcemover/Azure.ResourceManager.ResourceMover/src/Generated/MoverResourceSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ResourceMover.MoverResourceSetResource.ResolveDependencies(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -157,7 +157,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ResourceMover.MoverResourceSetResource.BulkRemoveAsync(Azure.WaitUntil,Azure.ResourceManager.ResourceMover.Models.MoverBulkRemoveContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/656a54a9020e75db62effbe7a913b912259587ba/sdk/resourcemover/Azure.ResourceManager.ResourceMover/src/Customized/MoverResourceSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/656a54a9020e75db62effbe7a913b912259587ba/sdk/resourcemover/Azure.ResourceManager.ResourceMover/src/Generated/MoverResourceSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ResourceMover.MoverResourceSetResource.BulkRemove(Azure.WaitUntil,Azure.ResourceManager.ResourceMover.Models.MoverBulkRemoveContent,System.Threading.CancellationToken)",
@@ -165,7 +165,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ResourceMover.MoverResourceSetResource.GetRequiredForResourcesAsync(Azure.Core.ResourceIdentifier,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/656a54a9020e75db62effbe7a913b912259587ba/sdk/resourcemover/Azure.ResourceManager.ResourceMover/src/Customized/MoverResourceSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/656a54a9020e75db62effbe7a913b912259587ba/sdk/resourcemover/Azure.ResourceManager.ResourceMover/src/Generated/MoverResourceSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ResourceMover.MoverResourceSetResource.GetRequiredForResources(Azure.Core.ResourceIdentifier,System.Threading.CancellationToken)",

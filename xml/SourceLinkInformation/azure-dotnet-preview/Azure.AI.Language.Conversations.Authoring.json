@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.AI.Language.Conversations.Authoring",
   "GUID": "5A73351C212A4792A4CDC8AF14A5207DFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -505,7 +505,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringDeployment.GetDeploymentAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringDeployment.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringDeployment.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringDeployment.GetDeployment(System.Threading.CancellationToken)",
@@ -513,7 +513,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringDeployment.GetDeploymentAsync(Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringDeployment.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringDeployment.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringDeployment.GetDeployment(Azure.RequestContext)",
@@ -521,7 +521,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringDeployment.GetDeploymentDeleteFromResourcesStatusAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringDeployment.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringDeployment.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringDeployment.GetDeploymentDeleteFromResourcesStatus(System.String,System.Threading.CancellationToken)",
@@ -529,7 +529,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringDeployment.GetDeploymentDeleteFromResourcesStatusAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringDeployment.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringDeployment.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringDeployment.GetDeploymentDeleteFromResourcesStatus(System.String,Azure.RequestContext)",
@@ -537,7 +537,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringDeployment.GetDeploymentStatusAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringDeployment.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringDeployment.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringDeployment.GetDeploymentStatus(System.String,System.Threading.CancellationToken)",
@@ -545,7 +545,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringDeployment.GetDeploymentStatusAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringDeployment.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringDeployment.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringDeployment.GetDeploymentStatus(System.String,Azure.RequestContext)",
@@ -553,7 +553,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringDeployment.DeployProjectAsync(Azure.WaitUntil,Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringDeployment.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringDeployment.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringDeployment.DeployProject(Azure.WaitUntil,Azure.Core.RequestContent,Azure.RequestContext)",
@@ -561,7 +561,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringDeployment.DeleteDeploymentAsync(Azure.WaitUntil,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringDeployment.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringDeployment.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringDeployment.DeleteDeployment(Azure.WaitUntil,Azure.RequestContext)",
@@ -569,7 +569,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringDeployment.DeleteDeploymentFromResourcesAsync(Azure.WaitUntil,Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProjectResourceIds,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringDeployment.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringDeployment.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringDeployment.DeleteDeploymentFromResources(Azure.WaitUntil,Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProjectResourceIds,System.Threading.CancellationToken)",
@@ -577,7 +577,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringDeployment.DeleteDeploymentFromResourcesAsync(Azure.WaitUntil,Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringDeployment.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringDeployment.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringDeployment.DeleteDeploymentFromResources(Azure.WaitUntil,Azure.Core.RequestContent,Azure.RequestContext)",
@@ -615,7 +615,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetAssignProjectResourcesStatusAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetAssignProjectResourcesStatus(System.String,System.Threading.CancellationToken)",
@@ -623,7 +623,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetAssignProjectResourcesStatusAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetAssignProjectResourcesStatus(System.String,Azure.RequestContext)",
@@ -631,7 +631,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetUnassignProjectResourcesStatusAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetUnassignProjectResourcesStatus(System.String,System.Threading.CancellationToken)",
@@ -639,7 +639,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetUnassignProjectResourcesStatusAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetUnassignProjectResourcesStatus(System.String,Azure.RequestContext)",
@@ -647,7 +647,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetSwapDeploymentsStatusAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetSwapDeploymentsStatus(System.String,System.Threading.CancellationToken)",
@@ -655,7 +655,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetSwapDeploymentsStatusAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetSwapDeploymentsStatus(System.String,Azure.RequestContext)",
@@ -663,7 +663,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetProjectAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetProject(System.Threading.CancellationToken)",
@@ -671,7 +671,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetProjectAsync(Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetProject(Azure.RequestContext)",
@@ -679,7 +679,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetProjectDeletionStatusAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetProjectDeletionStatus(System.String,System.Threading.CancellationToken)",
@@ -687,7 +687,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetProjectDeletionStatusAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetProjectDeletionStatus(System.String,Azure.RequestContext)",
@@ -695,7 +695,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetImportStatusAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetImportStatus(System.String,System.Threading.CancellationToken)",
@@ -703,7 +703,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetImportStatusAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetImportStatus(System.String,Azure.RequestContext)",
@@ -711,7 +711,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetExportStatusAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetExportStatus(System.String,System.Threading.CancellationToken)",
@@ -719,7 +719,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetExportStatusAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetExportStatus(System.String,Azure.RequestContext)",
@@ -727,7 +727,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.CopyProjectAuthorizationAsync(Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProjectKind,System.String,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.CopyProjectAuthorization(Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProjectKind,System.String,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
@@ -735,7 +735,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.CopyProjectAuthorizationAsync(Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.CopyProjectAuthorization(Azure.Core.RequestContent,Azure.RequestContext)",
@@ -743,7 +743,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetCopyProjectStatusAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetCopyProjectStatus(System.String,System.Threading.CancellationToken)",
@@ -751,7 +751,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetCopyProjectStatusAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetCopyProjectStatus(System.String,Azure.RequestContext)",
@@ -759,7 +759,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetTrainingStatusAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetTrainingStatus(System.String,System.Threading.CancellationToken)",
@@ -767,7 +767,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetTrainingStatusAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.GetTrainingStatus(System.String,Azure.RequestContext)",
@@ -775,7 +775,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.CreateProjectAsync(Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.CreateProject(Azure.Core.RequestContent,Azure.RequestContext)",
@@ -783,7 +783,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.AssignProjectResourcesAsync(Azure.WaitUntil,Azure.AI.Language.Conversations.Authoring.ConversationAuthoringAssignProjectResourcesDetails,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.AssignProjectResources(Azure.WaitUntil,Azure.AI.Language.Conversations.Authoring.ConversationAuthoringAssignProjectResourcesDetails,System.Threading.CancellationToken)",
@@ -791,7 +791,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.AssignProjectResourcesAsync(Azure.WaitUntil,Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.AssignProjectResources(Azure.WaitUntil,Azure.Core.RequestContent,Azure.RequestContext)",
@@ -799,7 +799,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.UnassignProjectResourcesAsync(Azure.WaitUntil,Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProjectResourceIds,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.UnassignProjectResources(Azure.WaitUntil,Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProjectResourceIds,System.Threading.CancellationToken)",
@@ -807,7 +807,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.UnassignProjectResourcesAsync(Azure.WaitUntil,Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.UnassignProjectResources(Azure.WaitUntil,Azure.Core.RequestContent,Azure.RequestContext)",
@@ -815,7 +815,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.SwapDeploymentsAsync(Azure.WaitUntil,Azure.AI.Language.Conversations.Authoring.ConversationAuthoringSwapDeploymentsDetails,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.SwapDeployments(Azure.WaitUntil,Azure.AI.Language.Conversations.Authoring.ConversationAuthoringSwapDeploymentsDetails,System.Threading.CancellationToken)",
@@ -823,7 +823,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.SwapDeploymentsAsync(Azure.WaitUntil,Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.SwapDeployments(Azure.WaitUntil,Azure.Core.RequestContent,Azure.RequestContext)",
@@ -831,7 +831,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.ImportAsync(Azure.WaitUntil,Azure.AI.Language.Conversations.Authoring.ConversationAuthoringExportedProject,System.Nullable{Azure.AI.Language.Conversations.Authoring.ConversationAuthoringExportedProjectFormat},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.Import(Azure.WaitUntil,Azure.AI.Language.Conversations.Authoring.ConversationAuthoringExportedProject,System.Nullable{Azure.AI.Language.Conversations.Authoring.ConversationAuthoringExportedProjectFormat},System.Threading.CancellationToken)",
@@ -839,7 +839,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.ImportAsync(Azure.WaitUntil,Azure.Core.RequestContent,System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.Import(Azure.WaitUntil,Azure.Core.RequestContent,System.String,Azure.RequestContext)",
@@ -847,7 +847,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.ExportAsync(Azure.WaitUntil,Azure.AI.Language.Conversations.Authoring.StringIndexType,System.Nullable{Azure.AI.Language.Conversations.Authoring.ConversationAuthoringExportedProjectFormat},System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.Export(Azure.WaitUntil,Azure.AI.Language.Conversations.Authoring.StringIndexType,System.Nullable{Azure.AI.Language.Conversations.Authoring.ConversationAuthoringExportedProjectFormat},System.String,System.String,System.Threading.CancellationToken)",
@@ -855,7 +855,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.ExportAsync(Azure.WaitUntil,System.String,System.String,System.String,System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.Export(Azure.WaitUntil,System.String,System.String,System.String,System.String,Azure.RequestContext)",
@@ -863,7 +863,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.CopyProjectAsync(Azure.WaitUntil,Azure.AI.Language.Conversations.Authoring.ConversationAuthoringCopyProjectDetails,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.CopyProject(Azure.WaitUntil,Azure.AI.Language.Conversations.Authoring.ConversationAuthoringCopyProjectDetails,System.Threading.CancellationToken)",
@@ -871,7 +871,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.CopyProjectAsync(Azure.WaitUntil,Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.CopyProject(Azure.WaitUntil,Azure.Core.RequestContent,Azure.RequestContext)",
@@ -879,7 +879,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.TrainAsync(Azure.WaitUntil,Azure.AI.Language.Conversations.Authoring.ConversationAuthoringTrainingJobDetails,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.Train(Azure.WaitUntil,Azure.AI.Language.Conversations.Authoring.ConversationAuthoringTrainingJobDetails,System.Threading.CancellationToken)",
@@ -887,7 +887,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.TrainAsync(Azure.WaitUntil,Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.Train(Azure.WaitUntil,Azure.Core.RequestContent,Azure.RequestContext)",
@@ -895,7 +895,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.CancelTrainingJobAsync(Azure.WaitUntil,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.CancelTrainingJob(Azure.WaitUntil,System.String,System.Threading.CancellationToken)",
@@ -903,7 +903,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.CancelTrainingJobAsync(Azure.WaitUntil,System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.CancelTrainingJob(Azure.WaitUntil,System.String,Azure.RequestContext)",
@@ -911,7 +911,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.DeleteProjectAsync(Azure.WaitUntil,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/ConversationAuthoringProject.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/91b8d34256f032692e232d774cf7d99d60219fc9/sdk/cognitivelanguage/Azure.AI.Language.Conversations.Authoring/src/Generated/ConversationAuthoringProject.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.Authoring.ConversationAuthoringProject.DeleteProject(Azure.WaitUntil,Azure.RequestContext)",

@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.Developer.LoadTesting",
   "GUID": "18BE3EA28EDA40F8BD6D2CB43EAF9C8DFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -211,7 +211,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.LoadTesting.LoadTestAdministrationClient.UploadTestFileAsync(Azure.WaitUntil,System.String,System.String,Azure.Core.RequestContent,System.Nullable{System.TimeSpan},System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/ec1781b2a9826eee3db86cf55bb8a7f97613532b/sdk/loadtestservice/Azure.Developer.LoadTesting/src/Generated/LoadTestAdministrationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/ec1781b2a9826eee3db86cf55bb8a7f97613532b/sdk/loadtestservice/Azure.Developer.LoadTesting/src/LoadTestAdministrationClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.LoadTesting.LoadTestAdministrationClient.GetTestsAsync(System.String,System.String,System.Nullable{System.DateTimeOffset},System.Nullable{System.DateTimeOffset},Azure.RequestContext)",
@@ -607,7 +607,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.LoadTesting.LoadTestRunClient.BeginTestRunAsync(Azure.WaitUntil,System.String,Azure.Core.RequestContent,System.Nullable{System.TimeSpan},System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/ec1781b2a9826eee3db86cf55bb8a7f97613532b/sdk/loadtestservice/Azure.Developer.LoadTesting/src/Generated/LoadTestRunClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/ec1781b2a9826eee3db86cf55bb8a7f97613532b/sdk/loadtestservice/Azure.Developer.LoadTesting/src/LoadTestRunClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.LoadTesting.LoadTestRunClient.BeginTestProfileRun(Azure.WaitUntil,System.String,Azure.Core.RequestContent,System.Nullable{System.TimeSpan},Azure.RequestContext)",
@@ -615,7 +615,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.LoadTesting.LoadTestRunClient.BeginTestProfileRunAsync(Azure.WaitUntil,System.String,Azure.Core.RequestContent,System.Nullable{System.TimeSpan},Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/ec1781b2a9826eee3db86cf55bb8a7f97613532b/sdk/loadtestservice/Azure.Developer.LoadTesting/src/Generated/LoadTestRunClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/ec1781b2a9826eee3db86cf55bb8a7f97613532b/sdk/loadtestservice/Azure.Developer.LoadTesting/src/LoadTestRunClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.LoadTesting.LoadTestRunClient.GetTestRunsAsync(System.String,System.String,System.String,System.Nullable{System.DateTimeOffset},System.Nullable{System.DateTimeOffset},System.String,Azure.RequestContext)",

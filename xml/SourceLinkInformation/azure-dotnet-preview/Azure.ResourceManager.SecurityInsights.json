@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.SecurityInsights",
   "GUID": "39CAC9A2C37246D39B58CDE3B3DDF75CFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -149,7 +149,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityInsights.SecurityInsightsThreatIntelligenceIndicatorCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/45f8a21018c804aa686d2554c39d67e011d8c558/sdk/securityinsights/Azure.ResourceManager.SecurityInsights/src/Customized/SecurityInsightsThreatIntelligenceIndicatorCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/45f8a21018c804aa686d2554c39d67e011d8c558/sdk/securityinsights/Azure.ResourceManager.SecurityInsights/src/Generated/SecurityInsightsThreatIntelligenceIndicatorCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityInsights.SecurityInsightsThreatIntelligenceIndicatorCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -165,7 +165,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityInsights.SecurityInsightsThreatIntelligenceIndicatorCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/45f8a21018c804aa686d2554c39d67e011d8c558/sdk/securityinsights/Azure.ResourceManager.SecurityInsights/src/Customized/SecurityInsightsThreatIntelligenceIndicatorCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/45f8a21018c804aa686d2554c39d67e011d8c558/sdk/securityinsights/Azure.ResourceManager.SecurityInsights/src/Generated/SecurityInsightsThreatIntelligenceIndicatorCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityInsights.SecurityInsightsThreatIntelligenceIndicatorCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -173,7 +173,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityInsights.SecurityInsightsThreatIntelligenceIndicatorCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/45f8a21018c804aa686d2554c39d67e011d8c558/sdk/securityinsights/Azure.ResourceManager.SecurityInsights/src/Customized/SecurityInsightsThreatIntelligenceIndicatorCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/45f8a21018c804aa686d2554c39d67e011d8c558/sdk/securityinsights/Azure.ResourceManager.SecurityInsights/src/Generated/SecurityInsightsThreatIntelligenceIndicatorCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityInsights.SecurityInsightsThreatIntelligenceIndicatorCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -215,7 +215,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityInsights.SecurityInsightsThreatIntelligenceIndicatorResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/45f8a21018c804aa686d2554c39d67e011d8c558/sdk/securityinsights/Azure.ResourceManager.SecurityInsights/src/Customized/SecurityInsightsThreatIntelligenceIndicatorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/45f8a21018c804aa686d2554c39d67e011d8c558/sdk/securityinsights/Azure.ResourceManager.SecurityInsights/src/Generated/SecurityInsightsThreatIntelligenceIndicatorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityInsights.SecurityInsightsThreatIntelligenceIndicatorResource.Get(System.Threading.CancellationToken)",
@@ -223,7 +223,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityInsights.SecurityInsightsThreatIntelligenceIndicatorResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/45f8a21018c804aa686d2554c39d67e011d8c558/sdk/securityinsights/Azure.ResourceManager.SecurityInsights/src/Customized/SecurityInsightsThreatIntelligenceIndicatorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/45f8a21018c804aa686d2554c39d67e011d8c558/sdk/securityinsights/Azure.ResourceManager.SecurityInsights/src/Generated/SecurityInsightsThreatIntelligenceIndicatorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityInsights.SecurityInsightsThreatIntelligenceIndicatorResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -231,7 +231,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityInsights.SecurityInsightsThreatIntelligenceIndicatorResource.AppendTagsAsync(Azure.ResourceManager.SecurityInsights.Models.ThreatIntelligenceAppendTags,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/45f8a21018c804aa686d2554c39d67e011d8c558/sdk/securityinsights/Azure.ResourceManager.SecurityInsights/src/Customized/SecurityInsightsThreatIntelligenceIndicatorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/45f8a21018c804aa686d2554c39d67e011d8c558/sdk/securityinsights/Azure.ResourceManager.SecurityInsights/src/Generated/SecurityInsightsThreatIntelligenceIndicatorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityInsights.SecurityInsightsThreatIntelligenceIndicatorResource.AppendTags(Azure.ResourceManager.SecurityInsights.Models.ThreatIntelligenceAppendTags,System.Threading.CancellationToken)",

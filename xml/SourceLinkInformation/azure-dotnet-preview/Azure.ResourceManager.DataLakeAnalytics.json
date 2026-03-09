@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.DataLakeAnalytics",
   "GUID": "6CBA4E0CC5304696AF8480010BAA4324FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -19,7 +19,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataLakeAnalytics.DataLakeAnalyticsAccountCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.DataLakeAnalytics.Models.DataLakeAnalyticsAccountCreateOrUpdateContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/667b736ea6f6fcf653b0d04d7c91d2beeac77844/sdk/datalake-analytics/Azure.ResourceManager.DataLakeAnalytics/src/Custom/DataLakeAnalyticsAccountCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/667b736ea6f6fcf653b0d04d7c91d2beeac77844/sdk/datalake-analytics/Azure.ResourceManager.DataLakeAnalytics/src/Generated/DataLakeAnalyticsAccountCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataLakeAnalytics.DataLakeAnalyticsAccountCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.DataLakeAnalytics.Models.DataLakeAnalyticsAccountCreateOrUpdateContent,System.Threading.CancellationToken)",
@@ -27,7 +27,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataLakeAnalytics.DataLakeAnalyticsAccountCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/667b736ea6f6fcf653b0d04d7c91d2beeac77844/sdk/datalake-analytics/Azure.ResourceManager.DataLakeAnalytics/src/Custom/DataLakeAnalyticsAccountCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/667b736ea6f6fcf653b0d04d7c91d2beeac77844/sdk/datalake-analytics/Azure.ResourceManager.DataLakeAnalytics/src/Generated/DataLakeAnalyticsAccountCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataLakeAnalytics.DataLakeAnalyticsAccountCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -43,7 +43,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataLakeAnalytics.DataLakeAnalyticsAccountCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/667b736ea6f6fcf653b0d04d7c91d2beeac77844/sdk/datalake-analytics/Azure.ResourceManager.DataLakeAnalytics/src/Custom/DataLakeAnalyticsAccountCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/667b736ea6f6fcf653b0d04d7c91d2beeac77844/sdk/datalake-analytics/Azure.ResourceManager.DataLakeAnalytics/src/Generated/DataLakeAnalyticsAccountCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataLakeAnalytics.DataLakeAnalyticsAccountCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -81,7 +81,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataLakeAnalytics.DataLakeAnalyticsStorageAccountInformationCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.DataLakeAnalytics.Models.DataLakeAnalyticsStorageAccountInformationCreateOrUpdateContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/667b736ea6f6fcf653b0d04d7c91d2beeac77844/sdk/datalake-analytics/Azure.ResourceManager.DataLakeAnalytics/src/Custom/DataLakeAnalyticsStorageAccountInformationCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/667b736ea6f6fcf653b0d04d7c91d2beeac77844/sdk/datalake-analytics/Azure.ResourceManager.DataLakeAnalytics/src/Generated/DataLakeAnalyticsStorageAccountInformationCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataLakeAnalytics.DataLakeAnalyticsStorageAccountInformationCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.DataLakeAnalytics.Models.DataLakeAnalyticsStorageAccountInformationCreateOrUpdateContent,System.Threading.CancellationToken)",
@@ -89,7 +89,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataLakeAnalytics.DataLakeAnalyticsStorageAccountInformationCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/667b736ea6f6fcf653b0d04d7c91d2beeac77844/sdk/datalake-analytics/Azure.ResourceManager.DataLakeAnalytics/src/Custom/DataLakeAnalyticsStorageAccountInformationCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/667b736ea6f6fcf653b0d04d7c91d2beeac77844/sdk/datalake-analytics/Azure.ResourceManager.DataLakeAnalytics/src/Generated/DataLakeAnalyticsStorageAccountInformationCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataLakeAnalytics.DataLakeAnalyticsStorageAccountInformationCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -105,7 +105,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataLakeAnalytics.DataLakeAnalyticsStorageAccountInformationCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/667b736ea6f6fcf653b0d04d7c91d2beeac77844/sdk/datalake-analytics/Azure.ResourceManager.DataLakeAnalytics/src/Custom/DataLakeAnalyticsStorageAccountInformationCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/667b736ea6f6fcf653b0d04d7c91d2beeac77844/sdk/datalake-analytics/Azure.ResourceManager.DataLakeAnalytics/src/Generated/DataLakeAnalyticsStorageAccountInformationCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataLakeAnalytics.DataLakeAnalyticsStorageAccountInformationCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -143,7 +143,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataLakeAnalytics.DataLakeStoreAccountInformationCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.DataLakeAnalytics.Models.DataLakeStoreAccountInformationCreateOrUpdateContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/667b736ea6f6fcf653b0d04d7c91d2beeac77844/sdk/datalake-analytics/Azure.ResourceManager.DataLakeAnalytics/src/Custom/DataLakeStoreAccountInformationCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/667b736ea6f6fcf653b0d04d7c91d2beeac77844/sdk/datalake-analytics/Azure.ResourceManager.DataLakeAnalytics/src/Generated/DataLakeStoreAccountInformationCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataLakeAnalytics.DataLakeStoreAccountInformationCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.DataLakeAnalytics.Models.DataLakeStoreAccountInformationCreateOrUpdateContent,System.Threading.CancellationToken)",
@@ -151,7 +151,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataLakeAnalytics.DataLakeStoreAccountInformationCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/667b736ea6f6fcf653b0d04d7c91d2beeac77844/sdk/datalake-analytics/Azure.ResourceManager.DataLakeAnalytics/src/Custom/DataLakeStoreAccountInformationCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/667b736ea6f6fcf653b0d04d7c91d2beeac77844/sdk/datalake-analytics/Azure.ResourceManager.DataLakeAnalytics/src/Generated/DataLakeStoreAccountInformationCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataLakeAnalytics.DataLakeStoreAccountInformationCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -167,7 +167,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataLakeAnalytics.DataLakeStoreAccountInformationCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/667b736ea6f6fcf653b0d04d7c91d2beeac77844/sdk/datalake-analytics/Azure.ResourceManager.DataLakeAnalytics/src/Custom/DataLakeStoreAccountInformationCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/667b736ea6f6fcf653b0d04d7c91d2beeac77844/sdk/datalake-analytics/Azure.ResourceManager.DataLakeAnalytics/src/Generated/DataLakeStoreAccountInformationCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataLakeAnalytics.DataLakeStoreAccountInformationCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -229,7 +229,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataLakeAnalytics.DataLakeAnalyticsExtensions.GetDataLakeAnalyticsAccountAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/667b736ea6f6fcf653b0d04d7c91d2beeac77844/sdk/datalake-analytics/Azure.ResourceManager.DataLakeAnalytics/src/Custom/Extensions/DataLakeAnalyticsExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/667b736ea6f6fcf653b0d04d7c91d2beeac77844/sdk/datalake-analytics/Azure.ResourceManager.DataLakeAnalytics/src/Generated/Extensions/DataLakeAnalyticsExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataLakeAnalytics.DataLakeAnalyticsExtensions.GetDataLakeAnalyticsAccount(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -245,7 +245,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataLakeAnalytics.DataLakeAnalyticsExtensions.CheckDataLakeAnalyticsAccountNameAvailabilityAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.DataLakeAnalytics.Models.DataLakeAnalyticsAccountNameAvailabilityContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/667b736ea6f6fcf653b0d04d7c91d2beeac77844/sdk/datalake-analytics/Azure.ResourceManager.DataLakeAnalytics/src/Custom/Extensions/DataLakeAnalyticsExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/667b736ea6f6fcf653b0d04d7c91d2beeac77844/sdk/datalake-analytics/Azure.ResourceManager.DataLakeAnalytics/src/Generated/Extensions/DataLakeAnalyticsExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataLakeAnalytics.DataLakeAnalyticsExtensions.CheckDataLakeAnalyticsAccountNameAvailability(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.DataLakeAnalytics.Models.DataLakeAnalyticsAccountNameAvailabilityContent,System.Threading.CancellationToken)",
@@ -253,7 +253,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataLakeAnalytics.DataLakeAnalyticsExtensions.GetCapabilityLocationAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/667b736ea6f6fcf653b0d04d7c91d2beeac77844/sdk/datalake-analytics/Azure.ResourceManager.DataLakeAnalytics/src/Custom/Extensions/DataLakeAnalyticsExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/667b736ea6f6fcf653b0d04d7c91d2beeac77844/sdk/datalake-analytics/Azure.ResourceManager.DataLakeAnalytics/src/Generated/Extensions/DataLakeAnalyticsExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataLakeAnalytics.DataLakeAnalyticsExtensions.GetCapabilityLocation(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.Threading.CancellationToken)",

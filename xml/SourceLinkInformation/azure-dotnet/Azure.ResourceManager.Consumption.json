@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.Consumption",
   "GUID": "9F423A57D6324AA7BD132142C0B7D52FFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -153,7 +153,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Consumption.ConsumptionExtensions.GetPriceSheetAsync(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.String,System.Nullable{System.Int32},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9a730fb91201955916bfb38c2bcc6e2eb5c75903/sdk/consumption/Azure.ResourceManager.Consumption/src/Customized/Extensions/ConsumptionExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9a730fb91201955916bfb38c2bcc6e2eb5c75903/sdk/consumption/Azure.ResourceManager.Consumption/src/Generated/Extensions/ConsumptionExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Consumption.ConsumptionExtensions.GetPriceSheet(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.String,System.Nullable{System.Int32},System.Threading.CancellationToken)",
@@ -161,7 +161,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Consumption.ConsumptionExtensions.GetAggregatedCostAsync(Azure.ResourceManager.ManagementGroups.ManagementGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9a730fb91201955916bfb38c2bcc6e2eb5c75903/sdk/consumption/Azure.ResourceManager.Consumption/src/Customized/Extensions/ConsumptionExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9a730fb91201955916bfb38c2bcc6e2eb5c75903/sdk/consumption/Azure.ResourceManager.Consumption/src/Generated/Extensions/ConsumptionExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Consumption.ConsumptionExtensions.GetAggregatedCost(Azure.ResourceManager.ManagementGroups.ManagementGroupResource,System.String,System.Threading.CancellationToken)",
@@ -173,7 +173,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Consumption.ConsumptionExtensions.GetConsumptionBudgetAsync(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9a730fb91201955916bfb38c2bcc6e2eb5c75903/sdk/consumption/Azure.ResourceManager.Consumption/src/Customized/Extensions/ConsumptionExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9a730fb91201955916bfb38c2bcc6e2eb5c75903/sdk/consumption/Azure.ResourceManager.Consumption/src/Generated/Extensions/ConsumptionExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Consumption.ConsumptionExtensions.GetConsumptionBudget(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",

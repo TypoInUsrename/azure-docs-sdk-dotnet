@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.Dynatrace",
   "GUID": "BC9077A7EC6C447386B5215544563812FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -117,7 +117,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceMonitorResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Customized/DynatraceMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Generated/DynatraceMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceMonitorResource.Get(System.Threading.CancellationToken)",
@@ -125,7 +125,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceMonitorResource.UpdateAsync(Azure.ResourceManager.Dynatrace.Models.DynatraceMonitorPatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Customized/DynatraceMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Generated/DynatraceMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceMonitorResource.Update(Azure.ResourceManager.Dynatrace.Models.DynatraceMonitorPatch,System.Threading.CancellationToken)",
@@ -133,7 +133,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceMonitorResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Customized/DynatraceMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Generated/DynatraceMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceMonitorResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -149,7 +149,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceMonitorResource.GetVmHostPayloadAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Customized/DynatraceMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Generated/DynatraceMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceMonitorResource.GetVmHostPayload(System.Threading.CancellationToken)",
@@ -157,7 +157,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceMonitorResource.ManageAgentInstallationAsync(Azure.ResourceManager.Dynatrace.Models.ManageAgentInstallationContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Customized/DynatraceMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Generated/DynatraceMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceMonitorResource.ManageAgentInstallation(Azure.ResourceManager.Dynatrace.Models.ManageAgentInstallationContent,System.Threading.CancellationToken)",
@@ -173,7 +173,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceMonitorResource.GetMetricStatusAsync(Azure.ResourceManager.Dynatrace.Models.DynatraceMetricStatusContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Customized/DynatraceMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Generated/DynatraceMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceMonitorResource.GetMetricStatus(Azure.ResourceManager.Dynatrace.Models.DynatraceMetricStatusContent,System.Threading.CancellationToken)",
@@ -189,7 +189,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceMonitorResource.UpgradePlanAsync(Azure.WaitUntil,Azure.ResourceManager.Dynatrace.Models.DynatraceUpgradePlanContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Customized/DynatraceMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Generated/DynatraceMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceMonitorResource.UpgradePlan(Azure.WaitUntil,Azure.ResourceManager.Dynatrace.Models.DynatraceUpgradePlanContent,System.Threading.CancellationToken)",
@@ -197,7 +197,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceMonitorResource.GetSsoDetailsAsync(Azure.ResourceManager.Dynatrace.Models.DynatraceSsoDetailsContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Customized/DynatraceMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Generated/DynatraceMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceMonitorResource.GetSsoDetails(Azure.ResourceManager.Dynatrace.Models.DynatraceSsoDetailsContent,System.Threading.CancellationToken)",
@@ -213,7 +213,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceMonitorResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Customized/DynatraceMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Generated/DynatraceMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceMonitorResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -221,7 +221,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceMonitorResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Customized/DynatraceMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Generated/DynatraceMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceMonitorResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -229,7 +229,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceMonitorResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Customized/DynatraceMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Generated/DynatraceMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceMonitorResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -245,7 +245,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceMonitorResource.GetDynatraceTagRuleAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Customized/DynatraceMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Generated/DynatraceMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceMonitorResource.GetDynatraceTagRule(System.String,System.Threading.CancellationToken)",
@@ -257,7 +257,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceMonitorResource.GetDynatraceSingleSignOnAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Customized/DynatraceMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Generated/DynatraceMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceMonitorResource.GetDynatraceSingleSignOn(System.String,System.Threading.CancellationToken)",
@@ -447,7 +447,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceTagRuleResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Customized/DynatraceTagRuleResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Generated/DynatraceTagRuleResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceTagRuleResource.Get(System.Threading.CancellationToken)",
@@ -455,7 +455,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceTagRuleResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Customized/DynatraceTagRuleResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Generated/DynatraceTagRuleResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceTagRuleResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -463,7 +463,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceTagRuleResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.Dynatrace.DynatraceTagRuleData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Customized/DynatraceTagRuleResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/dbd40d97c9c173a5ad33e030d06bf6e270360389/sdk/dynatrace/Azure.ResourceManager.Dynatrace/src/Generated/DynatraceTagRuleResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Dynatrace.DynatraceTagRuleResource.Update(Azure.WaitUntil,Azure.ResourceManager.Dynatrace.DynatraceTagRuleData,System.Threading.CancellationToken)",

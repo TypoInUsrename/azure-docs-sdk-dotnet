@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.GuestConfiguration",
   "GUID": "7D7FCAF1F5FC4740A4F9044FC8DE0289FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -39,7 +39,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationVmAssignmentAsync(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/guestconfiguration/Azure.ResourceManager.GuestConfiguration/src/Customized/Extensions/GuestConfigurationExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/guestconfiguration/Azure.ResourceManager.GuestConfiguration/src/Generated/Extensions/GuestConfigurationExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationVmAssignment(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
@@ -51,7 +51,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationHcrpAssignmentAsync(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/guestconfiguration/Azure.ResourceManager.GuestConfiguration/src/Customized/Extensions/GuestConfigurationExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/guestconfiguration/Azure.ResourceManager.GuestConfiguration/src/Generated/Extensions/GuestConfigurationExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationHcrpAssignment(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
@@ -63,7 +63,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationVmssAssignmentAsync(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/guestconfiguration/Azure.ResourceManager.GuestConfiguration/src/Customized/Extensions/GuestConfigurationExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/guestconfiguration/Azure.ResourceManager.GuestConfiguration/src/Generated/Extensions/GuestConfigurationExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.GuestConfiguration.GuestConfigurationExtensions.GetGuestConfigurationVmssAssignment(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",

@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.EventHubs",
   "GUID": "623982419924442A81A3949C441F061AFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -113,7 +113,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.GetEventHubsNamespaceAuthorizationRuleAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Custom/EventHubsNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Generated/EventHubsNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.GetEventHubsNamespaceAuthorizationRule(System.String,System.Threading.CancellationToken)",
@@ -129,7 +129,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.GetEventHubsApplicationGroupAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Custom/EventHubsNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Generated/EventHubsNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.GetEventHubsApplicationGroup(System.String,System.Threading.CancellationToken)",
@@ -141,7 +141,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.GetEventHubsDisasterRecoveryAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Custom/EventHubsNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Generated/EventHubsNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.GetEventHubsDisasterRecovery(System.String,System.Threading.CancellationToken)",
@@ -153,7 +153,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.GetEventHubAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Custom/EventHubsNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Generated/EventHubsNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.GetEventHub(System.String,System.Threading.CancellationToken)",
@@ -165,7 +165,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.GetEventHubsPrivateEndpointConnectionAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Custom/EventHubsNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Generated/EventHubsNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.GetEventHubsPrivateEndpointConnection(System.String,System.Threading.CancellationToken)",
@@ -177,7 +177,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.GetEventHubsSchemaGroupAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Custom/EventHubsNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Generated/EventHubsNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.GetEventHubsSchemaGroup(System.String,System.Threading.CancellationToken)",
@@ -185,7 +185,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Custom/EventHubsNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Generated/EventHubsNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.Get(System.Threading.CancellationToken)",
@@ -193,7 +193,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Custom/EventHubsNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Generated/EventHubsNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -201,7 +201,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.EventHubs.EventHubsNamespaceData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Custom/EventHubsNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Generated/EventHubsNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.Update(Azure.WaitUntil,Azure.ResourceManager.EventHubs.EventHubsNamespaceData,System.Threading.CancellationToken)",
@@ -209,7 +209,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.FailOverAsync(Azure.WaitUntil,Azure.ResourceManager.EventHubs.Models.EventHubsNamespaceFailOver,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Custom/EventHubsNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Generated/EventHubsNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.FailOver(Azure.WaitUntil,Azure.ResourceManager.EventHubs.Models.EventHubsNamespaceFailOver,System.Threading.CancellationToken)",
@@ -217,7 +217,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.CheckEventHubsDisasterRecoveryNameAvailabilityAsync(Azure.ResourceManager.EventHubs.Models.EventHubsNameAvailabilityContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Custom/EventHubsNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Generated/EventHubsNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.CheckEventHubsDisasterRecoveryNameAvailability(Azure.ResourceManager.EventHubs.Models.EventHubsNameAvailabilityContent,System.Threading.CancellationToken)",
@@ -233,7 +233,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.GetNetworkSecurityPerimeterAssociationNameAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Custom/EventHubsNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Generated/EventHubsNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.GetNetworkSecurityPerimeterAssociationName(System.String,System.Threading.CancellationToken)",
@@ -241,7 +241,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.CreateOrUpdateNetworkSecurityPerimeterConfigurationAsync(Azure.WaitUntil,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Custom/EventHubsNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Generated/EventHubsNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.CreateOrUpdateNetworkSecurityPerimeterConfiguration(Azure.WaitUntil,System.String,System.Threading.CancellationToken)",
@@ -257,7 +257,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Custom/EventHubsNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Generated/EventHubsNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -265,7 +265,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Custom/EventHubsNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Generated/EventHubsNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -273,7 +273,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Custom/EventHubsNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/e5e3d8db5b6e953a2fc80e2a269cfeaef392f1b2/sdk/eventhub/Azure.ResourceManager.EventHubs/src/Generated/EventHubsNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.EventHubs.EventHubsNamespaceResource.RemoveTag(System.String,System.Threading.CancellationToken)",

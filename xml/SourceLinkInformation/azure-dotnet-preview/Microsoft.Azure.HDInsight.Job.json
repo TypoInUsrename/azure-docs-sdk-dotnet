@@ -1,7 +1,7 @@
 {
   "Assembly": "Microsoft.Azure.HDInsight.Job",
   "GUID": "7CD76F5B9CAF4743A517EBB1D5A01F0FFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -35,7 +35,7 @@
         },
         {
           "DocsId": "M:Microsoft.Azure.HDInsight.Job.HDInsightJobClient.Microsoft#Rest#Azure#IAzureClient#get_HttpClient",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6961cd08831214fd8cde70c10a66f40154d92ce7/sdk/hdinsight/Microsoft.Azure.HDInsight.Job/src/Generated/HDInsightJobClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6961cd08831214fd8cde70c10a66f40154d92ce7/sdk/hdinsight/Microsoft.Azure.HDInsight.Job/src/Customizations/HDInsightJobManagementClient.Config.cs"
         },
         {
           "DocsId": "F:Microsoft.Azure.HDInsight.Job.HDInsightJobClient.DefaultPollInterval",
@@ -235,7 +235,7 @@
         },
         {
           "DocsId": "M:Microsoft.Azure.HDInsight.Job.JobOperationsExtensions.SubmitHiveJobAsync(Microsoft.Azure.HDInsight.Job.IJobOperations,Microsoft.Azure.HDInsight.Job.Models.HiveJobSubmissionParameters,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6961cd08831214fd8cde70c10a66f40154d92ce7/sdk/hdinsight/Microsoft.Azure.HDInsight.Job/src/Generated/JobOperationsExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6961cd08831214fd8cde70c10a66f40154d92ce7/sdk/hdinsight/Microsoft.Azure.HDInsight.Job/src/Customizations/JobOperationsExtensions.Customizations.cs"
         },
         {
           "DocsId": "M:Microsoft.Azure.HDInsight.Job.JobOperationsExtensions.SubmitMapReduceJob(Microsoft.Azure.HDInsight.Job.IJobOperations,Microsoft.Azure.HDInsight.Job.Models.MapReduceJobSubmissionParameters)",
@@ -243,7 +243,7 @@
         },
         {
           "DocsId": "M:Microsoft.Azure.HDInsight.Job.JobOperationsExtensions.SubmitMapReduceJobAsync(Microsoft.Azure.HDInsight.Job.IJobOperations,Microsoft.Azure.HDInsight.Job.Models.MapReduceJobSubmissionParameters,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6961cd08831214fd8cde70c10a66f40154d92ce7/sdk/hdinsight/Microsoft.Azure.HDInsight.Job/src/Generated/JobOperationsExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6961cd08831214fd8cde70c10a66f40154d92ce7/sdk/hdinsight/Microsoft.Azure.HDInsight.Job/src/Customizations/JobOperationsExtensions.Customizations.cs"
         },
         {
           "DocsId": "M:Microsoft.Azure.HDInsight.Job.JobOperationsExtensions.SubmitMapReduceStreamingJob(Microsoft.Azure.HDInsight.Job.IJobOperations,Microsoft.Azure.HDInsight.Job.Models.MapReduceStreamingJobSubmissionParameters)",
@@ -251,7 +251,7 @@
         },
         {
           "DocsId": "M:Microsoft.Azure.HDInsight.Job.JobOperationsExtensions.SubmitMapReduceStreamingJobAsync(Microsoft.Azure.HDInsight.Job.IJobOperations,Microsoft.Azure.HDInsight.Job.Models.MapReduceStreamingJobSubmissionParameters,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6961cd08831214fd8cde70c10a66f40154d92ce7/sdk/hdinsight/Microsoft.Azure.HDInsight.Job/src/Generated/JobOperationsExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6961cd08831214fd8cde70c10a66f40154d92ce7/sdk/hdinsight/Microsoft.Azure.HDInsight.Job/src/Customizations/JobOperationsExtensions.Customizations.cs"
         },
         {
           "DocsId": "M:Microsoft.Azure.HDInsight.Job.JobOperationsExtensions.SubmitPigJob(Microsoft.Azure.HDInsight.Job.IJobOperations,Microsoft.Azure.HDInsight.Job.Models.PigJobSubmissionParameters)",
@@ -259,7 +259,7 @@
         },
         {
           "DocsId": "M:Microsoft.Azure.HDInsight.Job.JobOperationsExtensions.SubmitPigJobAsync(Microsoft.Azure.HDInsight.Job.IJobOperations,Microsoft.Azure.HDInsight.Job.Models.PigJobSubmissionParameters,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6961cd08831214fd8cde70c10a66f40154d92ce7/sdk/hdinsight/Microsoft.Azure.HDInsight.Job/src/Generated/JobOperationsExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6961cd08831214fd8cde70c10a66f40154d92ce7/sdk/hdinsight/Microsoft.Azure.HDInsight.Job/src/Customizations/JobOperationsExtensions.Customizations.cs"
         },
         {
           "DocsId": "M:Microsoft.Azure.HDInsight.Job.JobOperationsExtensions.SubmitSqoopJob(Microsoft.Azure.HDInsight.Job.IJobOperations,Microsoft.Azure.HDInsight.Job.Models.SqoopJobSubmissionParameters)",
@@ -267,7 +267,7 @@
         },
         {
           "DocsId": "M:Microsoft.Azure.HDInsight.Job.JobOperationsExtensions.SubmitSqoopJobAsync(Microsoft.Azure.HDInsight.Job.IJobOperations,Microsoft.Azure.HDInsight.Job.Models.SqoopJobSubmissionParameters,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6961cd08831214fd8cde70c10a66f40154d92ce7/sdk/hdinsight/Microsoft.Azure.HDInsight.Job/src/Generated/JobOperationsExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6961cd08831214fd8cde70c10a66f40154d92ce7/sdk/hdinsight/Microsoft.Azure.HDInsight.Job/src/Customizations/JobOperationsExtensions.Customizations.cs"
         },
         {
           "DocsId": "M:Microsoft.Azure.HDInsight.Job.JobOperationsExtensions.GetJobOutput(Microsoft.Azure.HDInsight.Job.IJobOperations,System.String,Microsoft.Azure.HDInsight.Job.Models.IStorageAccess)",

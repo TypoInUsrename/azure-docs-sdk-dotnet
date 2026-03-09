@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.ServiceBus",
   "GUID": "372EB78E5BFA4A0DB3AC11F316F885A3FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -31,7 +31,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.GetServiceBusNamespaceAuthorizationRuleAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Customized/ServiceBusNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Generated/ServiceBusNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.GetServiceBusNamespaceAuthorizationRule(System.String,System.Threading.CancellationToken)",
@@ -43,7 +43,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.GetServiceBusDisasterRecoveryAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Customized/ServiceBusNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Generated/ServiceBusNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.GetServiceBusDisasterRecovery(System.String,System.Threading.CancellationToken)",
@@ -55,7 +55,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.GetMigrationConfigurationAsync(Azure.ResourceManager.ServiceBus.Models.MigrationConfigurationName,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Customized/ServiceBusNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Generated/ServiceBusNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.GetMigrationConfiguration(Azure.ResourceManager.ServiceBus.Models.MigrationConfigurationName,System.Threading.CancellationToken)",
@@ -67,7 +67,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.GetServiceBusPrivateEndpointConnectionAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Customized/ServiceBusNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Generated/ServiceBusNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.GetServiceBusPrivateEndpointConnection(System.String,System.Threading.CancellationToken)",
@@ -79,7 +79,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.GetServiceBusQueueAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Customized/ServiceBusNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Generated/ServiceBusNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.GetServiceBusQueue(System.String,System.Threading.CancellationToken)",
@@ -91,7 +91,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.GetServiceBusTopicAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Customized/ServiceBusNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Generated/ServiceBusNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.GetServiceBusTopic(System.String,System.Threading.CancellationToken)",
@@ -99,7 +99,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Customized/ServiceBusNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Generated/ServiceBusNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.Get(System.Threading.CancellationToken)",
@@ -107,7 +107,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Customized/ServiceBusNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Generated/ServiceBusNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -115,7 +115,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.ServiceBus.Models.ServiceBusNamespacePatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Customized/ServiceBusNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Generated/ServiceBusNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.Update(Azure.WaitUntil,Azure.ResourceManager.ServiceBus.Models.ServiceBusNamespacePatch,System.Threading.CancellationToken)",
@@ -123,7 +123,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.FailoverAsync(Azure.WaitUntil,Azure.ResourceManager.ServiceBus.Models.ServiceBusNamespaceFailOver,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Customized/ServiceBusNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Generated/ServiceBusNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.Failover(Azure.WaitUntil,Azure.ResourceManager.ServiceBus.Models.ServiceBusNamespaceFailOver,System.Threading.CancellationToken)",
@@ -131,7 +131,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.CheckServiceBusDisasterRecoveryNameAvailabilityAsync(Azure.ResourceManager.ServiceBus.Models.ServiceBusNameAvailabilityContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Customized/ServiceBusNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Generated/ServiceBusNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.CheckServiceBusDisasterRecoveryNameAvailability(Azure.ResourceManager.ServiceBus.Models.ServiceBusNameAvailabilityContent,System.Threading.CancellationToken)",
@@ -147,7 +147,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.GetNetworkSecurityPerimeterAssociationNameAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Customized/ServiceBusNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Generated/ServiceBusNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.GetNetworkSecurityPerimeterAssociationName(System.String,System.Threading.CancellationToken)",
@@ -155,7 +155,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.ReconcileNetworkSecurityPerimeterConfigurationAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Customized/ServiceBusNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Generated/ServiceBusNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.ReconcileNetworkSecurityPerimeterConfiguration(System.String,System.Threading.CancellationToken)",
@@ -171,7 +171,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Customized/ServiceBusNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Generated/ServiceBusNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -179,7 +179,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Customized/ServiceBusNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Generated/ServiceBusNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -187,7 +187,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Customized/ServiceBusNamespaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/8f142ddecef7ede1cc57acb85a852185eb7101d6/sdk/servicebus/Azure.ResourceManager.ServiceBus/src/Generated/ServiceBusNamespaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceBus.ServiceBusNamespaceResource.RemoveTag(System.String,System.Threading.CancellationToken)",

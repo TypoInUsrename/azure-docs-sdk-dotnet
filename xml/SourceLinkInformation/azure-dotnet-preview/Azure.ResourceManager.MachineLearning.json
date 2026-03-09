@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.MachineLearning",
   "GUID": "DFD1C3727530448EB15E57974F52049DFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -175,7 +175,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningExtensions.GetMachineLearningRegistryAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/Extensions/MachineLearningExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/Extensions/MachineLearningExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningExtensions.GetMachineLearningRegistry(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -187,7 +187,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningExtensions.GetMachineLearningWorkspaceAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/Extensions/MachineLearningExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/Extensions/MachineLearningExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningExtensions.GetMachineLearningWorkspace(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -261,7 +261,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningCodeVersionCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.MachineLearning.MachineLearningCodeVersionData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningCodeVersionCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningCodeVersionCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningCodeVersionCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.MachineLearning.MachineLearningCodeVersionData,System.Threading.CancellationToken)",
@@ -269,7 +269,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningCodeVersionCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningCodeVersionCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningCodeVersionCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningCodeVersionCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -285,7 +285,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningCodeVersionCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningCodeVersionCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningCodeVersionCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningCodeVersionCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -293,7 +293,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningCodeVersionCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningCodeVersionCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningCodeVersionCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningCodeVersionCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -331,7 +331,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningComponentVersionCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.MachineLearning.MachineLearningComponentVersionData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningComponentVersionCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningComponentVersionCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningComponentVersionCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.MachineLearning.MachineLearningComponentVersionData,System.Threading.CancellationToken)",
@@ -339,7 +339,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningComponentVersionCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningComponentVersionCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningComponentVersionCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningComponentVersionCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -355,7 +355,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningComponentVersionCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningComponentVersionCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningComponentVersionCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningComponentVersionCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -363,7 +363,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningComponentVersionCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningComponentVersionCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningComponentVersionCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningComponentVersionCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -401,7 +401,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningDatastoreCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.MachineLearning.MachineLearningDatastoreData,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningDatastoreCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningDatastoreCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningDatastoreCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.MachineLearning.MachineLearningDatastoreData,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
@@ -409,7 +409,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningDatastoreCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningDatastoreCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningDatastoreCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningDatastoreCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -425,7 +425,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningDatastoreCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningDatastoreCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningDatastoreCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningDatastoreCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -433,7 +433,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningDatastoreCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningDatastoreCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningDatastoreCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningDatastoreCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -471,7 +471,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningDataVersionCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.MachineLearning.MachineLearningDataVersionData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningDataVersionCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningDataVersionCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningDataVersionCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.MachineLearning.MachineLearningDataVersionData,System.Threading.CancellationToken)",
@@ -479,7 +479,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningDataVersionCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningDataVersionCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningDataVersionCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningDataVersionCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -495,7 +495,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningDataVersionCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningDataVersionCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningDataVersionCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningDataVersionCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -503,7 +503,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningDataVersionCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningDataVersionCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningDataVersionCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningDataVersionCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -541,7 +541,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningEnvironmentVersionCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.MachineLearning.MachineLearningEnvironmentVersionData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningEnvironmentVersionCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningEnvironmentVersionCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningEnvironmentVersionCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.MachineLearning.MachineLearningEnvironmentVersionData,System.Threading.CancellationToken)",
@@ -549,7 +549,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningEnvironmentVersionCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningEnvironmentVersionCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningEnvironmentVersionCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningEnvironmentVersionCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -565,7 +565,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningEnvironmentVersionCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningEnvironmentVersionCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningEnvironmentVersionCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningEnvironmentVersionCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -573,7 +573,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningEnvironmentVersionCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningEnvironmentVersionCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningEnvironmentVersionCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningEnvironmentVersionCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -611,7 +611,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningJobCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.MachineLearning.MachineLearningJobData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningJobCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningJobCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningJobCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.MachineLearning.MachineLearningJobData,System.Threading.CancellationToken)",
@@ -619,7 +619,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningJobCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningJobCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningJobCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningJobCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -635,7 +635,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningJobCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningJobCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningJobCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningJobCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -643,7 +643,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningJobCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningJobCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningJobCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningJobCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -685,7 +685,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningJobResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningJobResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningJobResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningJobResource.Get(System.Threading.CancellationToken)",
@@ -693,7 +693,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningJobResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningJobResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningJobResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningJobResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -701,7 +701,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningJobResource.UpdateAsync(Azure.ResourceManager.MachineLearning.Models.MachineLearningJobPatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningJobResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningJobResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningJobResource.Update(Azure.ResourceManager.MachineLearning.Models.MachineLearningJobPatch,System.Threading.CancellationToken)",
@@ -709,7 +709,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningJobResource.CancelAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningJobResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningJobResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningJobResource.Cancel(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -747,7 +747,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningModelVersionCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.MachineLearning.MachineLearningModelVersionData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningModelVersionCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningModelVersionCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningModelVersionCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.MachineLearning.MachineLearningModelVersionData,System.Threading.CancellationToken)",
@@ -755,7 +755,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningModelVersionCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningModelVersionCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningModelVersionCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningModelVersionCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -771,7 +771,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningModelVersionCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningModelVersionCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningModelVersionCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningModelVersionCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -779,7 +779,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningModelVersionCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningModelVersionCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningModelVersionCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningModelVersionCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -817,7 +817,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningOnlineEndpointCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.MachineLearning.MachineLearningOnlineEndpointData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningOnlineEndpointCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningOnlineEndpointCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningOnlineEndpointCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.MachineLearning.MachineLearningOnlineEndpointData,System.Threading.CancellationToken)",
@@ -825,7 +825,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningOnlineEndpointCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningOnlineEndpointCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningOnlineEndpointCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningOnlineEndpointCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -841,7 +841,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningOnlineEndpointCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningOnlineEndpointCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningOnlineEndpointCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningOnlineEndpointCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -849,7 +849,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningOnlineEndpointCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningOnlineEndpointCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningOnlineEndpointCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningOnlineEndpointCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -887,7 +887,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceData,System.Threading.CancellationToken)",
@@ -895,7 +895,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -911,7 +911,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -919,7 +919,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -961,7 +961,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceConnectionResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceConnectionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceConnectionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceConnectionResource.Get(System.Threading.CancellationToken)",
@@ -969,7 +969,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceConnectionResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceConnectionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceConnectionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceConnectionResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -977,7 +977,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceConnectionResource.UpdateAsync(Azure.ResourceManager.MachineLearning.Models.MachineLearningWorkspaceConnectionPatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceConnectionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceConnectionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceConnectionResource.Update(Azure.ResourceManager.MachineLearning.Models.MachineLearningWorkspaceConnectionPatch,System.Threading.CancellationToken)",
@@ -985,7 +985,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceConnectionResource.GetSecretsAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceConnectionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceConnectionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceConnectionResource.GetSecrets(System.Threading.CancellationToken)",
@@ -1209,7 +1209,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningComputeAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningCompute(System.String,System.Threading.CancellationToken)",
@@ -1221,7 +1221,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningCodeContainerAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningCodeContainer(System.String,System.Threading.CancellationToken)",
@@ -1233,7 +1233,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningComponentContainerAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningComponentContainer(System.String,System.Threading.CancellationToken)",
@@ -1245,7 +1245,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningDataContainerAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningDataContainer(System.String,System.Threading.CancellationToken)",
@@ -1257,7 +1257,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningEnvironmentContainerAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningEnvironmentContainer(System.String,System.Threading.CancellationToken)",
@@ -1269,7 +1269,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningModelContainerAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningModelContainer(System.String,System.Threading.CancellationToken)",
@@ -1281,7 +1281,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningBatchEndpointAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningBatchEndpoint(System.String,System.Threading.CancellationToken)",
@@ -1293,7 +1293,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningDatastoreAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningDatastore(System.String,System.Threading.CancellationToken)",
@@ -1305,7 +1305,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningFeatureSetContainerAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningFeatureSetContainer(System.String,System.Threading.CancellationToken)",
@@ -1317,7 +1317,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningFeatureStoreEntityContainerAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningFeatureStoreEntityContainer(System.String,System.Threading.CancellationToken)",
@@ -1329,7 +1329,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningJobAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningJob(System.String,System.Threading.CancellationToken)",
@@ -1341,7 +1341,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningLabelingJobAsync(System.String,System.Nullable{System.Boolean},System.Nullable{System.Boolean},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningLabelingJob(System.String,System.Nullable{System.Boolean},System.Nullable{System.Boolean},System.Threading.CancellationToken)",
@@ -1353,7 +1353,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningOnlineEndpointAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningOnlineEndpoint(System.String,System.Threading.CancellationToken)",
@@ -1365,7 +1365,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningScheduleAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningSchedule(System.String,System.Threading.CancellationToken)",
@@ -1377,7 +1377,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningWorkspaceConnectionAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningWorkspaceConnection(System.String,System.Threading.CancellationToken)",
@@ -1389,7 +1389,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningOutboundRuleBasicAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningOutboundRuleBasic(System.String,System.Threading.CancellationToken)",
@@ -1401,7 +1401,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningPrivateEndpointConnectionAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetMachineLearningPrivateEndpointConnection(System.String,System.Threading.CancellationToken)",
@@ -1409,7 +1409,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.Get(System.Threading.CancellationToken)",
@@ -1417,7 +1417,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.DeleteAsync(Azure.WaitUntil,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.Delete(Azure.WaitUntil,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
@@ -1425,7 +1425,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.MachineLearning.Models.MachineLearningWorkspacePatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.Update(Azure.WaitUntil,Azure.ResourceManager.MachineLearning.Models.MachineLearningWorkspacePatch,System.Threading.CancellationToken)",
@@ -1441,7 +1441,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.DiagnoseAsync(Azure.WaitUntil,Azure.ResourceManager.MachineLearning.Models.MachineLearningWorkspaceDiagnoseContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.Diagnose(Azure.WaitUntil,Azure.ResourceManager.MachineLearning.Models.MachineLearningWorkspaceDiagnoseContent,System.Threading.CancellationToken)",
@@ -1449,7 +1449,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetKeysAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetKeys(System.Threading.CancellationToken)",
@@ -1457,7 +1457,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetNotebookAccessTokenAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetNotebookAccessToken(System.Threading.CancellationToken)",
@@ -1465,7 +1465,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetNotebookKeysAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetNotebookKeys(System.Threading.CancellationToken)",
@@ -1473,7 +1473,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetStorageAccountKeysAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.GetStorageAccountKeys(System.Threading.CancellationToken)",
@@ -1489,7 +1489,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.PrepareNotebookAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.PrepareNotebook(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -1497,7 +1497,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.ResyncKeysAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.ResyncKeys(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -1513,7 +1513,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.ProvisionManagedNetworkManagedNetworkProvisionAsync(Azure.WaitUntil,Azure.ResourceManager.MachineLearning.Models.ManagedNetworkProvisionContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.ProvisionManagedNetworkManagedNetworkProvision(Azure.WaitUntil,Azure.ResourceManager.MachineLearning.Models.ManagedNetworkProvisionContent,System.Threading.CancellationToken)",
@@ -1521,7 +1521,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -1529,7 +1529,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -1537,7 +1537,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Customized/MachineLearningWorkspaceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/machinelearningservices/Azure.ResourceManager.MachineLearning/src/Generated/MachineLearningWorkspaceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MachineLearning.MachineLearningWorkspaceResource.RemoveTag(System.String,System.Threading.CancellationToken)",

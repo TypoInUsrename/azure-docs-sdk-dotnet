@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.Elastic",
   "GUID": "DBAC3064B43A48AAB1DD9121991A9152FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -35,7 +35,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.GetElasticMonitoredSubscriptionAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Custom/ElasticMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Generated/ElasticMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.GetElasticMonitoredSubscription(System.String,System.Threading.CancellationToken)",
@@ -47,7 +47,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.GetElasticOpenAIIntegrationAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Custom/ElasticMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Generated/ElasticMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.GetElasticOpenAIIntegration(System.String,System.Threading.CancellationToken)",
@@ -59,7 +59,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.GetElasticTagRuleAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Custom/ElasticMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Generated/ElasticMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.GetElasticTagRule(System.String,System.Threading.CancellationToken)",
@@ -67,7 +67,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Custom/ElasticMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Generated/ElasticMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.Get(System.Threading.CancellationToken)",
@@ -75,7 +75,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Custom/ElasticMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Generated/ElasticMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -83,7 +83,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.Elastic.Models.ElasticMonitorPatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Custom/ElasticMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Generated/ElasticMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.Update(Azure.WaitUntil,Azure.ResourceManager.Elastic.Models.ElasticMonitorPatch,System.Threading.CancellationToken)",
@@ -99,7 +99,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.GetDeploymentInfoAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Custom/ElasticMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Generated/ElasticMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.GetDeploymentInfo(System.Threading.CancellationToken)",
@@ -107,7 +107,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.CreateOrUpdateExternalUserAsync(Azure.ResourceManager.Elastic.Models.ElasticExternalUserContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Custom/ElasticMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Generated/ElasticMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.CreateOrUpdateExternalUser(Azure.ResourceManager.Elastic.Models.ElasticExternalUserContent,System.Threading.CancellationToken)",
@@ -115,7 +115,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.GetBillingInfoAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Custom/ElasticMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Generated/ElasticMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.GetBillingInfo(System.Threading.CancellationToken)",
@@ -139,7 +139,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.GetVmIngestionDetailsAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Custom/ElasticMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Generated/ElasticMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.GetVmIngestionDetails(System.Threading.CancellationToken)",
@@ -147,7 +147,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.UpdateVmCollectionAsync(Azure.ResourceManager.Elastic.Models.VmCollectionContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Custom/ElasticMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Generated/ElasticMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.UpdateVmCollection(Azure.ResourceManager.Elastic.Models.VmCollectionContent,System.Threading.CancellationToken)",
@@ -155,7 +155,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.GetUpgradableVersionDetailsAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Custom/ElasticMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Generated/ElasticMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.GetUpgradableVersionDetails(System.Threading.CancellationToken)",
@@ -163,7 +163,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.UpgradeMonitorAsync(Azure.WaitUntil,Azure.ResourceManager.Elastic.Models.ElasticMonitorUpgrade,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Custom/ElasticMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Generated/ElasticMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.UpgradeMonitor(Azure.WaitUntil,Azure.ResourceManager.Elastic.Models.ElasticMonitorUpgrade,System.Threading.CancellationToken)",
@@ -171,7 +171,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.GetAllTrafficFiltersAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Custom/ElasticMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Generated/ElasticMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.GetAllTrafficFilters(System.Threading.CancellationToken)",
@@ -179,7 +179,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.GetAssociatedTrafficFiltersAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Custom/ElasticMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Generated/ElasticMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.GetAssociatedTrafficFilters(System.Threading.CancellationToken)",
@@ -187,7 +187,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.CreateAndAssociateIPFilterAsync(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Custom/ElasticMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Generated/ElasticMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.CreateAndAssociateIPFilter(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
@@ -195,7 +195,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.CreateAndAssociatePrivateLinkFilterAsync(Azure.WaitUntil,System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Custom/ElasticMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Generated/ElasticMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.CreateAndAssociatePrivateLinkFilter(Azure.WaitUntil,System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -203,7 +203,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.AssociateTrafficFilterAsync(Azure.WaitUntil,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Custom/ElasticMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Generated/ElasticMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.AssociateTrafficFilter(Azure.WaitUntil,System.String,System.Threading.CancellationToken)",
@@ -211,7 +211,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.DetachAndDeleteTrafficFilterAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Custom/ElasticMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Generated/ElasticMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.DetachAndDeleteTrafficFilter(System.String,System.Threading.CancellationToken)",
@@ -219,7 +219,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.DetachTrafficFilterAsync(Azure.WaitUntil,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Custom/ElasticMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Generated/ElasticMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.DetachTrafficFilter(Azure.WaitUntil,System.String,System.Threading.CancellationToken)",
@@ -227,7 +227,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.DeleteTrafficFilterAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Custom/ElasticMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Generated/ElasticMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.DeleteTrafficFilter(System.String,System.Threading.CancellationToken)",
@@ -235,7 +235,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.ResubscribeOrganizationAsync(Azure.WaitUntil,Azure.ResourceManager.Elastic.Models.ResubscribeProperties,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Custom/ElasticMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Generated/ElasticMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.ResubscribeOrganization(Azure.WaitUntil,Azure.ResourceManager.Elastic.Models.ResubscribeProperties,System.Threading.CancellationToken)",
@@ -243,7 +243,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Custom/ElasticMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Generated/ElasticMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -251,7 +251,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Custom/ElasticMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Generated/ElasticMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -259,7 +259,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Custom/ElasticMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/elastic/Azure.ResourceManager.Elastic/src/Generated/ElasticMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Elastic.ElasticMonitorResource.RemoveTag(System.String,System.Threading.CancellationToken)",

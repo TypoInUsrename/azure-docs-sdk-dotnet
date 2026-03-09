@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.IotFirmwareDefense",
   "GUID": "14BC68920C9543EA833A36AD971F6031FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -35,7 +35,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.IotFirmwareDefense.FirmwareAnalysisSummaryCollection.GetAsync(Azure.ResourceManager.IotFirmwareDefense.Models.FirmwareAnalysisSummaryType,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a8359d36484082d2657e8a72e38fcc1b998702c4/sdk/iot/Azure.ResourceManager.IotFirmwareDefense/src/Customization/FirmwareAnalysisSummaryCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a8359d36484082d2657e8a72e38fcc1b998702c4/sdk/iot/Azure.ResourceManager.IotFirmwareDefense/src/Generated/FirmwareAnalysisSummaryCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.IotFirmwareDefense.FirmwareAnalysisSummaryCollection.Get(Azure.ResourceManager.IotFirmwareDefense.Models.FirmwareAnalysisSummaryType,System.Threading.CancellationToken)",
@@ -51,7 +51,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.IotFirmwareDefense.FirmwareAnalysisSummaryCollection.ExistsAsync(Azure.ResourceManager.IotFirmwareDefense.Models.FirmwareAnalysisSummaryType,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a8359d36484082d2657e8a72e38fcc1b998702c4/sdk/iot/Azure.ResourceManager.IotFirmwareDefense/src/Customization/FirmwareAnalysisSummaryCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a8359d36484082d2657e8a72e38fcc1b998702c4/sdk/iot/Azure.ResourceManager.IotFirmwareDefense/src/Generated/FirmwareAnalysisSummaryCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.IotFirmwareDefense.FirmwareAnalysisSummaryCollection.Exists(Azure.ResourceManager.IotFirmwareDefense.Models.FirmwareAnalysisSummaryType,System.Threading.CancellationToken)",
@@ -59,7 +59,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.IotFirmwareDefense.FirmwareAnalysisSummaryCollection.GetIfExistsAsync(Azure.ResourceManager.IotFirmwareDefense.Models.FirmwareAnalysisSummaryType,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a8359d36484082d2657e8a72e38fcc1b998702c4/sdk/iot/Azure.ResourceManager.IotFirmwareDefense/src/Customization/FirmwareAnalysisSummaryCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a8359d36484082d2657e8a72e38fcc1b998702c4/sdk/iot/Azure.ResourceManager.IotFirmwareDefense/src/Generated/FirmwareAnalysisSummaryCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.IotFirmwareDefense.FirmwareAnalysisSummaryCollection.GetIfExists(Azure.ResourceManager.IotFirmwareDefense.Models.FirmwareAnalysisSummaryType,System.Threading.CancellationToken)",
@@ -97,7 +97,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.IotFirmwareDefense.FirmwareAnalysisSummaryResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a8359d36484082d2657e8a72e38fcc1b998702c4/sdk/iot/Azure.ResourceManager.IotFirmwareDefense/src/Customization/FirmwareAnalysisSummaryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a8359d36484082d2657e8a72e38fcc1b998702c4/sdk/iot/Azure.ResourceManager.IotFirmwareDefense/src/Generated/FirmwareAnalysisSummaryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.IotFirmwareDefense.FirmwareAnalysisSummaryResource.Get(System.Threading.CancellationToken)",
@@ -187,7 +187,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.IotFirmwareDefense.IotFirmwareResource.GetFirmwareAnalysisSummaryAsync(Azure.ResourceManager.IotFirmwareDefense.Models.FirmwareAnalysisSummaryType,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a8359d36484082d2657e8a72e38fcc1b998702c4/sdk/iot/Azure.ResourceManager.IotFirmwareDefense/src/Customization/IotFirmwareResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a8359d36484082d2657e8a72e38fcc1b998702c4/sdk/iot/Azure.ResourceManager.IotFirmwareDefense/src/Generated/IotFirmwareResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.IotFirmwareDefense.IotFirmwareResource.GetFirmwareAnalysisSummary(Azure.ResourceManager.IotFirmwareDefense.Models.FirmwareAnalysisSummaryType,System.Threading.CancellationToken)",
@@ -195,7 +195,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.IotFirmwareDefense.IotFirmwareResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a8359d36484082d2657e8a72e38fcc1b998702c4/sdk/iot/Azure.ResourceManager.IotFirmwareDefense/src/Customization/IotFirmwareResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a8359d36484082d2657e8a72e38fcc1b998702c4/sdk/iot/Azure.ResourceManager.IotFirmwareDefense/src/Generated/IotFirmwareResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.IotFirmwareDefense.IotFirmwareResource.Get(System.Threading.CancellationToken)",
@@ -203,7 +203,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.IotFirmwareDefense.IotFirmwareResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a8359d36484082d2657e8a72e38fcc1b998702c4/sdk/iot/Azure.ResourceManager.IotFirmwareDefense/src/Customization/IotFirmwareResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a8359d36484082d2657e8a72e38fcc1b998702c4/sdk/iot/Azure.ResourceManager.IotFirmwareDefense/src/Generated/IotFirmwareResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.IotFirmwareDefense.IotFirmwareResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -211,7 +211,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.IotFirmwareDefense.IotFirmwareResource.UpdateAsync(Azure.ResourceManager.IotFirmwareDefense.Models.IotFirmwarePatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a8359d36484082d2657e8a72e38fcc1b998702c4/sdk/iot/Azure.ResourceManager.IotFirmwareDefense/src/Customization/IotFirmwareResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a8359d36484082d2657e8a72e38fcc1b998702c4/sdk/iot/Azure.ResourceManager.IotFirmwareDefense/src/Generated/IotFirmwareResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.IotFirmwareDefense.IotFirmwareResource.Update(Azure.ResourceManager.IotFirmwareDefense.Models.IotFirmwarePatch,System.Threading.CancellationToken)",

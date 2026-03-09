@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.NetApp",
   "GUID": "EE11F7B8521C4C7283671B14419F5455FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -201,7 +201,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppExtensions.GetNetAppAccountAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/Extensions/NetAppExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/Extensions/NetAppExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppExtensions.GetNetAppAccount(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -213,7 +213,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppExtensions.GetRegionInfoResourceAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/Extensions/NetAppExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/Extensions/NetAppExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppExtensions.GetRegionInfoResource(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.Threading.CancellationToken)",
@@ -221,7 +221,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppExtensions.CheckNetAppFilePathAvailabilityAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.NetApp.Models.NetAppFilePathAvailabilityContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/Extensions/NetAppExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/Extensions/NetAppExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppExtensions.CheckNetAppFilePathAvailability(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.NetApp.Models.NetAppFilePathAvailabilityContent,System.Threading.CancellationToken)",
@@ -229,7 +229,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppExtensions.CheckNetAppNameAvailabilityAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.NetApp.Models.NetAppNameAvailabilityContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/Extensions/NetAppExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/Extensions/NetAppExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppExtensions.CheckNetAppNameAvailability(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.NetApp.Models.NetAppNameAvailabilityContent,System.Threading.CancellationToken)",
@@ -237,7 +237,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppExtensions.CheckNetAppQuotaAvailabilityAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.NetApp.Models.NetAppQuotaAvailabilityContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/Extensions/NetAppExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/Extensions/NetAppExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppExtensions.CheckNetAppQuotaAvailability(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.NetApp.Models.NetAppQuotaAvailabilityContent,System.Threading.CancellationToken)",
@@ -245,7 +245,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppExtensions.QueryNetworkSiblingSetNetAppResourceAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.NetApp.Models.QueryNetworkSiblingSetContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/Extensions/NetAppExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/Extensions/NetAppExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppExtensions.QueryNetworkSiblingSetNetAppResource(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.NetApp.Models.QueryNetworkSiblingSetContent,System.Threading.CancellationToken)",
@@ -253,7 +253,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppExtensions.QueryRegionInfoNetAppResourceAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/Extensions/NetAppExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/Extensions/NetAppExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppExtensions.QueryRegionInfoNetAppResource(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.Threading.CancellationToken)",
@@ -261,7 +261,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppExtensions.UpdateNetworkSiblingSetNetAppResourceAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.WaitUntil,Azure.Core.AzureLocation,Azure.ResourceManager.NetApp.Models.UpdateNetworkSiblingSetContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/Extensions/NetAppExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/Extensions/NetAppExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppExtensions.UpdateNetworkSiblingSetNetAppResource(Azure.ResourceManager.Resources.SubscriptionResource,Azure.WaitUntil,Azure.Core.AzureLocation,Azure.ResourceManager.NetApp.Models.UpdateNetworkSiblingSetContent,System.Threading.CancellationToken)",
@@ -277,7 +277,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppExtensions.GetNetAppResourceUsageAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/Extensions/NetAppExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/Extensions/NetAppExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppExtensions.GetNetAppResourceUsage(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
@@ -443,7 +443,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.GetNetAppBackupPolicyAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.GetNetAppBackupPolicy(System.String,System.Threading.CancellationToken)",
@@ -455,7 +455,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.GetNetAppBackupVaultAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.GetNetAppBackupVault(System.String,System.Threading.CancellationToken)",
@@ -467,7 +467,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.GetCapacityPoolAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.GetCapacityPool(System.String,System.Threading.CancellationToken)",
@@ -479,7 +479,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.GetNetAppSubscriptionQuotaItemAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.GetNetAppSubscriptionQuotaItem(System.String,System.Threading.CancellationToken)",
@@ -491,7 +491,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.GetSnapshotPolicyAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.GetSnapshotPolicy(System.String,System.Threading.CancellationToken)",
@@ -503,7 +503,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.GetNetAppVolumeGroupAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.GetNetAppVolumeGroup(System.String,System.Threading.CancellationToken)",
@@ -511,7 +511,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.Get(System.Threading.CancellationToken)",
@@ -519,7 +519,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -527,7 +527,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.NetAppAccountPatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.Update(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.NetAppAccountPatch,System.Threading.CancellationToken)",
@@ -535,7 +535,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.ChangeKeyVaultAsync(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.NetAppChangeKeyVault,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.ChangeKeyVault(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.NetAppChangeKeyVault,System.Threading.CancellationToken)",
@@ -543,7 +543,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.GetChangeKeyVaultInformationAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.GetChangeKeyVaultInformation(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -551,7 +551,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.RenewCredentialsAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.RenewCredentials(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -559,7 +559,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.TransitionToCmkAsync(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.NetAppEncryptionTransitionContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.TransitionToCmk(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.NetAppEncryptionTransitionContent,System.Threading.CancellationToken)",
@@ -567,7 +567,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.MigrateBackupsBackupsUnderAccountAsync(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.BackupsMigrationContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.MigrateBackupsBackupsUnderAccount(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.BackupsMigrationContent,System.Threading.CancellationToken)",
@@ -583,7 +583,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -591,7 +591,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -599,7 +599,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppAccountResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -1259,7 +1259,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.GetRansomwareReportAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.GetRansomwareReport(System.String,System.Threading.CancellationToken)",
@@ -1271,7 +1271,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.GetNetAppVolumeSnapshotAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.GetNetAppVolumeSnapshot(System.String,System.Threading.CancellationToken)",
@@ -1283,7 +1283,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.GetNetAppSubvolumeInfoAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.GetNetAppSubvolumeInfo(System.String,System.Threading.CancellationToken)",
@@ -1295,7 +1295,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.GetNetAppVolumeQuotaRuleAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.GetNetAppVolumeQuotaRule(System.String,System.Threading.CancellationToken)",
@@ -1303,7 +1303,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.Get(System.Threading.CancellationToken)",
@@ -1311,7 +1311,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.DeleteAsync(Azure.WaitUntil,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.Delete(Azure.WaitUntil,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
@@ -1319,7 +1319,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.NetAppVolumePatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.Update(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.NetAppVolumePatch,System.Threading.CancellationToken)",
@@ -1327,7 +1327,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.GetLatestStatusBackupAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.GetLatestStatusBackup(System.Threading.CancellationToken)",
@@ -1335,7 +1335,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.GetVolumeLatestRestoreStatusBackupAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.GetVolumeLatestRestoreStatusBackup(System.Threading.CancellationToken)",
@@ -1343,7 +1343,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.AuthorizeExternalReplicationAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.AuthorizeExternalReplication(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -1351,7 +1351,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.AuthorizeReplicationAsync(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.NetAppVolumeAuthorizeReplicationContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.AuthorizeReplication(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.NetAppVolumeAuthorizeReplicationContent,System.Threading.CancellationToken)",
@@ -1359,7 +1359,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.BreakFileLocksAsync(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.NetAppVolumeBreakFileLocksContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.BreakFileLocks(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.NetAppVolumeBreakFileLocksContent,System.Threading.CancellationToken)",
@@ -1367,7 +1367,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.BreakReplicationAsync(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.NetAppVolumeBreakReplicationContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.BreakReplication(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.NetAppVolumeBreakReplicationContent,System.Threading.CancellationToken)",
@@ -1375,7 +1375,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.DeleteReplicationAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.DeleteReplication(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -1383,7 +1383,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.FinalizeExternalReplicationAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.FinalizeExternalReplication(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -1391,7 +1391,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.FinalizeRelocationAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.FinalizeRelocation(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -1399,7 +1399,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.GetGetGroupIdListForLdapUserAsync(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.GetGroupIdListForLdapUserContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.GetGetGroupIdListForLdapUser(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.GetGroupIdListForLdapUserContent,System.Threading.CancellationToken)",
@@ -1407,7 +1407,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.GetQuotaReportAsync(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.QuotaReportFilterContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.GetQuotaReport(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.QuotaReportFilterContent,System.Threading.CancellationToken)",
@@ -1423,7 +1423,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.PeerExternalClusterAsync(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.PeerClusterForVolumeMigrationContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.PeerExternalCluster(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.PeerClusterForVolumeMigrationContent,System.Threading.CancellationToken)",
@@ -1431,7 +1431,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.PerformReplicationTransferAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.PerformReplicationTransfer(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -1439,7 +1439,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.PoolChangeAsync(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.NetAppVolumePoolChangeContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.PoolChange(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.NetAppVolumePoolChangeContent,System.Threading.CancellationToken)",
@@ -1447,7 +1447,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.PopulateAvailabilityZoneAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.PopulateAvailabilityZone(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -1455,7 +1455,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.ReestablishReplicationAsync(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.NetAppVolumeReestablishReplicationContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.ReestablishReplication(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.NetAppVolumeReestablishReplicationContent,System.Threading.CancellationToken)",
@@ -1463,7 +1463,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.ReInitializeReplicationAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.ReInitializeReplication(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -1471,7 +1471,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.RelocateAsync(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.RelocateVolumeContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.Relocate(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.RelocateVolumeContent,System.Threading.CancellationToken)",
@@ -1479,7 +1479,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.GetReplicationStatusAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.GetReplicationStatus(System.Threading.CancellationToken)",
@@ -1487,7 +1487,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.ResetCifsPasswordAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.ResetCifsPassword(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -1495,7 +1495,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.ResyncReplicationAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.ResyncReplication(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -1503,7 +1503,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.RevertAsync(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.NetAppVolumeRevertContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.Revert(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.NetAppVolumeRevertContent,System.Threading.CancellationToken)",
@@ -1511,7 +1511,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.RevertRelocationAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.RevertRelocation(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -1519,7 +1519,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.SplitCloneFromParentAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.SplitCloneFromParent(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -1527,7 +1527,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.MigrateBackupsBackupsUnderVolumeAsync(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.BackupsMigrationContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.MigrateBackupsBackupsUnderVolume(Azure.WaitUntil,Azure.ResourceManager.NetApp.Models.BackupsMigrationContent,System.Threading.CancellationToken)",
@@ -1535,7 +1535,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -1543,7 +1543,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -1551,7 +1551,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/NetAppVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/NetAppVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.NetAppVolumeResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -4085,7 +4085,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.Mocking.MockableNetAppSubscriptionResource.GetRegionInfoResourceAsync(Azure.Core.AzureLocation,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/Extensions/MockableNetAppSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/Extensions/MockableNetAppSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.Mocking.MockableNetAppSubscriptionResource.GetRegionInfoResource(Azure.Core.AzureLocation,System.Threading.CancellationToken)",
@@ -4093,7 +4093,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.Mocking.MockableNetAppSubscriptionResource.CheckNetAppFilePathAvailabilityAsync(Azure.Core.AzureLocation,Azure.ResourceManager.NetApp.Models.NetAppFilePathAvailabilityContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/Extensions/MockableNetAppSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/Extensions/MockableNetAppSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.Mocking.MockableNetAppSubscriptionResource.CheckNetAppFilePathAvailability(Azure.Core.AzureLocation,Azure.ResourceManager.NetApp.Models.NetAppFilePathAvailabilityContent,System.Threading.CancellationToken)",
@@ -4101,7 +4101,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.Mocking.MockableNetAppSubscriptionResource.CheckNetAppNameAvailabilityAsync(Azure.Core.AzureLocation,Azure.ResourceManager.NetApp.Models.NetAppNameAvailabilityContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/Extensions/MockableNetAppSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/Extensions/MockableNetAppSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.Mocking.MockableNetAppSubscriptionResource.CheckNetAppNameAvailability(Azure.Core.AzureLocation,Azure.ResourceManager.NetApp.Models.NetAppNameAvailabilityContent,System.Threading.CancellationToken)",
@@ -4109,7 +4109,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.Mocking.MockableNetAppSubscriptionResource.CheckNetAppQuotaAvailabilityAsync(Azure.Core.AzureLocation,Azure.ResourceManager.NetApp.Models.NetAppQuotaAvailabilityContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/Extensions/MockableNetAppSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/Extensions/MockableNetAppSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.Mocking.MockableNetAppSubscriptionResource.CheckNetAppQuotaAvailability(Azure.Core.AzureLocation,Azure.ResourceManager.NetApp.Models.NetAppQuotaAvailabilityContent,System.Threading.CancellationToken)",
@@ -4117,7 +4117,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.Mocking.MockableNetAppSubscriptionResource.QueryNetworkSiblingSetNetAppResourceAsync(Azure.Core.AzureLocation,Azure.ResourceManager.NetApp.Models.QueryNetworkSiblingSetContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/Extensions/MockableNetAppSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/Extensions/MockableNetAppSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.Mocking.MockableNetAppSubscriptionResource.QueryNetworkSiblingSetNetAppResource(Azure.Core.AzureLocation,Azure.ResourceManager.NetApp.Models.QueryNetworkSiblingSetContent,System.Threading.CancellationToken)",
@@ -4125,7 +4125,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.Mocking.MockableNetAppSubscriptionResource.QueryRegionInfoNetAppResourceAsync(Azure.Core.AzureLocation,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/Extensions/MockableNetAppSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/Extensions/MockableNetAppSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.Mocking.MockableNetAppSubscriptionResource.QueryRegionInfoNetAppResource(Azure.Core.AzureLocation,System.Threading.CancellationToken)",
@@ -4133,7 +4133,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.Mocking.MockableNetAppSubscriptionResource.UpdateNetworkSiblingSetNetAppResourceAsync(Azure.WaitUntil,Azure.Core.AzureLocation,Azure.ResourceManager.NetApp.Models.UpdateNetworkSiblingSetContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/Extensions/MockableNetAppSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/Extensions/MockableNetAppSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.Mocking.MockableNetAppSubscriptionResource.UpdateNetworkSiblingSetNetAppResource(Azure.WaitUntil,Azure.Core.AzureLocation,Azure.ResourceManager.NetApp.Models.UpdateNetworkSiblingSetContent,System.Threading.CancellationToken)",
@@ -4149,7 +4149,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.Mocking.MockableNetAppSubscriptionResource.GetNetAppResourceUsageAsync(Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Custom/Extensions/MockableNetAppSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7d3ded9002c62a4f14fcbee7e218cec69d54c092/sdk/netapp/Azure.ResourceManager.NetApp/src/Generated/Extensions/MockableNetAppSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetApp.Mocking.MockableNetAppSubscriptionResource.GetNetAppResourceUsage(Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",

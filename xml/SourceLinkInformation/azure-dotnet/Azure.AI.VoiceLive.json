@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.AI.VoiceLive",
   "GUID": "5B5444F06F024CEDB8C99ED343C327FBFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -1679,15 +1679,15 @@
         },
         {
           "DocsId": "M:Azure.AI.VoiceLive.VoiceLiveSession.GetUpdatesAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/97f18fb174231fd597908aa9f74d9f027b6fc3ae/sdk/ai/Azure.AI.VoiceLive/src/Customizations/VoiceLiveSession.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/97f18fb174231fd597908aa9f74d9f027b6fc3ae/sdk/ai/Azure.AI.VoiceLive/src/Customizations/VoiceLiveSession.Protocol.cs"
         },
         {
           "DocsId": "M:Azure.AI.VoiceLive.VoiceLiveSession.GetUpdatesAsync``1(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/97f18fb174231fd597908aa9f74d9f027b6fc3ae/sdk/ai/Azure.AI.VoiceLive/src/Customizations/VoiceLiveSession.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/97f18fb174231fd597908aa9f74d9f027b6fc3ae/sdk/ai/Azure.AI.VoiceLive/src/Customizations/VoiceLiveSession.Protocol.cs"
         },
         {
           "DocsId": "M:Azure.AI.VoiceLive.VoiceLiveSession.WaitForUpdateAsync``1(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/97f18fb174231fd597908aa9f74d9f027b6fc3ae/sdk/ai/Azure.AI.VoiceLive/src/Customizations/VoiceLiveSession.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/97f18fb174231fd597908aa9f74d9f027b6fc3ae/sdk/ai/Azure.AI.VoiceLive/src/Customizations/VoiceLiveSession.Protocol.cs"
         },
         {
           "DocsId": "P:Azure.AI.VoiceLive.VoiceLiveSession.ConnectionState",

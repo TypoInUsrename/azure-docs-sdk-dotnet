@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.DataFactory",
   "GUID": "30E9D0C777A44139B246067CECF29994FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -213,7 +213,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetDataFactoryIntegrationRuntimeAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetDataFactoryIntegrationRuntime(System.String,System.String,System.Threading.CancellationToken)",
@@ -225,7 +225,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetDataFactoryLinkedServiceAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetDataFactoryLinkedService(System.String,System.String,System.Threading.CancellationToken)",
@@ -237,7 +237,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetDataFactoryDatasetAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetDataFactoryDataset(System.String,System.String,System.Threading.CancellationToken)",
@@ -249,7 +249,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetDataFactoryPipelineAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetDataFactoryPipeline(System.String,System.String,System.Threading.CancellationToken)",
@@ -261,7 +261,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetDataFactoryTriggerAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetDataFactoryTrigger(System.String,System.String,System.Threading.CancellationToken)",
@@ -273,7 +273,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetDataFactoryDataFlowAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetDataFactoryDataFlow(System.String,System.String,System.Threading.CancellationToken)",
@@ -285,7 +285,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetDataFactoryManagedVirtualNetworkAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetDataFactoryManagedVirtualNetwork(System.String,System.String,System.Threading.CancellationToken)",
@@ -297,7 +297,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetDataFactoryServiceCredentialAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetDataFactoryServiceCredential(System.String,System.String,System.Threading.CancellationToken)",
@@ -309,7 +309,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetDataFactoryPrivateEndpointConnectionAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetDataFactoryPrivateEndpointConnection(System.String,System.String,System.Threading.CancellationToken)",
@@ -321,7 +321,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetDataFactoryGlobalParameterAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetDataFactoryGlobalParameter(System.String,System.Threading.CancellationToken)",
@@ -333,7 +333,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetDataFactoryChangeDataCaptureAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetDataFactoryChangeDataCapture(System.String,System.String,System.Threading.CancellationToken)",
@@ -341,7 +341,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.Get(System.String,System.Threading.CancellationToken)",
@@ -349,7 +349,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -357,7 +357,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.UpdateAsync(Azure.ResourceManager.DataFactory.Models.DataFactoryPatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.Update(Azure.ResourceManager.DataFactory.Models.DataFactoryPatch,System.Threading.CancellationToken)",
@@ -365,7 +365,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetGitHubAccessTokenAsync(Azure.ResourceManager.DataFactory.Models.GitHubAccessTokenContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetGitHubAccessToken(Azure.ResourceManager.DataFactory.Models.GitHubAccessTokenContent,System.Threading.CancellationToken)",
@@ -373,7 +373,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetDataPlaneAccessAsync(Azure.ResourceManager.DataFactory.Models.DataFactoryDataPlaneUserAccessPolicy,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetDataPlaneAccess(Azure.ResourceManager.DataFactory.Models.DataFactoryDataPlaneUserAccessPolicy,System.Threading.CancellationToken)",
@@ -381,7 +381,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetExposureControlFeatureAsync(Azure.ResourceManager.DataFactory.Models.ExposureControlContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetExposureControlFeature(Azure.ResourceManager.DataFactory.Models.ExposureControlContent,System.Threading.CancellationToken)",
@@ -389,7 +389,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetExposureControlFeaturesAsync(Azure.ResourceManager.DataFactory.Models.ExposureControlBatchContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetExposureControlFeatures(Azure.ResourceManager.DataFactory.Models.ExposureControlBatchContent,System.Threading.CancellationToken)",
@@ -397,7 +397,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetPipelineRunAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.GetPipelineRun(System.String,System.Threading.CancellationToken)",
@@ -405,7 +405,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.CancelPipelineRunAsync(System.String,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.CancelPipelineRun(System.String,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
@@ -437,7 +437,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.CreateDataFlowDebugSessionAsync(Azure.WaitUntil,Azure.ResourceManager.DataFactory.Models.DataFactoryDataFlowDebugSessionContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.CreateDataFlowDebugSession(Azure.WaitUntil,Azure.ResourceManager.DataFactory.Models.DataFactoryDataFlowDebugSessionContent,System.Threading.CancellationToken)",
@@ -453,7 +453,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.AddDataFlowToDebugSessionAsync(Azure.ResourceManager.DataFactory.Models.DataFactoryDataFlowDebugPackageContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.AddDataFlowToDebugSession(Azure.ResourceManager.DataFactory.Models.DataFactoryDataFlowDebugPackageContent,System.Threading.CancellationToken)",
@@ -461,7 +461,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.DeleteDataFlowDebugSessionAsync(Azure.ResourceManager.DataFactory.Models.DeleteDataFlowDebugSessionContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.DeleteDataFlowDebugSession(Azure.ResourceManager.DataFactory.Models.DeleteDataFlowDebugSessionContent,System.Threading.CancellationToken)",
@@ -469,7 +469,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.ExecuteDataFlowDebugSessionCommandAsync(Azure.WaitUntil,Azure.ResourceManager.DataFactory.Models.DataFlowDebugCommandContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.ExecuteDataFlowDebugSessionCommand(Azure.WaitUntil,Azure.ResourceManager.DataFactory.Models.DataFlowDebugCommandContent,System.Threading.CancellationToken)",
@@ -485,7 +485,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -493,7 +493,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -501,7 +501,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/DataFactoryResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/DataFactoryResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -607,7 +607,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryExtensions.GetDataFactoryAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/Extensions/DataFactoryExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/Extensions/DataFactoryExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryExtensions.GetDataFactory(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)",
@@ -623,7 +623,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryExtensions.ConfigureFactoryRepoInformationAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.DataFactory.Models.FactoryRepoContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/Extensions/DataFactoryExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/Extensions/DataFactoryExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryExtensions.ConfigureFactoryRepoInformation(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.DataFactory.Models.FactoryRepoContent,System.Threading.CancellationToken)",
@@ -631,7 +631,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryExtensions.GetFeatureValueExposureControlAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.DataFactory.Models.ExposureControlContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Customized/Extensions/DataFactoryExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d33a7fcadf415a7a5165b28cf18a10db106fe666/sdk/datafactory/Azure.ResourceManager.DataFactory/src/Generated/Extensions/DataFactoryExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DataFactory.DataFactoryExtensions.GetFeatureValueExposureControl(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.DataFactory.Models.ExposureControlContent,System.Threading.CancellationToken)",

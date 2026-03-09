@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.Analytics.Purview.Account",
   "GUID": "2E5BC18425AF496EBAE434215C393DE9FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -23,7 +23,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Account.PurviewAccountClient.GetAccountPropertiesAsync(Azure.RequestOptions)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d65144fdb9d032eb51cd4ceeea65c7779c732508/sdk/purview/Azure.Analytics.Purview.Account/src/Customizations/PurviewAccountClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d65144fdb9d032eb51cd4ceeea65c7779c732508/sdk/purview/Azure.Analytics.Purview.Account/src/Generated/PurviewAccountClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Account.PurviewAccountClient.GetAccountProperties(Azure.RequestOptions)",
@@ -31,7 +31,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Account.PurviewAccountClient.UpdateAccountPropertiesAsync(Azure.Core.RequestContent,Azure.RequestOptions)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d65144fdb9d032eb51cd4ceeea65c7779c732508/sdk/purview/Azure.Analytics.Purview.Account/src/Customizations/PurviewAccountClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d65144fdb9d032eb51cd4ceeea65c7779c732508/sdk/purview/Azure.Analytics.Purview.Account/src/Generated/PurviewAccountClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Account.PurviewAccountClient.UpdateAccountProperties(Azure.Core.RequestContent,Azure.RequestOptions)",
@@ -39,7 +39,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Account.PurviewAccountClient.GetAccessKeysAsync(Azure.RequestOptions)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d65144fdb9d032eb51cd4ceeea65c7779c732508/sdk/purview/Azure.Analytics.Purview.Account/src/Customizations/PurviewAccountClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d65144fdb9d032eb51cd4ceeea65c7779c732508/sdk/purview/Azure.Analytics.Purview.Account/src/Generated/PurviewAccountClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Account.PurviewAccountClient.GetAccessKeys(Azure.RequestOptions)",
@@ -47,7 +47,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Account.PurviewAccountClient.RegenerateAccessKeyAsync(Azure.Core.RequestContent,Azure.RequestOptions)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d65144fdb9d032eb51cd4ceeea65c7779c732508/sdk/purview/Azure.Analytics.Purview.Account/src/Customizations/PurviewAccountClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d65144fdb9d032eb51cd4ceeea65c7779c732508/sdk/purview/Azure.Analytics.Purview.Account/src/Generated/PurviewAccountClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Account.PurviewAccountClient.RegenerateAccessKey(Azure.Core.RequestContent,Azure.RequestOptions)",
@@ -55,7 +55,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Account.PurviewAccountClient.GetCollectionsAsync(System.String,Azure.RequestOptions)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d65144fdb9d032eb51cd4ceeea65c7779c732508/sdk/purview/Azure.Analytics.Purview.Account/src/Customizations/PurviewAccountClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d65144fdb9d032eb51cd4ceeea65c7779c732508/sdk/purview/Azure.Analytics.Purview.Account/src/Generated/PurviewAccountClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Account.PurviewAccountClient.GetCollections(System.String,Azure.RequestOptions)",
@@ -63,7 +63,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Account.PurviewAccountClient.GetResourceSetRulesAsync(System.String,Azure.RequestOptions)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d65144fdb9d032eb51cd4ceeea65c7779c732508/sdk/purview/Azure.Analytics.Purview.Account/src/Customizations/PurviewAccountClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d65144fdb9d032eb51cd4ceeea65c7779c732508/sdk/purview/Azure.Analytics.Purview.Account/src/Generated/PurviewAccountClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.Purview.Account.PurviewAccountClient.GetResourceSetRules(System.String,Azure.RequestOptions)",

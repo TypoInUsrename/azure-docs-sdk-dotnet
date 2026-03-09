@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.SecurityCenter",
   "GUID": "ACA9DC313E1C4FECB97943978CF1C799FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -147,7 +147,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SqlVulnerabilityAssessmentBaselineRuleCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,System.Guid,Azure.ResourceManager.SecurityCenter.Models.SqlVulnerabilityAssessmentBaselineRuleCreateOrUpdateContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5e8e07f0af7f70739fafbea531f296b16c6f3e94/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/SqlVulnerabilityAssessmentBaselineRuleCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5e8e07f0af7f70739fafbea531f296b16c6f3e94/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/SqlVulnerabilityAssessmentBaselineRuleCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SqlVulnerabilityAssessmentBaselineRuleCollection.CreateOrUpdate(Azure.WaitUntil,System.String,System.Guid,Azure.ResourceManager.SecurityCenter.Models.SqlVulnerabilityAssessmentBaselineRuleCreateOrUpdateContent,System.Threading.CancellationToken)",
@@ -155,7 +155,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SqlVulnerabilityAssessmentBaselineRuleCollection.GetAsync(System.String,System.Guid,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5e8e07f0af7f70739fafbea531f296b16c6f3e94/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/SqlVulnerabilityAssessmentBaselineRuleCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5e8e07f0af7f70739fafbea531f296b16c6f3e94/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/SqlVulnerabilityAssessmentBaselineRuleCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SqlVulnerabilityAssessmentBaselineRuleCollection.Get(System.String,System.Guid,System.Threading.CancellationToken)",
@@ -171,7 +171,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SqlVulnerabilityAssessmentBaselineRuleCollection.ExistsAsync(System.String,System.Guid,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5e8e07f0af7f70739fafbea531f296b16c6f3e94/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/SqlVulnerabilityAssessmentBaselineRuleCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5e8e07f0af7f70739fafbea531f296b16c6f3e94/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/SqlVulnerabilityAssessmentBaselineRuleCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SqlVulnerabilityAssessmentBaselineRuleCollection.Exists(System.String,System.Guid,System.Threading.CancellationToken)",

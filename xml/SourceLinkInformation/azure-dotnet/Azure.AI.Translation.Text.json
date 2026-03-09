@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.AI.Translation.Text",
   "GUID": "4BA859D2B44942A0A4D977E416591289FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -181,7 +181,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Translation.Text.TextTranslationClient.GetSupportedLanguagesAsync(System.String,System.String,System.String,System.Nullable{Azure.ETag},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/99bfea3b71fa32565148c3fbf759667a83c7f716/sdk/translation/Azure.AI.Translation.Text/src/Custom/TextTranslationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/99bfea3b71fa32565148c3fbf759667a83c7f716/sdk/translation/Azure.AI.Translation.Text/src/Generated/TextTranslationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.Translation.Text.TextTranslationClient.GetSupportedLanguages(System.String,System.String,System.String,System.Nullable{Azure.ETag},System.Threading.CancellationToken)",
@@ -189,7 +189,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Translation.Text.TextTranslationClient.GetSupportedLanguagesAsync(System.String,System.String,System.String,System.Nullable{Azure.ETag},Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/99bfea3b71fa32565148c3fbf759667a83c7f716/sdk/translation/Azure.AI.Translation.Text/src/Custom/TextTranslationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/99bfea3b71fa32565148c3fbf759667a83c7f716/sdk/translation/Azure.AI.Translation.Text/src/Generated/TextTranslationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.Translation.Text.TextTranslationClient.GetSupportedLanguages(System.String,System.String,System.String,System.Nullable{Azure.ETag},Azure.RequestContext)",

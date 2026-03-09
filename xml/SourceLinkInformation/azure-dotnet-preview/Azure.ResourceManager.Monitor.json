@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.Monitor",
   "GUID": "82E2C00D3A7C4A34BE2BE64015793D93FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -199,7 +199,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetDiagnosticSettingAsync(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MonitorExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MonitorExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetDiagnosticSetting(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
@@ -211,7 +211,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetDiagnosticSettingsCategoryAsync(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MonitorExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MonitorExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetDiagnosticSettingsCategory(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
@@ -227,7 +227,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetDataCollectionRuleAssociationAsync(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MonitorExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MonitorExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetDataCollectionRuleAssociation(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
@@ -347,7 +347,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetAutoscaleSettingAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MonitorExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MonitorExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetAutoscaleSetting(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -359,7 +359,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetAlertRuleAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MonitorExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MonitorExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetAlertRule(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -371,7 +371,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetActionGroupAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MonitorExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MonitorExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetActionGroup(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -383,7 +383,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetMetricAlertAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MonitorExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MonitorExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetMetricAlert(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -395,7 +395,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetScheduledQueryRuleAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MonitorExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MonitorExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetScheduledQueryRule(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -407,7 +407,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetMonitorPrivateLinkScopeAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MonitorExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MonitorExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetMonitorPrivateLinkScope(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -419,7 +419,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetActivityLogAlertAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MonitorExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MonitorExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetActivityLogAlert(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -431,7 +431,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetDataCollectionEndpointAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MonitorExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MonitorExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetDataCollectionEndpoint(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -443,7 +443,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetDataCollectionRuleAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MonitorExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MonitorExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetDataCollectionRule(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -455,7 +455,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetMonitorWorkspaceResourceAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MonitorExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MonitorExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetMonitorWorkspaceResource(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -467,7 +467,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetPipelineGroupAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MonitorExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MonitorExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetPipelineGroup(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -475,7 +475,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetPrivateLinkScopeOperationStatusAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MonitorExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MonitorExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetPrivateLinkScopeOperationStatus(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -487,7 +487,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetLogProfileAsync(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MonitorExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MonitorExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.MonitorExtensions.GetLogProfile(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.Threading.CancellationToken)",
@@ -4611,7 +4611,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.Mocking.MockableMonitorResourceGroupResource.GetAutoscaleSettingAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MockableMonitorResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MockableMonitorResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.Mocking.MockableMonitorResourceGroupResource.GetAutoscaleSetting(System.String,System.Threading.CancellationToken)",
@@ -4623,7 +4623,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.Mocking.MockableMonitorResourceGroupResource.GetAlertRuleAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MockableMonitorResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MockableMonitorResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.Mocking.MockableMonitorResourceGroupResource.GetAlertRule(System.String,System.Threading.CancellationToken)",
@@ -4635,7 +4635,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.Mocking.MockableMonitorResourceGroupResource.GetActionGroupAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MockableMonitorResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MockableMonitorResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.Mocking.MockableMonitorResourceGroupResource.GetActionGroup(System.String,System.Threading.CancellationToken)",
@@ -4647,7 +4647,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.Mocking.MockableMonitorResourceGroupResource.GetMetricAlertAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MockableMonitorResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MockableMonitorResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.Mocking.MockableMonitorResourceGroupResource.GetMetricAlert(System.String,System.Threading.CancellationToken)",
@@ -4659,7 +4659,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.Mocking.MockableMonitorResourceGroupResource.GetScheduledQueryRuleAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MockableMonitorResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MockableMonitorResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.Mocking.MockableMonitorResourceGroupResource.GetScheduledQueryRule(System.String,System.Threading.CancellationToken)",
@@ -4671,7 +4671,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.Mocking.MockableMonitorResourceGroupResource.GetMonitorPrivateLinkScopeAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MockableMonitorResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MockableMonitorResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.Mocking.MockableMonitorResourceGroupResource.GetMonitorPrivateLinkScope(System.String,System.Threading.CancellationToken)",
@@ -4683,7 +4683,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.Mocking.MockableMonitorResourceGroupResource.GetActivityLogAlertAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MockableMonitorResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MockableMonitorResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.Mocking.MockableMonitorResourceGroupResource.GetActivityLogAlert(System.String,System.Threading.CancellationToken)",
@@ -4695,7 +4695,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.Mocking.MockableMonitorResourceGroupResource.GetDataCollectionEndpointAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MockableMonitorResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MockableMonitorResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.Mocking.MockableMonitorResourceGroupResource.GetDataCollectionEndpoint(System.String,System.Threading.CancellationToken)",
@@ -4707,7 +4707,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.Mocking.MockableMonitorResourceGroupResource.GetDataCollectionRuleAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MockableMonitorResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MockableMonitorResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.Mocking.MockableMonitorResourceGroupResource.GetDataCollectionRule(System.String,System.Threading.CancellationToken)",
@@ -4719,7 +4719,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.Mocking.MockableMonitorResourceGroupResource.GetMonitorWorkspaceResourceAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MockableMonitorResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MockableMonitorResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.Mocking.MockableMonitorResourceGroupResource.GetMonitorWorkspaceResource(System.String,System.Threading.CancellationToken)",
@@ -4731,7 +4731,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.Mocking.MockableMonitorResourceGroupResource.GetPipelineGroupAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MockableMonitorResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MockableMonitorResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.Mocking.MockableMonitorResourceGroupResource.GetPipelineGroup(System.String,System.Threading.CancellationToken)",
@@ -4739,7 +4739,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.Mocking.MockableMonitorResourceGroupResource.GetPrivateLinkScopeOperationStatusAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MockableMonitorResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MockableMonitorResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.Mocking.MockableMonitorResourceGroupResource.GetPrivateLinkScopeOperationStatus(System.String,System.Threading.CancellationToken)",
@@ -4777,7 +4777,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.Mocking.MockableMonitorSubscriptionResource.GetLogProfileAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Customized/Extensions/MockableMonitorSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f62d7cf00113b04274675b48eb0eb4705987d945/sdk/monitor/Azure.ResourceManager.Monitor/src/Generated/Extensions/MockableMonitorSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Monitor.Mocking.MockableMonitorSubscriptionResource.GetLogProfile(System.String,System.Threading.CancellationToken)",

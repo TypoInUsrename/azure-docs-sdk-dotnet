@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.NewRelicObservability",
   "GUID": "4C9521C09FFC4256A451A862D53BB906FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -27,7 +27,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResource.GetNewRelicObservabilityTagRuleAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b0b6fc06259eff60ba596f4a21e02c35df2b1b00/sdk/newrelicobservability/Azure.ResourceManager.NewRelicObservability/src/Custom/NewRelicMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b0b6fc06259eff60ba596f4a21e02c35df2b1b00/sdk/newrelicobservability/Azure.ResourceManager.NewRelicObservability/src/Generated/NewRelicMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResource.GetNewRelicObservabilityTagRule(System.String,System.Threading.CancellationToken)",
@@ -39,7 +39,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResource.GetNewRelicMonitoredSubscriptionAsync(Azure.ResourceManager.NewRelicObservability.Models.MonitoredSubscriptionConfigurationName,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b0b6fc06259eff60ba596f4a21e02c35df2b1b00/sdk/newrelicobservability/Azure.ResourceManager.NewRelicObservability/src/Custom/NewRelicMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b0b6fc06259eff60ba596f4a21e02c35df2b1b00/sdk/newrelicobservability/Azure.ResourceManager.NewRelicObservability/src/Generated/NewRelicMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResource.GetNewRelicMonitoredSubscription(Azure.ResourceManager.NewRelicObservability.Models.MonitoredSubscriptionConfigurationName,System.Threading.CancellationToken)",
@@ -47,7 +47,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b0b6fc06259eff60ba596f4a21e02c35df2b1b00/sdk/newrelicobservability/Azure.ResourceManager.NewRelicObservability/src/Custom/NewRelicMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b0b6fc06259eff60ba596f4a21e02c35df2b1b00/sdk/newrelicobservability/Azure.ResourceManager.NewRelicObservability/src/Generated/NewRelicMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResource.Get(System.Threading.CancellationToken)",
@@ -55,7 +55,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResource.DeleteAsync(Azure.WaitUntil,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b0b6fc06259eff60ba596f4a21e02c35df2b1b00/sdk/newrelicobservability/Azure.ResourceManager.NewRelicObservability/src/Custom/NewRelicMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b0b6fc06259eff60ba596f4a21e02c35df2b1b00/sdk/newrelicobservability/Azure.ResourceManager.NewRelicObservability/src/Generated/NewRelicMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResource.Delete(Azure.WaitUntil,System.String,System.Threading.CancellationToken)",
@@ -63,7 +63,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.NewRelicObservability.Models.NewRelicMonitorResourcePatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b0b6fc06259eff60ba596f4a21e02c35df2b1b00/sdk/newrelicobservability/Azure.ResourceManager.NewRelicObservability/src/Custom/NewRelicMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b0b6fc06259eff60ba596f4a21e02c35df2b1b00/sdk/newrelicobservability/Azure.ResourceManager.NewRelicObservability/src/Generated/NewRelicMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResource.Update(Azure.WaitUntil,Azure.ResourceManager.NewRelicObservability.Models.NewRelicMonitorResourcePatch,System.Threading.CancellationToken)",
@@ -71,7 +71,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResource.GetMetricRulesAsync(Azure.ResourceManager.NewRelicObservability.Models.NewRelicMetricsContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b0b6fc06259eff60ba596f4a21e02c35df2b1b00/sdk/newrelicobservability/Azure.ResourceManager.NewRelicObservability/src/Custom/NewRelicMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b0b6fc06259eff60ba596f4a21e02c35df2b1b00/sdk/newrelicobservability/Azure.ResourceManager.NewRelicObservability/src/Generated/NewRelicMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResource.GetMetricRules(Azure.ResourceManager.NewRelicObservability.Models.NewRelicMetricsContent,System.Threading.CancellationToken)",
@@ -79,7 +79,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResource.GetMetricStatusAsync(Azure.ResourceManager.NewRelicObservability.Models.NewRelicMetricsStatusContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b0b6fc06259eff60ba596f4a21e02c35df2b1b00/sdk/newrelicobservability/Azure.ResourceManager.NewRelicObservability/src/Custom/NewRelicMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b0b6fc06259eff60ba596f4a21e02c35df2b1b00/sdk/newrelicobservability/Azure.ResourceManager.NewRelicObservability/src/Generated/NewRelicMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResource.GetMetricStatus(Azure.ResourceManager.NewRelicObservability.Models.NewRelicMetricsStatusContent,System.Threading.CancellationToken)",
@@ -95,7 +95,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResource.SwitchBillingAsync(Azure.ResourceManager.NewRelicObservability.Models.NewRelicSwitchBillingContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b0b6fc06259eff60ba596f4a21e02c35df2b1b00/sdk/newrelicobservability/Azure.ResourceManager.NewRelicObservability/src/Custom/NewRelicMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b0b6fc06259eff60ba596f4a21e02c35df2b1b00/sdk/newrelicobservability/Azure.ResourceManager.NewRelicObservability/src/Generated/NewRelicMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResource.SwitchBilling(Azure.ResourceManager.NewRelicObservability.Models.NewRelicSwitchBillingContent,System.Threading.CancellationToken)",
@@ -127,7 +127,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResource.VmHostPayloadAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b0b6fc06259eff60ba596f4a21e02c35df2b1b00/sdk/newrelicobservability/Azure.ResourceManager.NewRelicObservability/src/Custom/NewRelicMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b0b6fc06259eff60ba596f4a21e02c35df2b1b00/sdk/newrelicobservability/Azure.ResourceManager.NewRelicObservability/src/Generated/NewRelicMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResource.VmHostPayload(System.Threading.CancellationToken)",
@@ -135,7 +135,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResource.GetBillingInfoAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b0b6fc06259eff60ba596f4a21e02c35df2b1b00/sdk/newrelicobservability/Azure.ResourceManager.NewRelicObservability/src/Custom/NewRelicMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b0b6fc06259eff60ba596f4a21e02c35df2b1b00/sdk/newrelicobservability/Azure.ResourceManager.NewRelicObservability/src/Generated/NewRelicMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResource.GetBillingInfo(System.Threading.CancellationToken)",
@@ -151,7 +151,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b0b6fc06259eff60ba596f4a21e02c35df2b1b00/sdk/newrelicobservability/Azure.ResourceManager.NewRelicObservability/src/Custom/NewRelicMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b0b6fc06259eff60ba596f4a21e02c35df2b1b00/sdk/newrelicobservability/Azure.ResourceManager.NewRelicObservability/src/Generated/NewRelicMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -159,7 +159,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b0b6fc06259eff60ba596f4a21e02c35df2b1b00/sdk/newrelicobservability/Azure.ResourceManager.NewRelicObservability/src/Custom/NewRelicMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b0b6fc06259eff60ba596f4a21e02c35df2b1b00/sdk/newrelicobservability/Azure.ResourceManager.NewRelicObservability/src/Generated/NewRelicMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -167,7 +167,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b0b6fc06259eff60ba596f4a21e02c35df2b1b00/sdk/newrelicobservability/Azure.ResourceManager.NewRelicObservability/src/Custom/NewRelicMonitorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b0b6fc06259eff60ba596f4a21e02c35df2b1b00/sdk/newrelicobservability/Azure.ResourceManager.NewRelicObservability/src/Generated/NewRelicMonitorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResource.RemoveTag(System.String,System.Threading.CancellationToken)",

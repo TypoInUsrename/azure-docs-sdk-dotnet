@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.MySql",
   "GUID": "3630A085930845AFA133F32F002E43FBFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -5071,7 +5071,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MySql.FlexibleServers.MySqlFlexibleServerConfigurationCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.MySql.FlexibleServers.MySqlFlexibleServerConfigurationData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/69dc3a1cda1ac3c5fe46e04598707526b0cfa080/sdk/mysql/Azure.ResourceManager.MySql/src/MySqlFlexibleServers/Custom/MySqlFlexibleServerConfigurationCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/69dc3a1cda1ac3c5fe46e04598707526b0cfa080/sdk/mysql/Azure.ResourceManager.MySql/src/MySqlFlexibleServers/Generated/MySqlFlexibleServerConfigurationCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MySql.FlexibleServers.MySqlFlexibleServerConfigurationCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.MySql.FlexibleServers.MySqlFlexibleServerConfigurationData,System.Threading.CancellationToken)",
@@ -5079,7 +5079,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MySql.FlexibleServers.MySqlFlexibleServerConfigurationCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/69dc3a1cda1ac3c5fe46e04598707526b0cfa080/sdk/mysql/Azure.ResourceManager.MySql/src/MySqlFlexibleServers/Custom/MySqlFlexibleServerConfigurationCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/69dc3a1cda1ac3c5fe46e04598707526b0cfa080/sdk/mysql/Azure.ResourceManager.MySql/src/MySqlFlexibleServers/Generated/MySqlFlexibleServerConfigurationCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MySql.FlexibleServers.MySqlFlexibleServerConfigurationCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -5095,7 +5095,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MySql.FlexibleServers.MySqlFlexibleServerConfigurationCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/69dc3a1cda1ac3c5fe46e04598707526b0cfa080/sdk/mysql/Azure.ResourceManager.MySql/src/MySqlFlexibleServers/Custom/MySqlFlexibleServerConfigurationCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/69dc3a1cda1ac3c5fe46e04598707526b0cfa080/sdk/mysql/Azure.ResourceManager.MySql/src/MySqlFlexibleServers/Generated/MySqlFlexibleServerConfigurationCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MySql.FlexibleServers.MySqlFlexibleServerConfigurationCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -5103,7 +5103,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.MySql.FlexibleServers.MySqlFlexibleServerConfigurationCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/69dc3a1cda1ac3c5fe46e04598707526b0cfa080/sdk/mysql/Azure.ResourceManager.MySql/src/MySqlFlexibleServers/Custom/MySqlFlexibleServerConfigurationCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/69dc3a1cda1ac3c5fe46e04598707526b0cfa080/sdk/mysql/Azure.ResourceManager.MySql/src/MySqlFlexibleServers/Generated/MySqlFlexibleServerConfigurationCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.MySql.FlexibleServers.MySqlFlexibleServerConfigurationCollection.GetIfExists(System.String,System.Threading.CancellationToken)",

@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.Data.SchemaRegistry",
   "GUID": "4596C0898B09452EB5896FF7B65F0C1BFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -19,7 +19,7 @@
         },
         {
           "DocsId": "M:Azure.Data.SchemaRegistry.SchemaRegistryClient.RegisterSchemaAsync(System.String,System.String,System.String,Azure.Data.SchemaRegistry.SchemaFormat,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7a945584260ca214c7c74ecc5b094d60ef4aed20/sdk/schemaregistry/Azure.Data.SchemaRegistry/src/Generated/SchemaRegistryClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7a945584260ca214c7c74ecc5b094d60ef4aed20/sdk/schemaregistry/Azure.Data.SchemaRegistry/src/SchemaRegistryClient.cs"
         },
         {
           "DocsId": "M:Azure.Data.SchemaRegistry.SchemaRegistryClient.RegisterSchema(System.String,System.String,System.String,Azure.Data.SchemaRegistry.SchemaFormat,System.Threading.CancellationToken)",
@@ -27,7 +27,7 @@
         },
         {
           "DocsId": "M:Azure.Data.SchemaRegistry.SchemaRegistryClient.GetSchemaPropertiesAsync(System.String,System.String,System.String,Azure.Data.SchemaRegistry.SchemaFormat,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7a945584260ca214c7c74ecc5b094d60ef4aed20/sdk/schemaregistry/Azure.Data.SchemaRegistry/src/Generated/SchemaRegistryClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7a945584260ca214c7c74ecc5b094d60ef4aed20/sdk/schemaregistry/Azure.Data.SchemaRegistry/src/SchemaRegistryClient.cs"
         },
         {
           "DocsId": "M:Azure.Data.SchemaRegistry.SchemaRegistryClient.GetSchemaProperties(System.String,System.String,System.String,Azure.Data.SchemaRegistry.SchemaFormat,System.Threading.CancellationToken)",
@@ -35,11 +35,11 @@
         },
         {
           "DocsId": "M:Azure.Data.SchemaRegistry.SchemaRegistryClient.GetSchemaAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7a945584260ca214c7c74ecc5b094d60ef4aed20/sdk/schemaregistry/Azure.Data.SchemaRegistry/src/Generated/SchemaRegistryClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7a945584260ca214c7c74ecc5b094d60ef4aed20/sdk/schemaregistry/Azure.Data.SchemaRegistry/src/SchemaRegistryClient.cs"
         },
         {
           "DocsId": "M:Azure.Data.SchemaRegistry.SchemaRegistryClient.GetSchemaAsync(System.String,System.String,System.Int32,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7a945584260ca214c7c74ecc5b094d60ef4aed20/sdk/schemaregistry/Azure.Data.SchemaRegistry/src/Generated/SchemaRegistryClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7a945584260ca214c7c74ecc5b094d60ef4aed20/sdk/schemaregistry/Azure.Data.SchemaRegistry/src/SchemaRegistryClient.cs"
         },
         {
           "DocsId": "M:Azure.Data.SchemaRegistry.SchemaRegistryClient.GetSchema(System.String,System.Threading.CancellationToken)",

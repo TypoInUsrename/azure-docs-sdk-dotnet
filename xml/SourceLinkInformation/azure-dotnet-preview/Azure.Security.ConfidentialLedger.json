@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.Security.ConfidentialLedger",
   "GUID": "C006FEEDDA5544BD8A27429E6DA15310FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -59,7 +59,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.GetConstitutionAsync(Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.GetConstitution(Azure.RequestContext)",
@@ -67,7 +67,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.GetEnclaveQuotesAsync(Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.GetEnclaveQuotes(Azure.RequestContext)",
@@ -75,7 +75,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.CreateLedgerEntryAsync(Azure.Core.RequestContent,System.String,System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.CreateLedgerEntry(Azure.Core.RequestContent,System.String,System.String,Azure.RequestContext)",
@@ -83,7 +83,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.GetLedgerEntryAsync(System.String,System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.GetLedgerEntry(System.String,System.String,Azure.RequestContext)",
@@ -91,7 +91,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.GetReceiptAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.GetReceipt(System.String,Azure.RequestContext)",
@@ -99,7 +99,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.GetTransactionStatusAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.GetTransactionStatus(System.String,Azure.RequestContext)",
@@ -107,7 +107,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.GetCurrentLedgerEntryAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.GetCurrentLedgerEntry(System.String,Azure.RequestContext)",
@@ -115,7 +115,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.DeleteUserAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.DeleteUser(System.String,Azure.RequestContext)",
@@ -123,7 +123,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.GetUserAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.GetUser(System.String,Azure.RequestContext)",
@@ -131,7 +131,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.CreateOrUpdateUserAsync(System.String,Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.CreateOrUpdateUser(System.String,Azure.Core.RequestContent,Azure.RequestContext)",
@@ -139,7 +139,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.DeleteLedgerUserAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.DeleteLedgerUser(System.String,Azure.RequestContext)",
@@ -147,7 +147,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.GetLedgerUserAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.GetLedgerUser(System.String,Azure.RequestContext)",
@@ -155,7 +155,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.CreateOrUpdateLedgerUserAsync(System.String,Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.CreateOrUpdateLedgerUser(System.String,Azure.Core.RequestContent,Azure.RequestContext)",
@@ -163,7 +163,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.GetUserDefinedEndpointAsync(Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.GetUserDefinedEndpoint(Azure.RequestContext)",
@@ -171,7 +171,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.CreateUserDefinedEndpointAsync(Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.CreateUserDefinedEndpoint(Azure.Core.RequestContent,Azure.RequestContext)",
@@ -179,7 +179,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.GetRuntimeOptionsAsync(Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.GetRuntimeOptions(Azure.RequestContext)",
@@ -187,7 +187,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.UpdateRuntimeOptionsAsync(Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.UpdateRuntimeOptions(Azure.Core.RequestContent,Azure.RequestContext)",
@@ -195,7 +195,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.GetUserDefinedEndpointsModuleAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.GetUserDefinedEndpointsModule(System.String,Azure.RequestContext)",
@@ -203,7 +203,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.DeleteUserDefinedFunctionAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.DeleteUserDefinedFunction(System.String,Azure.RequestContext)",
@@ -211,7 +211,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.GetUserDefinedFunctionAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.GetUserDefinedFunction(System.String,Azure.RequestContext)",
@@ -219,7 +219,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.CreateUserDefinedFunctionAsync(System.String,Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.CreateUserDefinedFunction(System.String,Azure.Core.RequestContent,Azure.RequestContext)",
@@ -227,7 +227,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.ExecuteUserDefinedFunctionAsync(System.String,Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.ExecuteUserDefinedFunction(System.String,Azure.Core.RequestContent,Azure.RequestContext)",
@@ -235,7 +235,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.GetUserDefinedRoleAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.GetUserDefinedRole(System.String,Azure.RequestContext)",
@@ -243,7 +243,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.CreateUserDefinedRoleAsync(Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.CreateUserDefinedRole(Azure.Core.RequestContent,Azure.RequestContext)",
@@ -251,7 +251,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.UpdateUserDefinedRoleAsync(Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.UpdateUserDefinedRole(Azure.Core.RequestContent,Azure.RequestContext)",
@@ -259,7 +259,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.DeleteUserDefinedRoleAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.ConfidentialLedgerClient.DeleteUserDefinedRole(System.String,Azure.RequestContext)",
@@ -359,7 +359,7 @@
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.Certificate.ConfidentialLedgerCertificateClient.GetLedgerIdentityAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/ConfidentialLedgerCertificateClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/530e40c3e987122cdc34669e38a87589061c9012/sdk/confidentialledger/Azure.Security.ConfidentialLedger/src/Generated/ConfidentialLedgerCertificateClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.ConfidentialLedger.Certificate.ConfidentialLedgerCertificateClient.GetLedgerIdentity(System.String,Azure.RequestContext)",

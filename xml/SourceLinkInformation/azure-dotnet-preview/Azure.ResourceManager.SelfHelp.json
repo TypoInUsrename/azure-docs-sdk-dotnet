@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.SelfHelp",
   "GUID": "AF17DE36F081442EBA53C530B54BF8B9FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -19,7 +19,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SelfHelp.SelfHelpExtensions.GetSelfHelpDiagnosticAsync(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62ba0d0d372e9369f6a98cb983683931e3f92f69/sdk/selfhelp/Azure.ResourceManager.SelfHelp/src/Custom/Extensions/SelfHelpExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62ba0d0d372e9369f6a98cb983683931e3f92f69/sdk/selfhelp/Azure.ResourceManager.SelfHelp/src/Generated/Extensions/SelfHelpExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SelfHelp.SelfHelpExtensions.GetSelfHelpDiagnostic(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
@@ -31,7 +31,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SelfHelp.SelfHelpExtensions.GetSelfHelpSolutionAsync(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62ba0d0d372e9369f6a98cb983683931e3f92f69/sdk/selfhelp/Azure.ResourceManager.SelfHelp/src/Custom/Extensions/SelfHelpExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62ba0d0d372e9369f6a98cb983683931e3f92f69/sdk/selfhelp/Azure.ResourceManager.SelfHelp/src/Generated/Extensions/SelfHelpExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SelfHelp.SelfHelpExtensions.GetSelfHelpSolution(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
@@ -43,7 +43,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SelfHelp.SelfHelpExtensions.GetSelfHelpSimplifiedSolutionAsync(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62ba0d0d372e9369f6a98cb983683931e3f92f69/sdk/selfhelp/Azure.ResourceManager.SelfHelp/src/Custom/Extensions/SelfHelpExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62ba0d0d372e9369f6a98cb983683931e3f92f69/sdk/selfhelp/Azure.ResourceManager.SelfHelp/src/Generated/Extensions/SelfHelpExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SelfHelp.SelfHelpExtensions.GetSelfHelpSimplifiedSolution(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
@@ -55,7 +55,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SelfHelp.SelfHelpExtensions.GetSelfHelpTroubleshooterAsync(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62ba0d0d372e9369f6a98cb983683931e3f92f69/sdk/selfhelp/Azure.ResourceManager.SelfHelp/src/Custom/Extensions/SelfHelpExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62ba0d0d372e9369f6a98cb983683931e3f92f69/sdk/selfhelp/Azure.ResourceManager.SelfHelp/src/Generated/Extensions/SelfHelpExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SelfHelp.SelfHelpExtensions.GetSelfHelpTroubleshooter(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
@@ -63,7 +63,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SelfHelp.SelfHelpExtensions.CheckSelfHelpNameAvailabilityAsync(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,Azure.ResourceManager.SelfHelp.Models.SelfHelpNameAvailabilityContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62ba0d0d372e9369f6a98cb983683931e3f92f69/sdk/selfhelp/Azure.ResourceManager.SelfHelp/src/Custom/Extensions/SelfHelpExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62ba0d0d372e9369f6a98cb983683931e3f92f69/sdk/selfhelp/Azure.ResourceManager.SelfHelp/src/Generated/Extensions/SelfHelpExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SelfHelp.SelfHelpExtensions.CheckSelfHelpNameAvailability(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,Azure.ResourceManager.SelfHelp.Models.SelfHelpNameAvailabilityContent,System.Threading.CancellationToken)",
@@ -103,7 +103,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SelfHelp.SelfHelpExtensions.GetSelfHelpSolutionByIdAsync(Azure.ResourceManager.Resources.TenantResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62ba0d0d372e9369f6a98cb983683931e3f92f69/sdk/selfhelp/Azure.ResourceManager.SelfHelp/src/Custom/Extensions/SelfHelpExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62ba0d0d372e9369f6a98cb983683931e3f92f69/sdk/selfhelp/Azure.ResourceManager.SelfHelp/src/Generated/Extensions/SelfHelpExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SelfHelp.SelfHelpExtensions.GetSelfHelpSolutionById(Azure.ResourceManager.Resources.TenantResource,System.String,System.Threading.CancellationToken)",
@@ -833,7 +833,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SelfHelp.Mocking.MockableSelfHelpArmClient.GetSelfHelpDiagnosticAsync(Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62ba0d0d372e9369f6a98cb983683931e3f92f69/sdk/selfhelp/Azure.ResourceManager.SelfHelp/src/Custom/Extensions/MockableSelfHelpArmClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62ba0d0d372e9369f6a98cb983683931e3f92f69/sdk/selfhelp/Azure.ResourceManager.SelfHelp/src/Generated/Extensions/MockableSelfHelpArmClient.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SelfHelp.Mocking.MockableSelfHelpArmClient.GetSelfHelpDiagnostic(Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
@@ -845,7 +845,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SelfHelp.Mocking.MockableSelfHelpArmClient.GetSelfHelpSolutionAsync(Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62ba0d0d372e9369f6a98cb983683931e3f92f69/sdk/selfhelp/Azure.ResourceManager.SelfHelp/src/Custom/Extensions/MockableSelfHelpArmClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62ba0d0d372e9369f6a98cb983683931e3f92f69/sdk/selfhelp/Azure.ResourceManager.SelfHelp/src/Generated/Extensions/MockableSelfHelpArmClient.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SelfHelp.Mocking.MockableSelfHelpArmClient.GetSelfHelpSolution(Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
@@ -857,7 +857,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SelfHelp.Mocking.MockableSelfHelpArmClient.GetSelfHelpSimplifiedSolutionAsync(Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62ba0d0d372e9369f6a98cb983683931e3f92f69/sdk/selfhelp/Azure.ResourceManager.SelfHelp/src/Custom/Extensions/MockableSelfHelpArmClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62ba0d0d372e9369f6a98cb983683931e3f92f69/sdk/selfhelp/Azure.ResourceManager.SelfHelp/src/Generated/Extensions/MockableSelfHelpArmClient.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SelfHelp.Mocking.MockableSelfHelpArmClient.GetSelfHelpSimplifiedSolution(Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
@@ -869,7 +869,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SelfHelp.Mocking.MockableSelfHelpArmClient.GetSelfHelpTroubleshooterAsync(Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62ba0d0d372e9369f6a98cb983683931e3f92f69/sdk/selfhelp/Azure.ResourceManager.SelfHelp/src/Custom/Extensions/MockableSelfHelpArmClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62ba0d0d372e9369f6a98cb983683931e3f92f69/sdk/selfhelp/Azure.ResourceManager.SelfHelp/src/Generated/Extensions/MockableSelfHelpArmClient.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SelfHelp.Mocking.MockableSelfHelpArmClient.GetSelfHelpTroubleshooter(Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
@@ -877,7 +877,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SelfHelp.Mocking.MockableSelfHelpArmClient.CheckSelfHelpNameAvailabilityAsync(Azure.Core.ResourceIdentifier,Azure.ResourceManager.SelfHelp.Models.SelfHelpNameAvailabilityContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62ba0d0d372e9369f6a98cb983683931e3f92f69/sdk/selfhelp/Azure.ResourceManager.SelfHelp/src/Custom/Extensions/MockableSelfHelpArmClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62ba0d0d372e9369f6a98cb983683931e3f92f69/sdk/selfhelp/Azure.ResourceManager.SelfHelp/src/Generated/Extensions/MockableSelfHelpArmClient.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SelfHelp.Mocking.MockableSelfHelpArmClient.CheckSelfHelpNameAvailability(Azure.Core.ResourceIdentifier,Azure.ResourceManager.SelfHelp.Models.SelfHelpNameAvailabilityContent,System.Threading.CancellationToken)",

@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.KeyVault",
   "GUID": "C55BBE392A1944B5BD904FC6D8BDB620FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -39,7 +39,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.KeyVault.KeyVaultPrivateEndpointConnectionResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/keyvault/Azure.ResourceManager.KeyVault/src/Customization/KeyVaultPrivateEndpointConnectionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/keyvault/Azure.ResourceManager.KeyVault/src/Generated/KeyVaultPrivateEndpointConnectionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.KeyVault.KeyVaultPrivateEndpointConnectionResource.Get(System.Threading.CancellationToken)",
@@ -47,7 +47,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.KeyVault.KeyVaultPrivateEndpointConnectionResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/keyvault/Azure.ResourceManager.KeyVault/src/Customization/KeyVaultPrivateEndpointConnectionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/keyvault/Azure.ResourceManager.KeyVault/src/Generated/KeyVaultPrivateEndpointConnectionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.KeyVault.KeyVaultPrivateEndpointConnectionResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -55,7 +55,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.KeyVault.KeyVaultPrivateEndpointConnectionResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.KeyVault.KeyVaultPrivateEndpointConnectionData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/keyvault/Azure.ResourceManager.KeyVault/src/Customization/KeyVaultPrivateEndpointConnectionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/keyvault/Azure.ResourceManager.KeyVault/src/Generated/KeyVaultPrivateEndpointConnectionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.KeyVault.KeyVaultPrivateEndpointConnectionResource.Update(Azure.WaitUntil,Azure.ResourceManager.KeyVault.KeyVaultPrivateEndpointConnectionData,System.Threading.CancellationToken)",

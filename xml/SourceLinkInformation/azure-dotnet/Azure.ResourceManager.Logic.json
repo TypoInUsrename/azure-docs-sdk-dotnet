@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.Logic",
   "GUID": "6DA6652D1B7B41CEAF4F01DE955E532DFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -27,7 +27,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.GetLogicWorkflowVersionAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Customized/LogicWorkflowResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Generated/LogicWorkflowResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.GetLogicWorkflowVersion(System.String,System.Threading.CancellationToken)",
@@ -39,7 +39,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.GetLogicWorkflowTriggerAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Customized/LogicWorkflowResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Generated/LogicWorkflowResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.GetLogicWorkflowTrigger(System.String,System.Threading.CancellationToken)",
@@ -51,7 +51,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.GetLogicWorkflowRunAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Customized/LogicWorkflowResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Generated/LogicWorkflowResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.GetLogicWorkflowRun(System.String,System.Threading.CancellationToken)",
@@ -59,7 +59,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Customized/LogicWorkflowResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Generated/LogicWorkflowResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.Get(System.Threading.CancellationToken)",
@@ -67,7 +67,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Customized/LogicWorkflowResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Generated/LogicWorkflowResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -75,7 +75,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.Logic.LogicWorkflowData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Customized/LogicWorkflowResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Generated/LogicWorkflowResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.Update(Azure.WaitUntil,Azure.ResourceManager.Logic.LogicWorkflowData,System.Threading.CancellationToken)",
@@ -83,7 +83,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.DisableAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Customized/LogicWorkflowResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Generated/LogicWorkflowResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.Disable(System.Threading.CancellationToken)",
@@ -91,7 +91,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.EnableAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Customized/LogicWorkflowResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Generated/LogicWorkflowResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.Enable(System.Threading.CancellationToken)",
@@ -99,7 +99,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.GenerateUpgradedDefinitionAsync(Azure.ResourceManager.Logic.Models.GenerateUpgradedDefinitionContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Customized/LogicWorkflowResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Generated/LogicWorkflowResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.GenerateUpgradedDefinition(Azure.ResourceManager.Logic.Models.GenerateUpgradedDefinitionContent,System.Threading.CancellationToken)",
@@ -107,7 +107,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.GetCallbackUrlAsync(Azure.ResourceManager.Logic.Models.ListOperationCallbackUrlParameterInfo,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Customized/LogicWorkflowResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Generated/LogicWorkflowResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.GetCallbackUrl(Azure.ResourceManager.Logic.Models.ListOperationCallbackUrlParameterInfo,System.Threading.CancellationToken)",
@@ -115,7 +115,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.GetSwaggerAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Customized/LogicWorkflowResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Generated/LogicWorkflowResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.GetSwagger(System.Threading.CancellationToken)",
@@ -123,7 +123,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.MoveAsync(Azure.WaitUntil,Azure.ResourceManager.Logic.Models.LogicWorkflowReference,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Customized/LogicWorkflowResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Generated/LogicWorkflowResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.Move(Azure.WaitUntil,Azure.ResourceManager.Logic.Models.LogicWorkflowReference,System.Threading.CancellationToken)",
@@ -131,7 +131,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.RegenerateAccessKeyAsync(Azure.ResourceManager.Logic.Models.LogicWorkflowRegenerateActionContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Customized/LogicWorkflowResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Generated/LogicWorkflowResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.RegenerateAccessKey(Azure.ResourceManager.Logic.Models.LogicWorkflowRegenerateActionContent,System.Threading.CancellationToken)",
@@ -139,7 +139,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.ValidateByResourceGroupAsync(Azure.ResourceManager.Logic.LogicWorkflowData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Customized/LogicWorkflowResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Generated/LogicWorkflowResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.ValidateByResourceGroup(Azure.ResourceManager.Logic.LogicWorkflowData,System.Threading.CancellationToken)",
@@ -147,7 +147,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Customized/LogicWorkflowResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Generated/LogicWorkflowResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -155,7 +155,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Customized/LogicWorkflowResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Generated/LogicWorkflowResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -163,7 +163,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Customized/LogicWorkflowResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0a1499ba7201805e8dd7d130d552190a9da61028/sdk/logic/Azure.ResourceManager.Logic/src/Generated/LogicWorkflowResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Logic.LogicWorkflowResource.RemoveTag(System.String,System.Threading.CancellationToken)",

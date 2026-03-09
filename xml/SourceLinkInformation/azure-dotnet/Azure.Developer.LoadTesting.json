@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.Developer.LoadTesting",
   "GUID": "ED992DF8F5B949B1866B8D1666EB8CB9FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -139,7 +139,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.LoadTesting.LoadTestAdministrationClient.UploadTestFileAsync(Azure.WaitUntil,System.String,System.String,Azure.Core.RequestContent,System.Nullable{System.TimeSpan},System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a0e7401307f093ce84a66d572cd5d43692293176/sdk/loadtestservice/Azure.Developer.LoadTesting/src/Generated/LoadTestAdministrationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a0e7401307f093ce84a66d572cd5d43692293176/sdk/loadtestservice/Azure.Developer.LoadTesting/src/LoadTestAdministrationClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.LoadTesting.LoadTestAdministrationClient.GetTestsAsync(System.String,System.String,System.Nullable{System.DateTimeOffset},System.Nullable{System.DateTimeOffset},Azure.RequestContext)",
@@ -265,7 +265,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.LoadTesting.LoadTestRunClient.BeginTestRunAsync(Azure.WaitUntil,System.String,Azure.Core.RequestContent,System.Nullable{System.TimeSpan},System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a0e7401307f093ce84a66d572cd5d43692293176/sdk/loadtestservice/Azure.Developer.LoadTesting/src/Generated/LoadTestRunClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a0e7401307f093ce84a66d572cd5d43692293176/sdk/loadtestservice/Azure.Developer.LoadTesting/src/LoadTestRunClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.LoadTesting.LoadTestRunClient.GetTestRunsAsync(System.String,System.String,System.String,System.Nullable{System.DateTimeOffset},System.Nullable{System.DateTimeOffset},System.String,Azure.RequestContext)",

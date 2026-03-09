@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.DesktopVirtualization",
   "GUID": "4FB88A0543704179B25FD927640132B9FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -83,7 +83,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.DesktopVirtualizationExtensions.GetVirtualWorkspaceAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/Extensions/DesktopVirtualizationExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/Extensions/DesktopVirtualizationExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.DesktopVirtualizationExtensions.GetVirtualWorkspace(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -95,7 +95,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.DesktopVirtualizationExtensions.GetScalingPlanAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/Extensions/DesktopVirtualizationExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/Extensions/DesktopVirtualizationExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.DesktopVirtualizationExtensions.GetScalingPlan(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -107,7 +107,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.DesktopVirtualizationExtensions.GetVirtualApplicationGroupAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/Extensions/DesktopVirtualizationExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/Extensions/DesktopVirtualizationExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.DesktopVirtualizationExtensions.GetVirtualApplicationGroup(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -119,7 +119,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.DesktopVirtualizationExtensions.GetHostPoolAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/Extensions/DesktopVirtualizationExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/Extensions/DesktopVirtualizationExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.DesktopVirtualizationExtensions.GetHostPool(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -131,7 +131,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.DesktopVirtualizationExtensions.GetAppAttachPackageAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/Extensions/DesktopVirtualizationExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/Extensions/DesktopVirtualizationExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.DesktopVirtualizationExtensions.GetAppAttachPackage(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -197,7 +197,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.DesktopVirtualization.HostPoolData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/HostPoolCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/HostPoolCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.DesktopVirtualization.HostPoolData,System.Threading.CancellationToken)",
@@ -205,7 +205,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/HostPoolCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/HostPoolCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -221,7 +221,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/HostPoolCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/HostPoolCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -229,7 +229,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/HostPoolCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/HostPoolCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -445,7 +445,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolResource.GetHostPoolPrivateEndpointConnectionAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/HostPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/HostPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolResource.GetHostPoolPrivateEndpointConnection(System.String,System.Threading.CancellationToken)",
@@ -457,7 +457,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolResource.GetSessionHostAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/HostPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/HostPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolResource.GetSessionHost(System.String,System.Threading.CancellationToken)",
@@ -469,7 +469,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolResource.GetMsixPackageAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/HostPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/HostPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolResource.GetMsixPackage(System.String,System.Threading.CancellationToken)",
@@ -477,7 +477,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/HostPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/HostPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolResource.Get(System.Threading.CancellationToken)",
@@ -485,7 +485,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolResource.DeleteAsync(Azure.WaitUntil,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/HostPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/HostPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolResource.Delete(Azure.WaitUntil,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
@@ -493,7 +493,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolResource.UpdateAsync(Azure.ResourceManager.DesktopVirtualization.Models.HostPoolPatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/HostPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/HostPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolResource.Update(Azure.ResourceManager.DesktopVirtualization.Models.HostPoolPatch,System.Threading.CancellationToken)",
@@ -517,7 +517,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolResource.RetrieveRegistrationTokenAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/HostPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/HostPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolResource.RetrieveRegistrationToken(System.Threading.CancellationToken)",
@@ -549,7 +549,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/HostPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/HostPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -557,7 +557,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/HostPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/HostPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -565,7 +565,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/HostPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/HostPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.HostPoolResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -623,7 +623,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.MsixPackageCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.DesktopVirtualization.MsixPackageData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/MsixPackageCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/MsixPackageCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.MsixPackageCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.DesktopVirtualization.MsixPackageData,System.Threading.CancellationToken)",
@@ -631,7 +631,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.MsixPackageCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/MsixPackageCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/MsixPackageCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.MsixPackageCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -647,7 +647,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.MsixPackageCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/MsixPackageCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/MsixPackageCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.MsixPackageCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -655,7 +655,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.MsixPackageCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/MsixPackageCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/MsixPackageCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.MsixPackageCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -693,7 +693,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.ScalingPlanCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.DesktopVirtualization.ScalingPlanData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/ScalingPlanCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/ScalingPlanCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.ScalingPlanCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.DesktopVirtualization.ScalingPlanData,System.Threading.CancellationToken)",
@@ -701,7 +701,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.ScalingPlanCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/ScalingPlanCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/ScalingPlanCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.ScalingPlanCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -717,7 +717,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.ScalingPlanCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/ScalingPlanCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/ScalingPlanCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.ScalingPlanCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -725,7 +725,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.ScalingPlanCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/ScalingPlanCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/ScalingPlanCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.ScalingPlanCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -865,7 +865,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.SessionHostCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/SessionHostCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/SessionHostCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.SessionHostCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -881,7 +881,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.SessionHostCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/SessionHostCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/SessionHostCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.SessionHostCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -889,7 +889,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.SessionHostCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/SessionHostCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/SessionHostCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.SessionHostCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -935,7 +935,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.SessionHostResource.GetUserSessionAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/SessionHostResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/SessionHostResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.SessionHostResource.GetUserSession(System.String,System.Threading.CancellationToken)",
@@ -943,7 +943,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.SessionHostResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/SessionHostResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/SessionHostResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.SessionHostResource.Get(System.Threading.CancellationToken)",
@@ -951,7 +951,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.SessionHostResource.DeleteAsync(Azure.WaitUntil,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/SessionHostResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/SessionHostResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.SessionHostResource.Delete(Azure.WaitUntil,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
@@ -959,7 +959,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.SessionHostResource.UpdateAsync(Azure.ResourceManager.DesktopVirtualization.Models.SessionHostPatch,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/SessionHostResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/SessionHostResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.SessionHostResource.Update(Azure.ResourceManager.DesktopVirtualization.Models.SessionHostPatch,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
@@ -1017,7 +1017,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.UserSessionCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/UserSessionCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/UserSessionCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.UserSessionCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -1033,7 +1033,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.UserSessionCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/UserSessionCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/UserSessionCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.UserSessionCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -1041,7 +1041,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.UserSessionCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/UserSessionCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/UserSessionCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.UserSessionCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -1079,7 +1079,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.DesktopVirtualization.VirtualApplicationData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/VirtualApplicationCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/VirtualApplicationCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.DesktopVirtualization.VirtualApplicationData,System.Threading.CancellationToken)",
@@ -1087,7 +1087,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/VirtualApplicationCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/VirtualApplicationCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -1103,7 +1103,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/VirtualApplicationCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/VirtualApplicationCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -1111,7 +1111,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/VirtualApplicationCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/VirtualApplicationCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -1149,7 +1149,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationGroupCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.DesktopVirtualization.VirtualApplicationGroupData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/VirtualApplicationGroupCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/VirtualApplicationGroupCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationGroupCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.DesktopVirtualization.VirtualApplicationGroupData,System.Threading.CancellationToken)",
@@ -1157,7 +1157,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationGroupCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/VirtualApplicationGroupCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/VirtualApplicationGroupCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationGroupCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -1173,7 +1173,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationGroupCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/VirtualApplicationGroupCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/VirtualApplicationGroupCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationGroupCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -1181,7 +1181,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationGroupCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/VirtualApplicationGroupCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/VirtualApplicationGroupCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationGroupCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -1325,7 +1325,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationGroupResource.GetVirtualApplicationAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/VirtualApplicationGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/VirtualApplicationGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationGroupResource.GetVirtualApplication(System.String,System.Threading.CancellationToken)",
@@ -1337,7 +1337,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationGroupResource.GetVirtualDesktopAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/VirtualApplicationGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/VirtualApplicationGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationGroupResource.GetVirtualDesktop(System.String,System.Threading.CancellationToken)",
@@ -1345,7 +1345,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationGroupResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/VirtualApplicationGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/VirtualApplicationGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationGroupResource.Get(System.Threading.CancellationToken)",
@@ -1353,7 +1353,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationGroupResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/VirtualApplicationGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/VirtualApplicationGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationGroupResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -1361,7 +1361,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationGroupResource.UpdateAsync(Azure.ResourceManager.DesktopVirtualization.Models.VirtualApplicationGroupPatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/VirtualApplicationGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/VirtualApplicationGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationGroupResource.Update(Azure.ResourceManager.DesktopVirtualization.Models.VirtualApplicationGroupPatch,System.Threading.CancellationToken)",
@@ -1377,7 +1377,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationGroupResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/VirtualApplicationGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/VirtualApplicationGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationGroupResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -1385,7 +1385,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationGroupResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/VirtualApplicationGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/VirtualApplicationGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationGroupResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -1393,7 +1393,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationGroupResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/VirtualApplicationGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/VirtualApplicationGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualApplicationGroupResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -1451,7 +1451,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualDesktopCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/VirtualDesktopCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/VirtualDesktopCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualDesktopCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -1467,7 +1467,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualDesktopCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/VirtualDesktopCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/VirtualDesktopCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualDesktopCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -1475,7 +1475,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualDesktopCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/VirtualDesktopCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/VirtualDesktopCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualDesktopCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -1513,7 +1513,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualWorkspaceCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.DesktopVirtualization.VirtualWorkspaceData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/VirtualWorkspaceCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/VirtualWorkspaceCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualWorkspaceCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.DesktopVirtualization.VirtualWorkspaceData,System.Threading.CancellationToken)",
@@ -1521,7 +1521,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualWorkspaceCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/VirtualWorkspaceCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/VirtualWorkspaceCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualWorkspaceCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -1537,7 +1537,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualWorkspaceCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/VirtualWorkspaceCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/VirtualWorkspaceCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualWorkspaceCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -1545,7 +1545,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualWorkspaceCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Customize/VirtualWorkspaceCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c42e3674ae2becf0a56902db5d1e22c423c5bb5a/sdk/desktopvirtualization/Azure.ResourceManager.DesktopVirtualization/src/Generated/VirtualWorkspaceCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DesktopVirtualization.VirtualWorkspaceCollection.GetIfExists(System.String,System.Threading.CancellationToken)",

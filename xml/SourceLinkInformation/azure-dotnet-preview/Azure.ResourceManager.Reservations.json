@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.Reservations",
   "GUID": "73C46681CC7D48E0941BD26B5DE57520FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -43,7 +43,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationsExtensions.GetReservationQuotaAsync(Azure.ResourceManager.Resources.SubscriptionResource,System.String,Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Custom/Extensions/ReservationsExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Generated/Extensions/ReservationsExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationsExtensions.GetReservationQuota(Azure.ResourceManager.Resources.SubscriptionResource,System.String,Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
@@ -55,7 +55,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationsExtensions.GetQuotaRequestDetailAsync(Azure.ResourceManager.Resources.SubscriptionResource,System.String,Azure.Core.AzureLocation,System.Guid,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Custom/Extensions/ReservationsExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Generated/Extensions/ReservationsExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationsExtensions.GetQuotaRequestDetail(Azure.ResourceManager.Resources.SubscriptionResource,System.String,Azure.Core.AzureLocation,System.Guid,System.Threading.CancellationToken)",
@@ -71,7 +71,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationsExtensions.GetAppliedReservationsAsync(Azure.ResourceManager.Resources.SubscriptionResource,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Custom/Extensions/ReservationsExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Generated/Extensions/ReservationsExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationsExtensions.GetAppliedReservations(Azure.ResourceManager.Resources.SubscriptionResource,System.Threading.CancellationToken)",
@@ -83,7 +83,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationsExtensions.GetReservationOrderAsync(Azure.ResourceManager.Resources.TenantResource,System.Guid,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Custom/Extensions/ReservationsExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Generated/Extensions/ReservationsExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationsExtensions.GetReservationOrder(Azure.ResourceManager.Resources.TenantResource,System.Guid,System.String,System.Threading.CancellationToken)",
@@ -99,7 +99,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationsExtensions.CalculateReservationOrderAsync(Azure.ResourceManager.Resources.TenantResource,Azure.ResourceManager.Reservations.Models.ReservationPurchaseContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Custom/Extensions/ReservationsExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Generated/Extensions/ReservationsExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationsExtensions.CalculateReservationOrder(Azure.ResourceManager.Resources.TenantResource,Azure.ResourceManager.Reservations.Models.ReservationPurchaseContent,System.Threading.CancellationToken)",
@@ -107,7 +107,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationsExtensions.CalculateReservationExchangeAsync(Azure.ResourceManager.Resources.TenantResource,Azure.WaitUntil,Azure.ResourceManager.Reservations.Models.CalculateExchangeContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Custom/Extensions/ReservationsExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Generated/Extensions/ReservationsExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationsExtensions.CalculateReservationExchange(Azure.ResourceManager.Resources.TenantResource,Azure.WaitUntil,Azure.ResourceManager.Reservations.Models.CalculateExchangeContent,System.Threading.CancellationToken)",
@@ -115,7 +115,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationsExtensions.ExchangeAsync(Azure.ResourceManager.Resources.TenantResource,Azure.WaitUntil,Azure.ResourceManager.Reservations.Models.ExchangeContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Custom/Extensions/ReservationsExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Generated/Extensions/ReservationsExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationsExtensions.Exchange(Azure.ResourceManager.Resources.TenantResource,Azure.WaitUntil,Azure.ResourceManager.Reservations.Models.ExchangeContent,System.Threading.CancellationToken)",
@@ -149,7 +149,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationOrderResource.GetReservationDetailAsync(System.Guid,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Custom/ReservationOrderResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Generated/ReservationOrderResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationOrderResource.GetReservationDetail(System.Guid,System.String,System.Threading.CancellationToken)",
@@ -157,7 +157,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationOrderResource.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Custom/ReservationOrderResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Generated/ReservationOrderResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationOrderResource.Get(System.String,System.Threading.CancellationToken)",
@@ -165,7 +165,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationOrderResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.Reservations.Models.ReservationPurchaseContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Custom/ReservationOrderResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Generated/ReservationOrderResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationOrderResource.Update(Azure.WaitUntil,Azure.ResourceManager.Reservations.Models.ReservationPurchaseContent,System.Threading.CancellationToken)",
@@ -173,7 +173,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationOrderResource.SplitReservationAsync(Azure.WaitUntil,Azure.ResourceManager.Reservations.Models.SplitContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Custom/ReservationOrderResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Generated/ReservationOrderResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationOrderResource.SplitReservation(Azure.WaitUntil,Azure.ResourceManager.Reservations.Models.SplitContent,System.Threading.CancellationToken)",
@@ -181,7 +181,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationOrderResource.MergeReservationAsync(Azure.WaitUntil,Azure.ResourceManager.Reservations.Models.MergeContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Custom/ReservationOrderResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Generated/ReservationOrderResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationOrderResource.MergeReservation(Azure.WaitUntil,Azure.ResourceManager.Reservations.Models.MergeContent,System.Threading.CancellationToken)",
@@ -189,7 +189,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationOrderResource.ChangeDirectoryAsync(Azure.ResourceManager.Reservations.Models.ChangeDirectoryContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Custom/ReservationOrderResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Generated/ReservationOrderResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationOrderResource.ChangeDirectory(Azure.ResourceManager.Reservations.Models.ChangeDirectoryContent,System.Threading.CancellationToken)",
@@ -197,7 +197,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationOrderResource.CalculateRefundAsync(Azure.ResourceManager.Reservations.Models.ReservationCalculateRefundContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Custom/ReservationOrderResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Generated/ReservationOrderResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationOrderResource.CalculateRefund(Azure.ResourceManager.Reservations.Models.ReservationCalculateRefundContent,System.Threading.CancellationToken)",
@@ -205,7 +205,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationOrderResource.ReturnAsync(Azure.WaitUntil,Azure.ResourceManager.Reservations.Models.ReservationRefundContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Custom/ReservationOrderResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/50a405422041e16ca05e5597fd2976c42c11a388/sdk/reservations/Azure.ResourceManager.Reservations/src/Generated/ReservationOrderResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Reservations.ReservationOrderResource.Return(Azure.WaitUntil,Azure.ResourceManager.Reservations.Models.ReservationRefundContent,System.Threading.CancellationToken)",

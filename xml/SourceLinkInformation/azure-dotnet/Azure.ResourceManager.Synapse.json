@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.Synapse",
   "GUID": "6BE5F367E080459CB3AA0CE0BB2B6F97FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -31,7 +31,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.GetSynapseGeoBackupPolicyAsync(Azure.ResourceManager.Synapse.Models.SynapseGeoBackupPolicyName,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Customized/SynapseSqlPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Generated/SynapseSqlPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.GetSynapseGeoBackupPolicy(Azure.ResourceManager.Synapse.Models.SynapseGeoBackupPolicyName,System.Threading.CancellationToken)",
@@ -43,7 +43,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.GetSynapseDataWarehouseUserActivityAsync(Azure.ResourceManager.Synapse.Models.SynapseDataWarehouseUserActivityName,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Customized/SynapseSqlPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Generated/SynapseSqlPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.GetSynapseDataWarehouseUserActivity(Azure.ResourceManager.Synapse.Models.SynapseDataWarehouseUserActivityName,System.Threading.CancellationToken)",
@@ -55,7 +55,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.GetSynapseRestorePointAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Customized/SynapseSqlPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Generated/SynapseSqlPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.GetSynapseRestorePoint(System.String,System.Threading.CancellationToken)",
@@ -67,7 +67,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.GetSynapseReplicationLinkAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Customized/SynapseSqlPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Generated/SynapseSqlPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.GetSynapseReplicationLink(System.String,System.Threading.CancellationToken)",
@@ -87,7 +87,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.GetSynapseTransparentDataEncryptionAsync(Azure.ResourceManager.Synapse.Models.SynapseTransparentDataEncryptionName,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Customized/SynapseSqlPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Generated/SynapseSqlPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.GetSynapseTransparentDataEncryption(Azure.ResourceManager.Synapse.Models.SynapseTransparentDataEncryptionName,System.Threading.CancellationToken)",
@@ -103,7 +103,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.GetSynapseSqlPoolSchemaAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Customized/SynapseSqlPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Generated/SynapseSqlPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.GetSynapseSqlPoolSchema(System.String,System.Threading.CancellationToken)",
@@ -115,7 +115,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.GetSynapseSqlPoolConnectionPolicyAsync(Azure.ResourceManager.Synapse.Models.SqlPoolConnectionPolicyName,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Customized/SynapseSqlPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Generated/SynapseSqlPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.GetSynapseSqlPoolConnectionPolicy(Azure.ResourceManager.Synapse.Models.SqlPoolConnectionPolicyName,System.Threading.CancellationToken)",
@@ -127,7 +127,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.GetSynapseSqlPoolVulnerabilityAssessmentAsync(Azure.ResourceManager.Synapse.Models.SynapseVulnerabilityAssessmentName,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Customized/SynapseSqlPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Generated/SynapseSqlPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.GetSynapseSqlPoolVulnerabilityAssessment(Azure.ResourceManager.Synapse.Models.SynapseVulnerabilityAssessmentName,System.Threading.CancellationToken)",
@@ -139,7 +139,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.GetSynapseSqlPoolSecurityAlertPolicyAsync(Azure.ResourceManager.Synapse.Models.SqlPoolSecurityAlertPolicyName,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Customized/SynapseSqlPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Generated/SynapseSqlPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.GetSynapseSqlPoolSecurityAlertPolicy(Azure.ResourceManager.Synapse.Models.SqlPoolSecurityAlertPolicyName,System.Threading.CancellationToken)",
@@ -159,7 +159,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.GetSynapseWorkloadGroupAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Customized/SynapseSqlPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Generated/SynapseSqlPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.GetSynapseWorkloadGroup(System.String,System.Threading.CancellationToken)",
@@ -167,7 +167,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Customized/SynapseSqlPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Generated/SynapseSqlPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.Get(System.Threading.CancellationToken)",
@@ -175,7 +175,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Customized/SynapseSqlPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Generated/SynapseSqlPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -183,7 +183,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.Synapse.Models.SynapseSqlPoolPatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Customized/SynapseSqlPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Generated/SynapseSqlPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.Update(Azure.WaitUntil,Azure.ResourceManager.Synapse.Models.SynapseSqlPoolPatch,System.Threading.CancellationToken)",
@@ -191,7 +191,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.PauseAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Customized/SynapseSqlPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Generated/SynapseSqlPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.Pause(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -199,7 +199,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.ResumeAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Customized/SynapseSqlPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Generated/SynapseSqlPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.Resume(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -207,7 +207,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.RenameAsync(Azure.ResourceManager.Synapse.Models.SynapseResourceMoveDefinition,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Customized/SynapseSqlPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Generated/SynapseSqlPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.Rename(Azure.ResourceManager.Synapse.Models.SynapseResourceMoveDefinition,System.Threading.CancellationToken)",
@@ -215,7 +215,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.CreateSqlPoolRestorePointAsync(Azure.WaitUntil,Azure.ResourceManager.Synapse.Models.SqlPoolCreateRestorePointContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Customized/SynapseSqlPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Generated/SynapseSqlPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.CreateSqlPoolRestorePoint(Azure.WaitUntil,Azure.ResourceManager.Synapse.Models.SqlPoolCreateRestorePointContent,System.Threading.CancellationToken)",
@@ -239,7 +239,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.UpdateSqlPoolSensitivityLabelAsync(Azure.ResourceManager.Synapse.Models.SynapseSensitivityLabelUpdateListResult,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Customized/SynapseSqlPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Generated/SynapseSqlPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.UpdateSqlPoolSensitivityLabel(Azure.ResourceManager.Synapse.Models.SynapseSensitivityLabelUpdateListResult,System.Threading.CancellationToken)",
@@ -255,7 +255,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.UpdateSqlPoolRecommendedSensitivityLabelAsync(Azure.ResourceManager.Synapse.Models.SynapseRecommendedSensitivityLabelUpdateOperationListResult,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Customized/SynapseSqlPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Generated/SynapseSqlPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.UpdateSqlPoolRecommendedSensitivityLabel(Azure.ResourceManager.Synapse.Models.SynapseRecommendedSensitivityLabelUpdateOperationListResult,System.Threading.CancellationToken)",
@@ -263,7 +263,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Customized/SynapseSqlPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Generated/SynapseSqlPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -271,7 +271,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Customized/SynapseSqlPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Generated/SynapseSqlPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -279,7 +279,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Customized/SynapseSqlPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d930c3645504aef36171a6c93cc525949724c0be/sdk/synapse/Azure.ResourceManager.Synapse/src/Generated/SynapseSqlPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Synapse.SynapseSqlPoolResource.RemoveTag(System.String,System.Threading.CancellationToken)",

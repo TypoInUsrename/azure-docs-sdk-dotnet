@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.Storage",
   "GUID": "5426C84E7305453999772AA6A5AD206BFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -19,7 +19,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.EncryptionScopeCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.Storage.EncryptionScopeData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Customize/EncryptionScopeCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Generated/EncryptionScopeCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.EncryptionScopeCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.Storage.EncryptionScopeData,System.Threading.CancellationToken)",
@@ -27,7 +27,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.EncryptionScopeCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Customize/EncryptionScopeCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Generated/EncryptionScopeCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.EncryptionScopeCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -43,7 +43,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.EncryptionScopeCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Customize/EncryptionScopeCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Generated/EncryptionScopeCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.EncryptionScopeCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -97,7 +97,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.GetStoragePrivateEndpointConnectionAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Customize/StorageAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Generated/StorageAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.GetStoragePrivateEndpointConnection(System.String,System.Threading.CancellationToken)",
@@ -109,7 +109,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.GetObjectReplicationPolicyAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Customize/StorageAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Generated/StorageAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.GetObjectReplicationPolicy(System.String,System.Threading.CancellationToken)",
@@ -121,7 +121,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.GetStorageAccountLocalUserAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Customize/StorageAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Generated/StorageAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.GetStorageAccountLocalUser(System.String,System.Threading.CancellationToken)",
@@ -133,7 +133,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.GetEncryptionScopeAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Customize/StorageAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Generated/StorageAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.GetEncryptionScope(System.String,System.Threading.CancellationToken)",
@@ -157,7 +157,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.GetAsync(System.Nullable{Azure.ResourceManager.Storage.Models.StorageAccountExpand},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Customize/StorageAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Generated/StorageAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.Get(System.Nullable{Azure.ResourceManager.Storage.Models.StorageAccountExpand},System.Threading.CancellationToken)",
@@ -165,7 +165,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Customize/StorageAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Generated/StorageAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -173,7 +173,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.UpdateAsync(Azure.ResourceManager.Storage.Models.StorageAccountPatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Customize/StorageAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Generated/StorageAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.Update(Azure.ResourceManager.Storage.Models.StorageAccountPatch,System.Threading.CancellationToken)",
@@ -197,7 +197,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.GetAccountSasAsync(Azure.ResourceManager.Storage.Models.AccountSasContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Customize/StorageAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Generated/StorageAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.GetAccountSas(Azure.ResourceManager.Storage.Models.AccountSasContent,System.Threading.CancellationToken)",
@@ -205,7 +205,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.GetServiceSasAsync(Azure.ResourceManager.Storage.Models.ServiceSasContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Customize/StorageAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Generated/StorageAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.GetServiceSas(Azure.ResourceManager.Storage.Models.ServiceSasContent,System.Threading.CancellationToken)",
@@ -213,7 +213,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.FailoverAsync(Azure.WaitUntil,System.Nullable{Azure.ResourceManager.Storage.Models.StorageAccountFailoverType},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Customize/StorageAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Generated/StorageAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.Failover(Azure.WaitUntil,System.Nullable{Azure.ResourceManager.Storage.Models.StorageAccountFailoverType},System.Threading.CancellationToken)",
@@ -221,7 +221,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.EnableHierarchicalNamespaceAsync(Azure.WaitUntil,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Customize/StorageAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Generated/StorageAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.EnableHierarchicalNamespace(Azure.WaitUntil,System.String,System.Threading.CancellationToken)",
@@ -229,7 +229,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.AbortHierarchicalNamespaceMigrationAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Customize/StorageAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Generated/StorageAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.AbortHierarchicalNamespaceMigration(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -237,7 +237,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.RestoreBlobRangesAsync(Azure.WaitUntil,Azure.ResourceManager.Storage.Models.BlobRestoreContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Customize/StorageAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Generated/StorageAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.RestoreBlobRanges(Azure.WaitUntil,Azure.ResourceManager.Storage.Models.BlobRestoreContent,System.Threading.CancellationToken)",
@@ -245,7 +245,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.RevokeUserDelegationKeysAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Customize/StorageAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Generated/StorageAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.RevokeUserDelegationKeys(System.Threading.CancellationToken)",
@@ -261,7 +261,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Customize/StorageAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Generated/StorageAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -269,7 +269,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Customize/StorageAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Generated/StorageAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -277,7 +277,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Customize/StorageAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/9de428306e3c22a205c613ef1b7bb17de510a891/sdk/storage/Azure.ResourceManager.Storage/src/Generated/StorageAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Storage.StorageAccountResource.RemoveTag(System.String,System.Threading.CancellationToken)",

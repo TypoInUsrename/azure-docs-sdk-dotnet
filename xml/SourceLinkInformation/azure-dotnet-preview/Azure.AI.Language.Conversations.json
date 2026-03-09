@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.AI.Language.Conversations",
   "GUID": "1D17C9BDCFB347F09526220E0006C082FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -69,7 +69,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.ConversationAnalysisClient.AnalyzeConversationAsync(Azure.AI.Language.Conversations.Models.AnalyzeConversationInput,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/94005e564d1089b9fab20ba823845d85f9a43c21/sdk/cognitivelanguage/Azure.AI.Language.Conversations/src/ConversationAnalysisClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/94005e564d1089b9fab20ba823845d85f9a43c21/sdk/cognitivelanguage/Azure.AI.Language.Conversations/src/Generated/ConversationAnalysisClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.ConversationAnalysisClient.AnalyzeConversation(Azure.AI.Language.Conversations.Models.AnalyzeConversationInput,System.Threading.CancellationToken)",
@@ -77,7 +77,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.ConversationAnalysisClient.AnalyzeConversationAsync(Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/94005e564d1089b9fab20ba823845d85f9a43c21/sdk/cognitivelanguage/Azure.AI.Language.Conversations/src/ConversationAnalysisClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/94005e564d1089b9fab20ba823845d85f9a43c21/sdk/cognitivelanguage/Azure.AI.Language.Conversations/src/Generated/ConversationAnalysisClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.ConversationAnalysisClient.AnalyzeConversation(Azure.Core.RequestContent,Azure.RequestContext)",
@@ -85,7 +85,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.ConversationAnalysisClient.GetAnalyzeConversationJobStatusAsync(System.Guid,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/94005e564d1089b9fab20ba823845d85f9a43c21/sdk/cognitivelanguage/Azure.AI.Language.Conversations/src/ConversationAnalysisClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/94005e564d1089b9fab20ba823845d85f9a43c21/sdk/cognitivelanguage/Azure.AI.Language.Conversations/src/Generated/ConversationAnalysisClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.ConversationAnalysisClient.GetAnalyzeConversationJobStatus(System.Guid,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
@@ -93,7 +93,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.ConversationAnalysisClient.GetAnalyzeConversationJobStatusAsync(System.Guid,System.Nullable{System.Boolean},Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/94005e564d1089b9fab20ba823845d85f9a43c21/sdk/cognitivelanguage/Azure.AI.Language.Conversations/src/ConversationAnalysisClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/94005e564d1089b9fab20ba823845d85f9a43c21/sdk/cognitivelanguage/Azure.AI.Language.Conversations/src/Generated/ConversationAnalysisClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.ConversationAnalysisClient.GetAnalyzeConversationJobStatus(System.Guid,System.Nullable{System.Boolean},Azure.RequestContext)",
@@ -101,7 +101,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.ConversationAnalysisClient.AnalyzeConversationSubmitOperationAsync(Azure.WaitUntil,Azure.AI.Language.Conversations.Models.AnalyzeConversationOperationInput,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/94005e564d1089b9fab20ba823845d85f9a43c21/sdk/cognitivelanguage/Azure.AI.Language.Conversations/src/ConversationAnalysisClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/94005e564d1089b9fab20ba823845d85f9a43c21/sdk/cognitivelanguage/Azure.AI.Language.Conversations/src/Generated/ConversationAnalysisClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.ConversationAnalysisClient.AnalyzeConversationSubmitOperation(Azure.WaitUntil,Azure.AI.Language.Conversations.Models.AnalyzeConversationOperationInput,System.Threading.CancellationToken)",
@@ -109,7 +109,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.ConversationAnalysisClient.AnalyzeConversationSubmitOperationAsync(Azure.WaitUntil,Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/94005e564d1089b9fab20ba823845d85f9a43c21/sdk/cognitivelanguage/Azure.AI.Language.Conversations/src/ConversationAnalysisClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/94005e564d1089b9fab20ba823845d85f9a43c21/sdk/cognitivelanguage/Azure.AI.Language.Conversations/src/Generated/ConversationAnalysisClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.ConversationAnalysisClient.AnalyzeConversationSubmitOperation(Azure.WaitUntil,Azure.Core.RequestContent,Azure.RequestContext)",
@@ -117,7 +117,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.ConversationAnalysisClient.CancelAnalyzeConversationsAsync(Azure.WaitUntil,System.Guid,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/94005e564d1089b9fab20ba823845d85f9a43c21/sdk/cognitivelanguage/Azure.AI.Language.Conversations/src/ConversationAnalysisClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/94005e564d1089b9fab20ba823845d85f9a43c21/sdk/cognitivelanguage/Azure.AI.Language.Conversations/src/Generated/ConversationAnalysisClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.Language.Conversations.ConversationAnalysisClient.CancelAnalyzeConversations(Azure.WaitUntil,System.Guid,Azure.RequestContext)",

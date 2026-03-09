@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.ComputeSchedule",
   "GUID": "1F7E89497B884F9ABB164B2E99106C22FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -107,7 +107,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.ComputeScheduleExtensions.GetScheduledActionAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Custom/Extensions/ComputeScheduleExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Generated/Extensions/ComputeScheduleExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.ComputeScheduleExtensions.GetScheduledAction(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -115,7 +115,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.ComputeScheduleExtensions.SubmitVirtualMachineDeallocateAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.SubmitDeallocateContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Custom/Extensions/ComputeScheduleExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Generated/Extensions/ComputeScheduleExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.ComputeScheduleExtensions.SubmitVirtualMachineDeallocate(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.SubmitDeallocateContent,System.Threading.CancellationToken)",
@@ -123,7 +123,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.ComputeScheduleExtensions.SubmitVirtualMachineHibernateAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.SubmitHibernateContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Custom/Extensions/ComputeScheduleExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Generated/Extensions/ComputeScheduleExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.ComputeScheduleExtensions.SubmitVirtualMachineHibernate(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.SubmitHibernateContent,System.Threading.CancellationToken)",
@@ -131,7 +131,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.ComputeScheduleExtensions.SubmitVirtualMachineStartAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.SubmitStartContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Custom/Extensions/ComputeScheduleExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Generated/Extensions/ComputeScheduleExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.ComputeScheduleExtensions.SubmitVirtualMachineStart(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.SubmitStartContent,System.Threading.CancellationToken)",
@@ -139,7 +139,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.ComputeScheduleExtensions.ExecuteVirtualMachineDeallocateAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.ExecuteDeallocateContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Custom/Extensions/ComputeScheduleExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Generated/Extensions/ComputeScheduleExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.ComputeScheduleExtensions.ExecuteVirtualMachineDeallocate(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.ExecuteDeallocateContent,System.Threading.CancellationToken)",
@@ -147,7 +147,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.ComputeScheduleExtensions.ExecuteVirtualMachineHibernateAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.ExecuteHibernateContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Custom/Extensions/ComputeScheduleExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Generated/Extensions/ComputeScheduleExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.ComputeScheduleExtensions.ExecuteVirtualMachineHibernate(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.ExecuteHibernateContent,System.Threading.CancellationToken)",
@@ -155,7 +155,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.ComputeScheduleExtensions.ExecuteVirtualMachineStartAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.ExecuteStartContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Custom/Extensions/ComputeScheduleExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Generated/Extensions/ComputeScheduleExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.ComputeScheduleExtensions.ExecuteVirtualMachineStart(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.ExecuteStartContent,System.Threading.CancellationToken)",
@@ -163,7 +163,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.ComputeScheduleExtensions.ExecuteVirtualMachineCreateOperationAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.ExecuteCreateContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Custom/Extensions/ComputeScheduleExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Generated/Extensions/ComputeScheduleExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.ComputeScheduleExtensions.ExecuteVirtualMachineCreateOperation(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.ExecuteCreateContent,System.Threading.CancellationToken)",
@@ -171,7 +171,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.ComputeScheduleExtensions.ExecuteVirtualMachineDeleteOperationAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.ExecuteDeleteContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Custom/Extensions/ComputeScheduleExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Generated/Extensions/ComputeScheduleExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.ComputeScheduleExtensions.ExecuteVirtualMachineDeleteOperation(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.ExecuteDeleteContent,System.Threading.CancellationToken)",
@@ -179,7 +179,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.ComputeScheduleExtensions.GetVirtualMachineOperationStatusAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.GetOperationStatusContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Custom/Extensions/ComputeScheduleExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Generated/Extensions/ComputeScheduleExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.ComputeScheduleExtensions.GetVirtualMachineOperationStatus(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.GetOperationStatusContent,System.Threading.CancellationToken)",
@@ -187,7 +187,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.ComputeScheduleExtensions.CancelVirtualMachineOperationsAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.CancelOperationsContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Custom/Extensions/ComputeScheduleExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Generated/Extensions/ComputeScheduleExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.ComputeScheduleExtensions.CancelVirtualMachineOperations(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.CancelOperationsContent,System.Threading.CancellationToken)",
@@ -195,7 +195,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.ComputeScheduleExtensions.GetVirtualMachineOperationErrorsAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.GetOperationErrorsContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Custom/Extensions/ComputeScheduleExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Generated/Extensions/ComputeScheduleExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.ComputeScheduleExtensions.GetVirtualMachineOperationErrors(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.GetOperationErrorsContent,System.Threading.CancellationToken)",
@@ -4161,7 +4161,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.Mocking.MockableComputeScheduleSubscriptionResource.SubmitVirtualMachineDeallocateAsync(Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.SubmitDeallocateContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Custom/Extensions/MockableComputeScheduleSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Generated/Extensions/MockableComputeScheduleSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.Mocking.MockableComputeScheduleSubscriptionResource.SubmitVirtualMachineDeallocate(Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.SubmitDeallocateContent,System.Threading.CancellationToken)",
@@ -4169,7 +4169,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.Mocking.MockableComputeScheduleSubscriptionResource.SubmitVirtualMachineHibernateAsync(Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.SubmitHibernateContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Custom/Extensions/MockableComputeScheduleSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Generated/Extensions/MockableComputeScheduleSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.Mocking.MockableComputeScheduleSubscriptionResource.SubmitVirtualMachineHibernate(Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.SubmitHibernateContent,System.Threading.CancellationToken)",
@@ -4177,7 +4177,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.Mocking.MockableComputeScheduleSubscriptionResource.SubmitVirtualMachineStartAsync(Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.SubmitStartContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Custom/Extensions/MockableComputeScheduleSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Generated/Extensions/MockableComputeScheduleSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.Mocking.MockableComputeScheduleSubscriptionResource.SubmitVirtualMachineStart(Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.SubmitStartContent,System.Threading.CancellationToken)",
@@ -4185,7 +4185,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.Mocking.MockableComputeScheduleSubscriptionResource.ExecuteVirtualMachineDeallocateAsync(Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.ExecuteDeallocateContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Custom/Extensions/MockableComputeScheduleSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Generated/Extensions/MockableComputeScheduleSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.Mocking.MockableComputeScheduleSubscriptionResource.ExecuteVirtualMachineDeallocate(Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.ExecuteDeallocateContent,System.Threading.CancellationToken)",
@@ -4193,7 +4193,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.Mocking.MockableComputeScheduleSubscriptionResource.ExecuteVirtualMachineHibernateAsync(Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.ExecuteHibernateContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Custom/Extensions/MockableComputeScheduleSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Generated/Extensions/MockableComputeScheduleSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.Mocking.MockableComputeScheduleSubscriptionResource.ExecuteVirtualMachineHibernate(Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.ExecuteHibernateContent,System.Threading.CancellationToken)",
@@ -4201,7 +4201,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.Mocking.MockableComputeScheduleSubscriptionResource.ExecuteVirtualMachineStartAsync(Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.ExecuteStartContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Custom/Extensions/MockableComputeScheduleSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Generated/Extensions/MockableComputeScheduleSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.Mocking.MockableComputeScheduleSubscriptionResource.ExecuteVirtualMachineStart(Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.ExecuteStartContent,System.Threading.CancellationToken)",
@@ -4209,7 +4209,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.Mocking.MockableComputeScheduleSubscriptionResource.ExecuteVirtualMachineCreateOperationAsync(Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.ExecuteCreateContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Custom/Extensions/MockableComputeScheduleSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Generated/Extensions/MockableComputeScheduleSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.Mocking.MockableComputeScheduleSubscriptionResource.ExecuteVirtualMachineCreateOperation(Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.ExecuteCreateContent,System.Threading.CancellationToken)",
@@ -4217,7 +4217,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.Mocking.MockableComputeScheduleSubscriptionResource.ExecuteVirtualMachineDeleteOperationAsync(Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.ExecuteDeleteContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Custom/Extensions/MockableComputeScheduleSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Generated/Extensions/MockableComputeScheduleSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.Mocking.MockableComputeScheduleSubscriptionResource.ExecuteVirtualMachineDeleteOperation(Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.ExecuteDeleteContent,System.Threading.CancellationToken)",
@@ -4225,7 +4225,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.Mocking.MockableComputeScheduleSubscriptionResource.GetVirtualMachineOperationStatusAsync(Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.GetOperationStatusContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Custom/Extensions/MockableComputeScheduleSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Generated/Extensions/MockableComputeScheduleSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.Mocking.MockableComputeScheduleSubscriptionResource.GetVirtualMachineOperationStatus(Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.GetOperationStatusContent,System.Threading.CancellationToken)",
@@ -4233,7 +4233,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.Mocking.MockableComputeScheduleSubscriptionResource.CancelVirtualMachineOperationsAsync(Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.CancelOperationsContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Custom/Extensions/MockableComputeScheduleSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Generated/Extensions/MockableComputeScheduleSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.Mocking.MockableComputeScheduleSubscriptionResource.CancelVirtualMachineOperations(Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.CancelOperationsContent,System.Threading.CancellationToken)",
@@ -4241,7 +4241,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.Mocking.MockableComputeScheduleSubscriptionResource.GetVirtualMachineOperationErrorsAsync(Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.GetOperationErrorsContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Custom/Extensions/MockableComputeScheduleSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f9ba85d3800e3c9eba813f3a8abe090b67b71194/sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/src/Generated/Extensions/MockableComputeScheduleSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ComputeSchedule.Mocking.MockableComputeScheduleSubscriptionResource.GetVirtualMachineOperationErrors(Azure.Core.AzureLocation,Azure.ResourceManager.ComputeSchedule.Models.GetOperationErrorsContent,System.Threading.CancellationToken)",

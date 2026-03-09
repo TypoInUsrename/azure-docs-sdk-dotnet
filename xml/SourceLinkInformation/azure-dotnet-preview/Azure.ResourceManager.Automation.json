@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.Automation",
   "GUID": "60FF7437790E4CBBA1D9EF0CF3B244B8FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -65,7 +65,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Customized/AutomationRunbookResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Generated/AutomationRunbookResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.Get(System.Threading.CancellationToken)",
@@ -73,7 +73,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Customized/AutomationRunbookResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Generated/AutomationRunbookResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -81,7 +81,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.UpdateAsync(Azure.ResourceManager.Automation.Models.AutomationRunbookPatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Customized/AutomationRunbookResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Generated/AutomationRunbookResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.Update(Azure.ResourceManager.Automation.Models.AutomationRunbookPatch,System.Threading.CancellationToken)",
@@ -89,7 +89,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.GetContentRunbookDraftAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Customized/AutomationRunbookResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Generated/AutomationRunbookResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.GetContentRunbookDraft(System.Threading.CancellationToken)",
@@ -97,7 +97,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.GetRunbookDraftAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Customized/AutomationRunbookResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Generated/AutomationRunbookResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.GetRunbookDraft(System.Threading.CancellationToken)",
@@ -105,7 +105,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.UndoEditRunbookDraftAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Customized/AutomationRunbookResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Generated/AutomationRunbookResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.UndoEditRunbookDraft(System.Threading.CancellationToken)",
@@ -113,7 +113,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.PublishAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Customized/AutomationRunbookResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Generated/AutomationRunbookResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.Publish(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -121,7 +121,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.GetContentAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Customized/AutomationRunbookResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Generated/AutomationRunbookResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.GetContent(System.Threading.CancellationToken)",
@@ -129,7 +129,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.GetTestJobStreamAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Customized/AutomationRunbookResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Generated/AutomationRunbookResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.GetTestJobStream(System.String,System.Threading.CancellationToken)",
@@ -145,7 +145,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.CreateTestJobAsync(Azure.ResourceManager.Automation.Models.RunbookTestJobCreateContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Customized/AutomationRunbookResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Generated/AutomationRunbookResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.CreateTestJob(Azure.ResourceManager.Automation.Models.RunbookTestJobCreateContent,System.Threading.CancellationToken)",
@@ -153,7 +153,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.GetTestJobAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Customized/AutomationRunbookResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Generated/AutomationRunbookResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.GetTestJob(System.Threading.CancellationToken)",
@@ -161,7 +161,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.ResumeTestJobAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Customized/AutomationRunbookResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Generated/AutomationRunbookResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.ResumeTestJob(System.Threading.CancellationToken)",
@@ -169,7 +169,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.StopTestJobAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Customized/AutomationRunbookResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Generated/AutomationRunbookResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.StopTestJob(System.Threading.CancellationToken)",
@@ -177,7 +177,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.SuspendTestJobAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Customized/AutomationRunbookResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Generated/AutomationRunbookResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.SuspendTestJob(System.Threading.CancellationToken)",
@@ -185,7 +185,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Customized/AutomationRunbookResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Generated/AutomationRunbookResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -193,7 +193,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Customized/AutomationRunbookResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Generated/AutomationRunbookResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -201,7 +201,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Customized/AutomationRunbookResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/automation/Azure.ResourceManager.Automation/src/Generated/AutomationRunbookResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Automation.AutomationRunbookResource.RemoveTag(System.String,System.Threading.CancellationToken)",

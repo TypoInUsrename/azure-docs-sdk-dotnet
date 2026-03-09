@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.CognitiveServices",
   "GUID": "22406D81946A4F79A3826CA9DB3F9216FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -23,7 +23,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountDeploymentResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Customized/CognitiveServicesAccountDeploymentResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Generated/CognitiveServicesAccountDeploymentResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountDeploymentResource.Get(System.Threading.CancellationToken)",
@@ -31,7 +31,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountDeploymentResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Customized/CognitiveServicesAccountDeploymentResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Generated/CognitiveServicesAccountDeploymentResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountDeploymentResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -39,7 +39,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountDeploymentResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.CognitiveServices.Models.PatchResourceTagsAndSku,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Customized/CognitiveServicesAccountDeploymentResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Generated/CognitiveServicesAccountDeploymentResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountDeploymentResource.Update(Azure.WaitUntil,Azure.ResourceManager.CognitiveServices.Models.PatchResourceTagsAndSku,System.Threading.CancellationToken)",
@@ -55,7 +55,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountDeploymentResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Customized/CognitiveServicesAccountDeploymentResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Generated/CognitiveServicesAccountDeploymentResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountDeploymentResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -63,7 +63,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountDeploymentResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Customized/CognitiveServicesAccountDeploymentResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Generated/CognitiveServicesAccountDeploymentResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountDeploymentResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -71,7 +71,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountDeploymentResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Customized/CognitiveServicesAccountDeploymentResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Generated/CognitiveServicesAccountDeploymentResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountDeploymentResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -137,7 +137,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesCommitmentPlanResource.GetCommitmentPlanAccountAssociationAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Customized/CognitiveServicesCommitmentPlanResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Generated/CognitiveServicesCommitmentPlanResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesCommitmentPlanResource.GetCommitmentPlanAccountAssociation(System.String,System.Threading.CancellationToken)",
@@ -145,7 +145,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesCommitmentPlanResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Customized/CognitiveServicesCommitmentPlanResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Generated/CognitiveServicesCommitmentPlanResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesCommitmentPlanResource.Get(System.Threading.CancellationToken)",
@@ -153,7 +153,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesCommitmentPlanResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Customized/CognitiveServicesCommitmentPlanResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Generated/CognitiveServicesCommitmentPlanResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesCommitmentPlanResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -161,7 +161,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesCommitmentPlanResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.CognitiveServices.Models.PatchResourceTagsAndSku,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Customized/CognitiveServicesCommitmentPlanResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Generated/CognitiveServicesCommitmentPlanResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesCommitmentPlanResource.Update(Azure.WaitUntil,Azure.ResourceManager.CognitiveServices.Models.PatchResourceTagsAndSku,System.Threading.CancellationToken)",
@@ -169,7 +169,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesCommitmentPlanResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Customized/CognitiveServicesCommitmentPlanResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Generated/CognitiveServicesCommitmentPlanResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesCommitmentPlanResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -177,7 +177,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesCommitmentPlanResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Customized/CognitiveServicesCommitmentPlanResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Generated/CognitiveServicesCommitmentPlanResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesCommitmentPlanResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -185,7 +185,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesCommitmentPlanResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Customized/CognitiveServicesCommitmentPlanResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Generated/CognitiveServicesCommitmentPlanResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesCommitmentPlanResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -263,7 +263,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesDeletedAccountResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Customized/CognitiveServicesDeletedAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Generated/CognitiveServicesDeletedAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesDeletedAccountResource.Get(System.Threading.CancellationToken)",
@@ -271,7 +271,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesDeletedAccountResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Customized/CognitiveServicesDeletedAccountResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4d52302124e5e202b659dc540f392f38477b51af/sdk/cognitiveservices/Azure.ResourceManager.CognitiveServices/src/Generated/CognitiveServicesDeletedAccountResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.CognitiveServices.CognitiveServicesDeletedAccountResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",

@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.AI.DocumentIntelligence",
   "GUID": "B184545FFE234CD6B3116C56404B0E3AFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -717,7 +717,7 @@
         },
         {
           "DocsId": "M:Azure.AI.DocumentIntelligence.DocumentIntelligenceAdministrationClient.AuthorizeModelCopyAsync(Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a491c5696ca9a18c790ac42a78db84c72af1c1cc/sdk/documentintelligence/Azure.AI.DocumentIntelligence/src/DocumentIntelligenceAdministrationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a491c5696ca9a18c790ac42a78db84c72af1c1cc/sdk/documentintelligence/Azure.AI.DocumentIntelligence/src/Generated/DocumentIntelligenceAdministrationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.DocumentIntelligence.DocumentIntelligenceAdministrationClient.AuthorizeModelCopy(Azure.Core.RequestContent,Azure.RequestContext)",
@@ -725,7 +725,7 @@
         },
         {
           "DocsId": "M:Azure.AI.DocumentIntelligence.DocumentIntelligenceAdministrationClient.GetModelAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a491c5696ca9a18c790ac42a78db84c72af1c1cc/sdk/documentintelligence/Azure.AI.DocumentIntelligence/src/DocumentIntelligenceAdministrationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a491c5696ca9a18c790ac42a78db84c72af1c1cc/sdk/documentintelligence/Azure.AI.DocumentIntelligence/src/Generated/DocumentIntelligenceAdministrationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.DocumentIntelligence.DocumentIntelligenceAdministrationClient.GetModel(System.String,System.Threading.CancellationToken)",
@@ -733,7 +733,7 @@
         },
         {
           "DocsId": "M:Azure.AI.DocumentIntelligence.DocumentIntelligenceAdministrationClient.GetModelAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a491c5696ca9a18c790ac42a78db84c72af1c1cc/sdk/documentintelligence/Azure.AI.DocumentIntelligence/src/DocumentIntelligenceAdministrationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a491c5696ca9a18c790ac42a78db84c72af1c1cc/sdk/documentintelligence/Azure.AI.DocumentIntelligence/src/Generated/DocumentIntelligenceAdministrationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.DocumentIntelligence.DocumentIntelligenceAdministrationClient.GetModel(System.String,Azure.RequestContext)",
@@ -741,7 +741,7 @@
         },
         {
           "DocsId": "M:Azure.AI.DocumentIntelligence.DocumentIntelligenceAdministrationClient.DeleteModelAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a491c5696ca9a18c790ac42a78db84c72af1c1cc/sdk/documentintelligence/Azure.AI.DocumentIntelligence/src/DocumentIntelligenceAdministrationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a491c5696ca9a18c790ac42a78db84c72af1c1cc/sdk/documentintelligence/Azure.AI.DocumentIntelligence/src/Generated/DocumentIntelligenceAdministrationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.DocumentIntelligence.DocumentIntelligenceAdministrationClient.DeleteModel(System.String,Azure.RequestContext)",
@@ -749,7 +749,7 @@
         },
         {
           "DocsId": "M:Azure.AI.DocumentIntelligence.DocumentIntelligenceAdministrationClient.GetResourceDetailsAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a491c5696ca9a18c790ac42a78db84c72af1c1cc/sdk/documentintelligence/Azure.AI.DocumentIntelligence/src/DocumentIntelligenceAdministrationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a491c5696ca9a18c790ac42a78db84c72af1c1cc/sdk/documentintelligence/Azure.AI.DocumentIntelligence/src/Generated/DocumentIntelligenceAdministrationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.DocumentIntelligence.DocumentIntelligenceAdministrationClient.GetResourceDetails(System.Threading.CancellationToken)",
@@ -757,7 +757,7 @@
         },
         {
           "DocsId": "M:Azure.AI.DocumentIntelligence.DocumentIntelligenceAdministrationClient.GetResourceDetailsAsync(Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a491c5696ca9a18c790ac42a78db84c72af1c1cc/sdk/documentintelligence/Azure.AI.DocumentIntelligence/src/DocumentIntelligenceAdministrationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a491c5696ca9a18c790ac42a78db84c72af1c1cc/sdk/documentintelligence/Azure.AI.DocumentIntelligence/src/Generated/DocumentIntelligenceAdministrationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.DocumentIntelligence.DocumentIntelligenceAdministrationClient.GetResourceDetails(Azure.RequestContext)",
@@ -765,7 +765,7 @@
         },
         {
           "DocsId": "M:Azure.AI.DocumentIntelligence.DocumentIntelligenceAdministrationClient.GetOperationAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a491c5696ca9a18c790ac42a78db84c72af1c1cc/sdk/documentintelligence/Azure.AI.DocumentIntelligence/src/DocumentIntelligenceAdministrationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a491c5696ca9a18c790ac42a78db84c72af1c1cc/sdk/documentintelligence/Azure.AI.DocumentIntelligence/src/Generated/DocumentIntelligenceAdministrationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.DocumentIntelligence.DocumentIntelligenceAdministrationClient.GetOperation(System.String,System.Threading.CancellationToken)",
@@ -773,7 +773,7 @@
         },
         {
           "DocsId": "M:Azure.AI.DocumentIntelligence.DocumentIntelligenceAdministrationClient.GetOperationAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a491c5696ca9a18c790ac42a78db84c72af1c1cc/sdk/documentintelligence/Azure.AI.DocumentIntelligence/src/DocumentIntelligenceAdministrationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a491c5696ca9a18c790ac42a78db84c72af1c1cc/sdk/documentintelligence/Azure.AI.DocumentIntelligence/src/Generated/DocumentIntelligenceAdministrationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.DocumentIntelligence.DocumentIntelligenceAdministrationClient.GetOperation(System.String,Azure.RequestContext)",
@@ -781,7 +781,7 @@
         },
         {
           "DocsId": "M:Azure.AI.DocumentIntelligence.DocumentIntelligenceAdministrationClient.AuthorizeClassifierCopyAsync(Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a491c5696ca9a18c790ac42a78db84c72af1c1cc/sdk/documentintelligence/Azure.AI.DocumentIntelligence/src/DocumentIntelligenceAdministrationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a491c5696ca9a18c790ac42a78db84c72af1c1cc/sdk/documentintelligence/Azure.AI.DocumentIntelligence/src/Generated/DocumentIntelligenceAdministrationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.DocumentIntelligence.DocumentIntelligenceAdministrationClient.AuthorizeClassifierCopy(Azure.Core.RequestContent,Azure.RequestContext)",
@@ -789,7 +789,7 @@
         },
         {
           "DocsId": "M:Azure.AI.DocumentIntelligence.DocumentIntelligenceAdministrationClient.GetClassifierAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a491c5696ca9a18c790ac42a78db84c72af1c1cc/sdk/documentintelligence/Azure.AI.DocumentIntelligence/src/DocumentIntelligenceAdministrationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a491c5696ca9a18c790ac42a78db84c72af1c1cc/sdk/documentintelligence/Azure.AI.DocumentIntelligence/src/Generated/DocumentIntelligenceAdministrationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.DocumentIntelligence.DocumentIntelligenceAdministrationClient.GetClassifier(System.String,System.Threading.CancellationToken)",
@@ -797,7 +797,7 @@
         },
         {
           "DocsId": "M:Azure.AI.DocumentIntelligence.DocumentIntelligenceAdministrationClient.GetClassifierAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a491c5696ca9a18c790ac42a78db84c72af1c1cc/sdk/documentintelligence/Azure.AI.DocumentIntelligence/src/DocumentIntelligenceAdministrationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a491c5696ca9a18c790ac42a78db84c72af1c1cc/sdk/documentintelligence/Azure.AI.DocumentIntelligence/src/Generated/DocumentIntelligenceAdministrationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.DocumentIntelligence.DocumentIntelligenceAdministrationClient.GetClassifier(System.String,Azure.RequestContext)",
@@ -805,7 +805,7 @@
         },
         {
           "DocsId": "M:Azure.AI.DocumentIntelligence.DocumentIntelligenceAdministrationClient.DeleteClassifierAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a491c5696ca9a18c790ac42a78db84c72af1c1cc/sdk/documentintelligence/Azure.AI.DocumentIntelligence/src/DocumentIntelligenceAdministrationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/a491c5696ca9a18c790ac42a78db84c72af1c1cc/sdk/documentintelligence/Azure.AI.DocumentIntelligence/src/Generated/DocumentIntelligenceAdministrationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.DocumentIntelligence.DocumentIntelligenceAdministrationClient.DeleteClassifier(System.String,Azure.RequestContext)",

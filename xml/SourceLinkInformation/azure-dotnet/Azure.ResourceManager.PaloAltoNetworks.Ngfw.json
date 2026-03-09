@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.PaloAltoNetworks.Ngfw",
   "GUID": "159C9C7C95BE4B389E81CF002B4E4972FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -193,7 +193,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.GlobalRulestackResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/GlobalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/GlobalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.GlobalRulestackResource.Get(System.Threading.CancellationToken)",
@@ -201,7 +201,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.GlobalRulestackResource.UpdateAsync(Azure.ResourceManager.PaloAltoNetworks.Ngfw.Models.GlobalRulestackPatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/GlobalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/GlobalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.GlobalRulestackResource.Update(Azure.ResourceManager.PaloAltoNetworks.Ngfw.Models.GlobalRulestackPatch,System.Threading.CancellationToken)",
@@ -209,7 +209,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.GlobalRulestackResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/GlobalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/GlobalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.GlobalRulestackResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -217,7 +217,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.GlobalRulestackResource.CommitAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/GlobalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/GlobalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.GlobalRulestackResource.Commit(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -225,7 +225,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.GlobalRulestackResource.GetChangeLogAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/GlobalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/GlobalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.GlobalRulestackResource.GetChangeLog(System.Threading.CancellationToken)",
@@ -233,7 +233,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.GlobalRulestackResource.GetAdvancedSecurityObjectsAsync(Azure.ResourceManager.PaloAltoNetworks.Ngfw.Models.AdvancedSecurityObjectType,System.String,System.Nullable{System.Int32},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/GlobalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/GlobalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.GlobalRulestackResource.GetAdvancedSecurityObjects(Azure.ResourceManager.PaloAltoNetworks.Ngfw.Models.AdvancedSecurityObjectType,System.String,System.Nullable{System.Int32},System.Threading.CancellationToken)",
@@ -241,7 +241,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.GlobalRulestackResource.GetSecurityServicesAsync(Azure.ResourceManager.PaloAltoNetworks.Ngfw.Models.RulestackSecurityServiceType,System.String,System.Nullable{System.Int32},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/GlobalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/GlobalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.GlobalRulestackResource.GetSecurityServices(Azure.ResourceManager.PaloAltoNetworks.Ngfw.Models.RulestackSecurityServiceType,System.String,System.Nullable{System.Int32},System.Threading.CancellationToken)",
@@ -249,7 +249,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.GlobalRulestackResource.RevertAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/GlobalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/GlobalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.GlobalRulestackResource.Revert(System.Threading.CancellationToken)",
@@ -261,7 +261,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.GlobalRulestackResource.GetGlobalRulestackCertificateObjectAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/GlobalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/GlobalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.GlobalRulestackResource.GetGlobalRulestackCertificateObject(System.String,System.Threading.CancellationToken)",
@@ -273,7 +273,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.GlobalRulestackResource.GetGlobalRulestackFqdnAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/GlobalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/GlobalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.GlobalRulestackResource.GetGlobalRulestackFqdn(System.String,System.Threading.CancellationToken)",
@@ -285,7 +285,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.GlobalRulestackResource.GetPostRulestackRuleAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/GlobalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/GlobalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.GlobalRulestackResource.GetPostRulestackRule(System.String,System.Threading.CancellationToken)",
@@ -297,7 +297,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.GlobalRulestackResource.GetGlobalRulestackPrefixAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/GlobalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/GlobalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.GlobalRulestackResource.GetGlobalRulestackPrefix(System.String,System.Threading.CancellationToken)",
@@ -309,7 +309,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.GlobalRulestackResource.GetPreRulestackRuleAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/GlobalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/GlobalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.GlobalRulestackResource.GetPreRulestackRule(System.String,System.Threading.CancellationToken)",
@@ -371,7 +371,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/LocalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/LocalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.Get(System.Threading.CancellationToken)",
@@ -379,7 +379,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.UpdateAsync(Azure.ResourceManager.PaloAltoNetworks.Ngfw.Models.LocalRulestackPatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/LocalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/LocalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.Update(Azure.ResourceManager.PaloAltoNetworks.Ngfw.Models.LocalRulestackPatch,System.Threading.CancellationToken)",
@@ -387,7 +387,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/LocalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/LocalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -395,7 +395,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.CommitAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/LocalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/LocalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.Commit(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -403,7 +403,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.GetChangeLogAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/LocalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/LocalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.GetChangeLog(System.Threading.CancellationToken)",
@@ -411,7 +411,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.GetSupportInfoAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/LocalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/LocalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.GetSupportInfo(System.String,System.Threading.CancellationToken)",
@@ -419,7 +419,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.GetAdvancedSecurityObjectsAsync(Azure.ResourceManager.PaloAltoNetworks.Ngfw.Models.AdvancedSecurityObjectType,System.String,System.Nullable{System.Int32},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/LocalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/LocalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.GetAdvancedSecurityObjects(Azure.ResourceManager.PaloAltoNetworks.Ngfw.Models.AdvancedSecurityObjectType,System.String,System.Nullable{System.Int32},System.Threading.CancellationToken)",
@@ -451,7 +451,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.GetSecurityServicesAsync(Azure.ResourceManager.PaloAltoNetworks.Ngfw.Models.RulestackSecurityServiceType,System.String,System.Nullable{System.Int32},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/LocalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/LocalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.GetSecurityServices(Azure.ResourceManager.PaloAltoNetworks.Ngfw.Models.RulestackSecurityServiceType,System.String,System.Nullable{System.Int32},System.Threading.CancellationToken)",
@@ -459,7 +459,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.RevertAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/LocalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/LocalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.Revert(System.Threading.CancellationToken)",
@@ -467,7 +467,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/LocalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/LocalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -475,7 +475,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/LocalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/LocalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -483,7 +483,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/LocalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/LocalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -495,7 +495,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.GetLocalRulestackCertificateObjectAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/LocalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/LocalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.GetLocalRulestackCertificateObject(System.String,System.Threading.CancellationToken)",
@@ -507,7 +507,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.GetLocalRulestackFqdnAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/LocalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/LocalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.GetLocalRulestackFqdn(System.String,System.Threading.CancellationToken)",
@@ -519,7 +519,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.GetLocalRulestackRuleAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/LocalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/LocalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.GetLocalRulestackRule(System.String,System.Threading.CancellationToken)",
@@ -531,7 +531,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.GetLocalRulestackPrefixAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Custom/LocalRulestackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5c4a57a05ff88f449b7bc8eec6cb3e5f64345432/sdk/paloaltonetworks.ngfw/Azure.ResourceManager.PaloAltoNetworks.Ngfw/src/Generated/LocalRulestackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PaloAltoNetworks.Ngfw.LocalRulestackResource.GetLocalRulestackPrefix(System.String,System.Threading.CancellationToken)",

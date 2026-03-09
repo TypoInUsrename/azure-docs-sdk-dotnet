@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.Monitor.Ingestion",
   "GUID": "7F023F9FF08C42A991C348D312ECCC9FFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -35,11 +35,11 @@
         },
         {
           "DocsId": "M:Azure.Monitor.Ingestion.LogsIngestionClient.UploadAsync``1(System.String,System.String,System.Collections.Generic.IEnumerable{``0},Azure.Monitor.Ingestion.LogsUploadOptions,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2129efc5ab926815c53bcabf787c48410c8c5ba7/sdk/monitor/Azure.Monitor.Ingestion/src/Generated/LogsIngestionClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2129efc5ab926815c53bcabf787c48410c8c5ba7/sdk/monitor/Azure.Monitor.Ingestion/src/LogsIngestionClient.cs"
         },
         {
           "DocsId": "M:Azure.Monitor.Ingestion.LogsIngestionClient.UploadAsync(System.String,System.String,System.Collections.Generic.IEnumerable{System.BinaryData},Azure.Monitor.Ingestion.LogsUploadOptions,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2129efc5ab926815c53bcabf787c48410c8c5ba7/sdk/monitor/Azure.Monitor.Ingestion/src/Generated/LogsIngestionClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2129efc5ab926815c53bcabf787c48410c8c5ba7/sdk/monitor/Azure.Monitor.Ingestion/src/LogsIngestionClient.cs"
         },
         {
           "DocsId": "P:Azure.Monitor.Ingestion.LogsIngestionClient.Pipeline",

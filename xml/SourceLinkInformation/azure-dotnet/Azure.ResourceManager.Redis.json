@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.Redis",
   "GUID": "45D7705AFA234F1FA6275DBEA0D87B28FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -27,7 +27,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.GetRedisFirewallRuleAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Customization/RedisResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Generated/RedisResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.GetRedisFirewallRule(System.String,System.Threading.CancellationToken)",
@@ -39,7 +39,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.GetRedisPatchScheduleAsync(Azure.ResourceManager.Redis.Models.RedisPatchScheduleDefaultName,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Customization/RedisResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Generated/RedisResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.GetRedisPatchSchedule(Azure.ResourceManager.Redis.Models.RedisPatchScheduleDefaultName,System.Threading.CancellationToken)",
@@ -51,7 +51,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.GetRedisLinkedServerWithPropertyAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Customization/RedisResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Generated/RedisResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.GetRedisLinkedServerWithProperty(System.String,System.Threading.CancellationToken)",
@@ -63,7 +63,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.GetRedisPrivateEndpointConnectionAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Customization/RedisResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Generated/RedisResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.GetRedisPrivateEndpointConnection(System.String,System.Threading.CancellationToken)",
@@ -75,7 +75,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.GetRedisCacheAccessPolicyAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Customization/RedisResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Generated/RedisResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.GetRedisCacheAccessPolicy(System.String,System.Threading.CancellationToken)",
@@ -87,7 +87,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.GetRedisCacheAccessPolicyAssignmentAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Customization/RedisResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Generated/RedisResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.GetRedisCacheAccessPolicyAssignment(System.String,System.Threading.CancellationToken)",
@@ -95,7 +95,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Customization/RedisResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Generated/RedisResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.Get(System.Threading.CancellationToken)",
@@ -103,7 +103,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Customization/RedisResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Generated/RedisResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -111,7 +111,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.Redis.Models.RedisPatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Customization/RedisResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Generated/RedisResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.Update(Azure.WaitUntil,Azure.ResourceManager.Redis.Models.RedisPatch,System.Threading.CancellationToken)",
@@ -127,7 +127,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.GetKeysAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Customization/RedisResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Generated/RedisResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.GetKeys(System.Threading.CancellationToken)",
@@ -135,7 +135,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.RegenerateKeyAsync(Azure.ResourceManager.Redis.Models.RedisRegenerateKeyContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Customization/RedisResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Generated/RedisResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.RegenerateKey(Azure.ResourceManager.Redis.Models.RedisRegenerateKeyContent,System.Threading.CancellationToken)",
@@ -143,7 +143,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.ForceRebootAsync(Azure.ResourceManager.Redis.Models.RedisRebootContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Customization/RedisResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Generated/RedisResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.ForceReboot(Azure.ResourceManager.Redis.Models.RedisRebootContent,System.Threading.CancellationToken)",
@@ -151,7 +151,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.ImportDataAsync(Azure.WaitUntil,Azure.ResourceManager.Redis.Models.ImportRdbContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Customization/RedisResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Generated/RedisResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.ImportData(Azure.WaitUntil,Azure.ResourceManager.Redis.Models.ImportRdbContent,System.Threading.CancellationToken)",
@@ -159,7 +159,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.ExportDataAsync(Azure.WaitUntil,Azure.ResourceManager.Redis.Models.ExportRdbContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Customization/RedisResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Generated/RedisResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.ExportData(Azure.WaitUntil,Azure.ResourceManager.Redis.Models.ExportRdbContent,System.Threading.CancellationToken)",
@@ -167,7 +167,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.FlushCacheAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Customization/RedisResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Generated/RedisResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.FlushCache(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -183,7 +183,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Customization/RedisResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Generated/RedisResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -191,7 +191,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Customization/RedisResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Generated/RedisResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -199,7 +199,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Customization/RedisResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/36097d4f6bb3543d8b55d30e1b753c621b12da72/sdk/redis/Azure.ResourceManager.Redis/src/Generated/RedisResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Redis.RedisResource.RemoveTag(System.String,System.Threading.CancellationToken)",

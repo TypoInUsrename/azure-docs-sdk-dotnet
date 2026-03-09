@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.ContainerService",
   "GUID": "88DDC536A9AE4CA9BFD46C4E26842CCAFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -27,7 +27,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceAgentPoolResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceAgentPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceAgentPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceAgentPoolResource.Get(System.Threading.CancellationToken)",
@@ -35,7 +35,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceAgentPoolResource.DeleteAsync(Azure.WaitUntil,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceAgentPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceAgentPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceAgentPoolResource.Delete(Azure.WaitUntil,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
@@ -43,7 +43,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceAgentPoolResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.ContainerService.ContainerServiceAgentPoolData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceAgentPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceAgentPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceAgentPoolResource.Update(Azure.WaitUntil,Azure.ResourceManager.ContainerService.ContainerServiceAgentPoolData,System.Threading.CancellationToken)",
@@ -51,7 +51,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceAgentPoolResource.AbortLatestOperationAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceAgentPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceAgentPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceAgentPoolResource.AbortLatestOperation(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -59,7 +59,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceAgentPoolResource.UpgradeNodeImageVersionAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceAgentPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceAgentPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceAgentPoolResource.UpgradeNodeImageVersion(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -67,7 +67,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceAgentPoolResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceAgentPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceAgentPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceAgentPoolResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -75,7 +75,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceAgentPoolResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceAgentPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceAgentPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceAgentPoolResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -83,7 +83,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceAgentPoolResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceAgentPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceAgentPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceAgentPoolResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -327,7 +327,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.GetContainerServiceMaintenanceConfigurationAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.GetContainerServiceMaintenanceConfiguration(System.String,System.Threading.CancellationToken)",
@@ -339,7 +339,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.GetContainerServiceAgentPoolAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.GetContainerServiceAgentPool(System.String,System.Threading.CancellationToken)",
@@ -351,7 +351,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.GetContainerServicePrivateEndpointConnectionAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.GetContainerServicePrivateEndpointConnection(System.String,System.Threading.CancellationToken)",
@@ -363,7 +363,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.GetContainerServiceTrustedAccessRoleBindingAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.GetContainerServiceTrustedAccessRoleBinding(System.String,System.Threading.CancellationToken)",
@@ -371,7 +371,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.Get(System.Threading.CancellationToken)",
@@ -379,7 +379,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.DeleteAsync(Azure.WaitUntil,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.Delete(Azure.WaitUntil,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
@@ -387,7 +387,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.ContainerService.Models.ContainerServiceTagsObject,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.Update(Azure.WaitUntil,Azure.ResourceManager.ContainerService.Models.ContainerServiceTagsObject,System.Threading.CancellationToken)",
@@ -395,7 +395,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.GetAccessProfileAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.GetAccessProfile(System.String,System.Threading.CancellationToken)",
@@ -403,7 +403,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.GetClusterAdminCredentialsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.GetClusterAdminCredentials(System.String,System.Threading.CancellationToken)",
@@ -411,7 +411,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.GetClusterUserCredentialsAsync(System.String,System.Nullable{Azure.ResourceManager.ContainerService.Models.KubeConfigFormat},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.GetClusterUserCredentials(System.String,System.Nullable{Azure.ResourceManager.ContainerService.Models.KubeConfigFormat},System.Threading.CancellationToken)",
@@ -419,7 +419,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.GetClusterMonitoringUserCredentialsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.GetClusterMonitoringUserCredentials(System.String,System.Threading.CancellationToken)",
@@ -427,7 +427,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.ResetServicePrincipalProfileAsync(Azure.WaitUntil,Azure.ResourceManager.ContainerService.Models.ManagedClusterServicePrincipalProfile,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.ResetServicePrincipalProfile(Azure.WaitUntil,Azure.ResourceManager.ContainerService.Models.ManagedClusterServicePrincipalProfile,System.Threading.CancellationToken)",
@@ -435,7 +435,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.ResetAadProfileAsync(Azure.WaitUntil,Azure.ResourceManager.ContainerService.Models.ManagedClusterAadProfile,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.ResetAadProfile(Azure.WaitUntil,Azure.ResourceManager.ContainerService.Models.ManagedClusterAadProfile,System.Threading.CancellationToken)",
@@ -443,7 +443,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.AbortLatestOperationAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.AbortLatestOperation(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -451,7 +451,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.RotateClusterCertificatesAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.RotateClusterCertificates(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -459,7 +459,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.RotateServiceAccountSigningKeysAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.RotateServiceAccountSigningKeys(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -467,7 +467,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.StopAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.Stop(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -475,7 +475,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.StartAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.Start(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -483,7 +483,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.RunCommandAsync(Azure.WaitUntil,Azure.ResourceManager.ContainerService.Models.ManagedClusterRunCommandContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.RunCommand(Azure.WaitUntil,Azure.ResourceManager.ContainerService.Models.ManagedClusterRunCommandContent,System.Threading.CancellationToken)",
@@ -491,7 +491,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.GetCommandResultAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.GetCommandResult(System.String,System.Threading.CancellationToken)",
@@ -507,7 +507,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.GetAvailableAgentPoolVersionsAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.GetAvailableAgentPoolVersions(System.Threading.CancellationToken)",
@@ -523,7 +523,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.ResolvePrivateLinkServiceIdAsync(Azure.ResourceManager.ContainerService.Models.ContainerServicePrivateLinkResourceData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.ResolvePrivateLinkServiceId(Azure.ResourceManager.ContainerService.Models.ContainerServicePrivateLinkResourceData,System.Threading.CancellationToken)",
@@ -531,7 +531,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -539,7 +539,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -547,7 +547,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/ContainerServiceManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/ContainerServiceManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceManagedClusterResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -629,7 +629,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceExtensions.GetContainerServiceManagedClusterAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/Extensions/ContainerServiceExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/Extensions/ContainerServiceExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceExtensions.GetContainerServiceManagedCluster(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -641,7 +641,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceExtensions.GetAgentPoolSnapshotAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/Extensions/ContainerServiceExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/Extensions/ContainerServiceExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceExtensions.GetAgentPoolSnapshot(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -653,7 +653,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceExtensions.GetManagedClusterSnapshotAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/Extensions/ContainerServiceExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/Extensions/ContainerServiceExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceExtensions.GetManagedClusterSnapshot(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -665,7 +665,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceExtensions.GetContainerServiceFleetAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Custom/Extensions/ContainerServiceExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f8d86dea10f7bfa3ff58f10998cf10e4ad155a3d/sdk/containerservice/Azure.ResourceManager.ContainerService/src/Generated/Extensions/ContainerServiceExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ContainerService.ContainerServiceExtensions.GetContainerServiceFleet(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",

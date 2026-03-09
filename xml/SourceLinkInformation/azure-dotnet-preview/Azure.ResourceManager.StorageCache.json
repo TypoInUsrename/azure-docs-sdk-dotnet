@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.StorageCache",
   "GUID": "20616394BA6740F8A9C1A843D314E784FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -113,7 +113,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.GetStorageTargetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Customized/StorageCacheResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Generated/StorageCacheResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.GetStorageTarget(System.String,System.Threading.CancellationToken)",
@@ -121,7 +121,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Customized/StorageCacheResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Generated/StorageCacheResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.Get(System.Threading.CancellationToken)",
@@ -129,7 +129,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Customized/StorageCacheResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Generated/StorageCacheResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -137,7 +137,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.StorageCache.StorageCacheData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Customized/StorageCacheResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Generated/StorageCacheResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.Update(Azure.WaitUntil,Azure.ResourceManager.StorageCache.StorageCacheData,System.Threading.CancellationToken)",
@@ -145,7 +145,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.EnableDebugInfoAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Customized/StorageCacheResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Generated/StorageCacheResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.EnableDebugInfo(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -153,7 +153,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.FlushAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Customized/StorageCacheResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Generated/StorageCacheResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.Flush(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -161,7 +161,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.StartAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Customized/StorageCacheResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Generated/StorageCacheResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.Start(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -169,7 +169,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.StopAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Customized/StorageCacheResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Generated/StorageCacheResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.Stop(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -177,7 +177,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.StartPrimingJobAsync(Azure.WaitUntil,Azure.ResourceManager.StorageCache.Models.PrimingJob,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Customized/StorageCacheResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Generated/StorageCacheResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.StartPrimingJob(Azure.WaitUntil,Azure.ResourceManager.StorageCache.Models.PrimingJob,System.Threading.CancellationToken)",
@@ -185,7 +185,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.StopPrimingJobAsync(Azure.WaitUntil,Azure.ResourceManager.StorageCache.Models.PrimingJobContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Customized/StorageCacheResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Generated/StorageCacheResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.StopPrimingJob(Azure.WaitUntil,Azure.ResourceManager.StorageCache.Models.PrimingJobContent,System.Threading.CancellationToken)",
@@ -193,7 +193,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.PausePrimingJobAsync(Azure.WaitUntil,Azure.ResourceManager.StorageCache.Models.PrimingJobContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Customized/StorageCacheResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Generated/StorageCacheResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.PausePrimingJob(Azure.WaitUntil,Azure.ResourceManager.StorageCache.Models.PrimingJobContent,System.Threading.CancellationToken)",
@@ -201,7 +201,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.ResumePrimingJobAsync(Azure.WaitUntil,Azure.ResourceManager.StorageCache.Models.PrimingJobContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Customized/StorageCacheResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Generated/StorageCacheResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.ResumePrimingJob(Azure.WaitUntil,Azure.ResourceManager.StorageCache.Models.PrimingJobContent,System.Threading.CancellationToken)",
@@ -209,7 +209,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.UpgradeFirmwareAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Customized/StorageCacheResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Generated/StorageCacheResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.UpgradeFirmware(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -217,7 +217,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.UpdateSpaceAllocationAsync(Azure.WaitUntil,System.Collections.Generic.IEnumerable{Azure.ResourceManager.StorageCache.Models.StorageTargetSpaceAllocation},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Customized/StorageCacheResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Generated/StorageCacheResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.UpdateSpaceAllocation(Azure.WaitUntil,System.Collections.Generic.IEnumerable{Azure.ResourceManager.StorageCache.Models.StorageTargetSpaceAllocation},System.Threading.CancellationToken)",
@@ -225,7 +225,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Customized/StorageCacheResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Generated/StorageCacheResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -233,7 +233,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Customized/StorageCacheResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Generated/StorageCacheResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -241,7 +241,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Customized/StorageCacheResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/647b6f8ab3028f0f5401fb215eb4bc441fd57e23/sdk/storagecache/Azure.ResourceManager.StorageCache/src/Generated/StorageCacheResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageCache.StorageCacheResource.RemoveTag(System.String,System.Threading.CancellationToken)",

@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.AlertsManagement",
   "GUID": "56D02B19621B4311B48F947232944DEBFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -31,7 +31,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.AlertsManagement.AlertsManagementExtensions.GetAlertProcessingRuleAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f854b267fbe634c97319dbff668f7dc29ff5e2af/sdk/alertsmanagement/Azure.ResourceManager.AlertsManagement/src/Custom/Extensions/AlertsManagementExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f854b267fbe634c97319dbff668f7dc29ff5e2af/sdk/alertsmanagement/Azure.ResourceManager.AlertsManagement/src/Generated/Extensions/AlertsManagementExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.AlertsManagement.AlertsManagementExtensions.GetAlertProcessingRule(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -43,7 +43,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.AlertsManagement.AlertsManagementExtensions.GetServiceAlertAsync(Azure.ResourceManager.Resources.SubscriptionResource,System.Guid,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f854b267fbe634c97319dbff668f7dc29ff5e2af/sdk/alertsmanagement/Azure.ResourceManager.AlertsManagement/src/Custom/Extensions/AlertsManagementExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f854b267fbe634c97319dbff668f7dc29ff5e2af/sdk/alertsmanagement/Azure.ResourceManager.AlertsManagement/src/Generated/Extensions/AlertsManagementExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.AlertsManagement.AlertsManagementExtensions.GetServiceAlert(Azure.ResourceManager.Resources.SubscriptionResource,System.Guid,System.Threading.CancellationToken)",
@@ -55,7 +55,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.AlertsManagement.AlertsManagementExtensions.GetSmartGroupAsync(Azure.ResourceManager.Resources.SubscriptionResource,System.Guid,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f854b267fbe634c97319dbff668f7dc29ff5e2af/sdk/alertsmanagement/Azure.ResourceManager.AlertsManagement/src/Custom/Extensions/AlertsManagementExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f854b267fbe634c97319dbff668f7dc29ff5e2af/sdk/alertsmanagement/Azure.ResourceManager.AlertsManagement/src/Generated/Extensions/AlertsManagementExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.AlertsManagement.AlertsManagementExtensions.GetSmartGroup(Azure.ResourceManager.Resources.SubscriptionResource,System.Guid,System.Threading.CancellationToken)",
@@ -71,7 +71,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.AlertsManagement.AlertsManagementExtensions.GetServiceAlertSummaryAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.ResourceManager.AlertsManagement.Models.SubscriptionResourceGetServiceAlertSummaryOptions,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f854b267fbe634c97319dbff668f7dc29ff5e2af/sdk/alertsmanagement/Azure.ResourceManager.AlertsManagement/src/Custom/Extensions/AlertsManagementExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f854b267fbe634c97319dbff668f7dc29ff5e2af/sdk/alertsmanagement/Azure.ResourceManager.AlertsManagement/src/Generated/Extensions/AlertsManagementExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.AlertsManagement.AlertsManagementExtensions.GetServiceAlertSummary(Azure.ResourceManager.Resources.SubscriptionResource,Azure.ResourceManager.AlertsManagement.Models.SubscriptionResourceGetServiceAlertSummaryOptions,System.Threading.CancellationToken)",
@@ -79,7 +79,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.AlertsManagement.AlertsManagementExtensions.GetServiceAlertMetadataAsync(Azure.ResourceManager.Resources.TenantResource,Azure.ResourceManager.AlertsManagement.Models.RetrievedInformationIdentifier,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f854b267fbe634c97319dbff668f7dc29ff5e2af/sdk/alertsmanagement/Azure.ResourceManager.AlertsManagement/src/Custom/Extensions/AlertsManagementExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f854b267fbe634c97319dbff668f7dc29ff5e2af/sdk/alertsmanagement/Azure.ResourceManager.AlertsManagement/src/Generated/Extensions/AlertsManagementExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.AlertsManagement.AlertsManagementExtensions.GetServiceAlertMetadata(Azure.ResourceManager.Resources.TenantResource,Azure.ResourceManager.AlertsManagement.Models.RetrievedInformationIdentifier,System.Threading.CancellationToken)",
@@ -105,7 +105,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.AlertsManagement.ServiceAlertCollection.GetAsync(System.Guid,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f854b267fbe634c97319dbff668f7dc29ff5e2af/sdk/alertsmanagement/Azure.ResourceManager.AlertsManagement/src/Custom/ServiceAlertCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f854b267fbe634c97319dbff668f7dc29ff5e2af/sdk/alertsmanagement/Azure.ResourceManager.AlertsManagement/src/Generated/ServiceAlertCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.AlertsManagement.ServiceAlertCollection.Get(System.Guid,System.Threading.CancellationToken)",
@@ -121,7 +121,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.AlertsManagement.ServiceAlertCollection.ExistsAsync(System.Guid,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f854b267fbe634c97319dbff668f7dc29ff5e2af/sdk/alertsmanagement/Azure.ResourceManager.AlertsManagement/src/Custom/ServiceAlertCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f854b267fbe634c97319dbff668f7dc29ff5e2af/sdk/alertsmanagement/Azure.ResourceManager.AlertsManagement/src/Generated/ServiceAlertCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.AlertsManagement.ServiceAlertCollection.Exists(System.Guid,System.Threading.CancellationToken)",
@@ -159,7 +159,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.AlertsManagement.SmartGroupCollection.GetAsync(System.Guid,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f854b267fbe634c97319dbff668f7dc29ff5e2af/sdk/alertsmanagement/Azure.ResourceManager.AlertsManagement/src/Custom/SmartGroupCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f854b267fbe634c97319dbff668f7dc29ff5e2af/sdk/alertsmanagement/Azure.ResourceManager.AlertsManagement/src/Generated/SmartGroupCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.AlertsManagement.SmartGroupCollection.Get(System.Guid,System.Threading.CancellationToken)",
@@ -175,7 +175,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.AlertsManagement.SmartGroupCollection.ExistsAsync(System.Guid,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f854b267fbe634c97319dbff668f7dc29ff5e2af/sdk/alertsmanagement/Azure.ResourceManager.AlertsManagement/src/Custom/SmartGroupCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f854b267fbe634c97319dbff668f7dc29ff5e2af/sdk/alertsmanagement/Azure.ResourceManager.AlertsManagement/src/Generated/SmartGroupCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.AlertsManagement.SmartGroupCollection.Exists(System.Guid,System.Threading.CancellationToken)",

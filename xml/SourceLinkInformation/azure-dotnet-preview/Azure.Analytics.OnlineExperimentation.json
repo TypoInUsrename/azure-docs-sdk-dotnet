@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.Analytics.OnlineExperimentation",
   "GUID": "2C2DEBD6ED164F1E92E6E33B377738E8FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -229,7 +229,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.OnlineExperimentation.OnlineExperimentationClient.GetMetricAsync(System.String,Azure.RequestConditions,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/176e97ae86a0a5d29bfae9c234764b6219024dda/sdk/onlineexperimentation/Azure.Analytics.OnlineExperimentation/src/Customization/OnlineExperimentationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/176e97ae86a0a5d29bfae9c234764b6219024dda/sdk/onlineexperimentation/Azure.Analytics.OnlineExperimentation/src/Generated/OnlineExperimentationClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.OnlineExperimentation.OnlineExperimentationClient.GetMetric(System.String,Azure.RequestConditions,System.Threading.CancellationToken)",
@@ -237,7 +237,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.OnlineExperimentation.OnlineExperimentationClient.GetMetricAsync(System.String,Azure.RequestConditions,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/176e97ae86a0a5d29bfae9c234764b6219024dda/sdk/onlineexperimentation/Azure.Analytics.OnlineExperimentation/src/Customization/OnlineExperimentationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/176e97ae86a0a5d29bfae9c234764b6219024dda/sdk/onlineexperimentation/Azure.Analytics.OnlineExperimentation/src/Generated/OnlineExperimentationClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.OnlineExperimentation.OnlineExperimentationClient.GetMetric(System.String,Azure.RequestConditions,Azure.RequestContext)",
@@ -245,7 +245,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.OnlineExperimentation.OnlineExperimentationClient.CreateOrUpdateMetricAsync(System.String,Azure.Core.RequestContent,Azure.RequestConditions,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/176e97ae86a0a5d29bfae9c234764b6219024dda/sdk/onlineexperimentation/Azure.Analytics.OnlineExperimentation/src/Customization/OnlineExperimentationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/176e97ae86a0a5d29bfae9c234764b6219024dda/sdk/onlineexperimentation/Azure.Analytics.OnlineExperimentation/src/Generated/OnlineExperimentationClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.OnlineExperimentation.OnlineExperimentationClient.CreateOrUpdateMetric(System.String,Azure.Core.RequestContent,Azure.RequestConditions,Azure.RequestContext)",
@@ -253,7 +253,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.OnlineExperimentation.OnlineExperimentationClient.ValidateMetricAsync(Azure.Analytics.OnlineExperimentation.ExperimentMetric,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/176e97ae86a0a5d29bfae9c234764b6219024dda/sdk/onlineexperimentation/Azure.Analytics.OnlineExperimentation/src/Customization/OnlineExperimentationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/176e97ae86a0a5d29bfae9c234764b6219024dda/sdk/onlineexperimentation/Azure.Analytics.OnlineExperimentation/src/Generated/OnlineExperimentationClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.OnlineExperimentation.OnlineExperimentationClient.ValidateMetric(Azure.Analytics.OnlineExperimentation.ExperimentMetric,System.Threading.CancellationToken)",
@@ -261,7 +261,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.OnlineExperimentation.OnlineExperimentationClient.ValidateMetricAsync(Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/176e97ae86a0a5d29bfae9c234764b6219024dda/sdk/onlineexperimentation/Azure.Analytics.OnlineExperimentation/src/Customization/OnlineExperimentationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/176e97ae86a0a5d29bfae9c234764b6219024dda/sdk/onlineexperimentation/Azure.Analytics.OnlineExperimentation/src/Generated/OnlineExperimentationClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.OnlineExperimentation.OnlineExperimentationClient.ValidateMetric(Azure.Core.RequestContent,Azure.RequestContext)",
@@ -269,7 +269,7 @@
         },
         {
           "DocsId": "M:Azure.Analytics.OnlineExperimentation.OnlineExperimentationClient.DeleteMetricAsync(System.String,Azure.RequestConditions,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/176e97ae86a0a5d29bfae9c234764b6219024dda/sdk/onlineexperimentation/Azure.Analytics.OnlineExperimentation/src/Customization/OnlineExperimentationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/176e97ae86a0a5d29bfae9c234764b6219024dda/sdk/onlineexperimentation/Azure.Analytics.OnlineExperimentation/src/Generated/OnlineExperimentationClient.cs"
         },
         {
           "DocsId": "M:Azure.Analytics.OnlineExperimentation.OnlineExperimentationClient.DeleteMetric(System.String,Azure.RequestConditions,Azure.RequestContext)",

@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.FrontDoor",
   "GUID": "789C0EE1A6FE4E24A6672CE8D8DB1888FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -23,7 +23,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.FrontDoor.FrontDoorExperimentResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/frontdoor/Azure.ResourceManager.FrontDoor/src/Customized/FrontDoorExperimentResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/frontdoor/Azure.ResourceManager.FrontDoor/src/Generated/FrontDoorExperimentResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.FrontDoor.FrontDoorExperimentResource.Get(System.Threading.CancellationToken)",
@@ -31,7 +31,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.FrontDoor.FrontDoorExperimentResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/frontdoor/Azure.ResourceManager.FrontDoor/src/Customized/FrontDoorExperimentResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/frontdoor/Azure.ResourceManager.FrontDoor/src/Generated/FrontDoorExperimentResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.FrontDoor.FrontDoorExperimentResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -39,7 +39,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.FrontDoor.FrontDoorExperimentResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.FrontDoor.Models.FrontDoorExperimentPatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/frontdoor/Azure.ResourceManager.FrontDoor/src/Customized/FrontDoorExperimentResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/frontdoor/Azure.ResourceManager.FrontDoor/src/Generated/FrontDoorExperimentResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.FrontDoor.FrontDoorExperimentResource.Update(Azure.WaitUntil,Azure.ResourceManager.FrontDoor.Models.FrontDoorExperimentPatch,System.Threading.CancellationToken)",
@@ -47,7 +47,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.FrontDoor.FrontDoorExperimentResource.GetLatencyScorecardsReportAsync(Azure.ResourceManager.FrontDoor.Models.LatencyScorecardAggregationInterval,System.Nullable{System.DateTimeOffset},System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/frontdoor/Azure.ResourceManager.FrontDoor/src/Customized/FrontDoorExperimentResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/frontdoor/Azure.ResourceManager.FrontDoor/src/Generated/FrontDoorExperimentResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.FrontDoor.FrontDoorExperimentResource.GetLatencyScorecardsReport(Azure.ResourceManager.FrontDoor.Models.LatencyScorecardAggregationInterval,System.Nullable{System.DateTimeOffset},System.String,System.Threading.CancellationToken)",
@@ -55,7 +55,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.FrontDoor.FrontDoorExperimentResource.GetTimeSeriesReportAsync(Azure.ResourceManager.FrontDoor.Models.FrontDoorExperimentResourceGetTimeSeriesReportOptions,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/frontdoor/Azure.ResourceManager.FrontDoor/src/Customized/FrontDoorExperimentResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/frontdoor/Azure.ResourceManager.FrontDoor/src/Generated/FrontDoorExperimentResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.FrontDoor.FrontDoorExperimentResource.GetTimeSeriesReport(Azure.ResourceManager.FrontDoor.Models.FrontDoorExperimentResourceGetTimeSeriesReportOptions,System.Threading.CancellationToken)",
@@ -63,7 +63,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.FrontDoor.FrontDoorExperimentResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/frontdoor/Azure.ResourceManager.FrontDoor/src/Customized/FrontDoorExperimentResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/frontdoor/Azure.ResourceManager.FrontDoor/src/Generated/FrontDoorExperimentResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.FrontDoor.FrontDoorExperimentResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -71,7 +71,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.FrontDoor.FrontDoorExperimentResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/frontdoor/Azure.ResourceManager.FrontDoor/src/Customized/FrontDoorExperimentResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/frontdoor/Azure.ResourceManager.FrontDoor/src/Generated/FrontDoorExperimentResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.FrontDoor.FrontDoorExperimentResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -79,7 +79,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.FrontDoor.FrontDoorExperimentResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/frontdoor/Azure.ResourceManager.FrontDoor/src/Customized/FrontDoorExperimentResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/frontdoor/Azure.ResourceManager.FrontDoor/src/Generated/FrontDoorExperimentResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.FrontDoor.FrontDoorExperimentResource.RemoveTag(System.String,System.Threading.CancellationToken)",

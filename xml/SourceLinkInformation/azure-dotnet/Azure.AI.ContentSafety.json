@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.AI.ContentSafety",
   "GUID": "3EA293F32B1746338E64DE28961D6253FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -81,7 +81,7 @@
         },
         {
           "DocsId": "M:Azure.AI.ContentSafety.ContentSafetyClient.AnalyzeTextAsync(Azure.AI.ContentSafety.AnalyzeTextOptions,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62633d4aa9d7a82125afda6d83a98d5e5fc6b99b/sdk/contentsafety/Azure.AI.ContentSafety/src/Customizations/ContentSafetyClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62633d4aa9d7a82125afda6d83a98d5e5fc6b99b/sdk/contentsafety/Azure.AI.ContentSafety/src/Generated/ContentSafetyClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.ContentSafety.ContentSafetyClient.AnalyzeText(Azure.AI.ContentSafety.AnalyzeTextOptions,System.Threading.CancellationToken)",
@@ -89,7 +89,7 @@
         },
         {
           "DocsId": "M:Azure.AI.ContentSafety.ContentSafetyClient.AnalyzeTextAsync(Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62633d4aa9d7a82125afda6d83a98d5e5fc6b99b/sdk/contentsafety/Azure.AI.ContentSafety/src/Customizations/ContentSafetyClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62633d4aa9d7a82125afda6d83a98d5e5fc6b99b/sdk/contentsafety/Azure.AI.ContentSafety/src/Generated/ContentSafetyClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.ContentSafety.ContentSafetyClient.AnalyzeText(Azure.Core.RequestContent,Azure.RequestContext)",
@@ -97,7 +97,7 @@
         },
         {
           "DocsId": "M:Azure.AI.ContentSafety.ContentSafetyClient.AnalyzeImageAsync(Azure.AI.ContentSafety.AnalyzeImageOptions,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62633d4aa9d7a82125afda6d83a98d5e5fc6b99b/sdk/contentsafety/Azure.AI.ContentSafety/src/Customizations/ContentSafetyClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62633d4aa9d7a82125afda6d83a98d5e5fc6b99b/sdk/contentsafety/Azure.AI.ContentSafety/src/Generated/ContentSafetyClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.ContentSafety.ContentSafetyClient.AnalyzeImage(Azure.AI.ContentSafety.AnalyzeImageOptions,System.Threading.CancellationToken)",
@@ -105,7 +105,7 @@
         },
         {
           "DocsId": "M:Azure.AI.ContentSafety.ContentSafetyClient.AnalyzeImageAsync(Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62633d4aa9d7a82125afda6d83a98d5e5fc6b99b/sdk/contentsafety/Azure.AI.ContentSafety/src/Customizations/ContentSafetyClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/62633d4aa9d7a82125afda6d83a98d5e5fc6b99b/sdk/contentsafety/Azure.AI.ContentSafety/src/Generated/ContentSafetyClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.ContentSafety.ContentSafetyClient.AnalyzeImage(Azure.Core.RequestContent,Azure.RequestContext)",

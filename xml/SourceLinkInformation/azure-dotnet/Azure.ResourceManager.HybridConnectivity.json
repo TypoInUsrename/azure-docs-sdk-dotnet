@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.HybridConnectivity",
   "GUID": "279C4B6F4B2148FF9D41167A25975A14FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -27,7 +27,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.HybridConnectivity.HybridConnectivityEndpointResource.GetHybridConnectivityServiceConfigurationAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c64f0dafe7bf0d4d66d4d310ef135c5c6658f8fe/sdk/hybridconnectivity/Azure.ResourceManager.HybridConnectivity/src/Customized/HybridConnectivityEndpointResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c64f0dafe7bf0d4d66d4d310ef135c5c6658f8fe/sdk/hybridconnectivity/Azure.ResourceManager.HybridConnectivity/src/Generated/HybridConnectivityEndpointResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.HybridConnectivity.HybridConnectivityEndpointResource.GetHybridConnectivityServiceConfiguration(System.String,System.Threading.CancellationToken)",
@@ -35,7 +35,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.HybridConnectivity.HybridConnectivityEndpointResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c64f0dafe7bf0d4d66d4d310ef135c5c6658f8fe/sdk/hybridconnectivity/Azure.ResourceManager.HybridConnectivity/src/Customized/HybridConnectivityEndpointResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c64f0dafe7bf0d4d66d4d310ef135c5c6658f8fe/sdk/hybridconnectivity/Azure.ResourceManager.HybridConnectivity/src/Generated/HybridConnectivityEndpointResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.HybridConnectivity.HybridConnectivityEndpointResource.Get(System.Threading.CancellationToken)",
@@ -43,7 +43,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.HybridConnectivity.HybridConnectivityEndpointResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c64f0dafe7bf0d4d66d4d310ef135c5c6658f8fe/sdk/hybridconnectivity/Azure.ResourceManager.HybridConnectivity/src/Customized/HybridConnectivityEndpointResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c64f0dafe7bf0d4d66d4d310ef135c5c6658f8fe/sdk/hybridconnectivity/Azure.ResourceManager.HybridConnectivity/src/Generated/HybridConnectivityEndpointResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.HybridConnectivity.HybridConnectivityEndpointResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -51,7 +51,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.HybridConnectivity.HybridConnectivityEndpointResource.UpdateAsync(Azure.ResourceManager.HybridConnectivity.HybridConnectivityEndpointData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c64f0dafe7bf0d4d66d4d310ef135c5c6658f8fe/sdk/hybridconnectivity/Azure.ResourceManager.HybridConnectivity/src/Customized/HybridConnectivityEndpointResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c64f0dafe7bf0d4d66d4d310ef135c5c6658f8fe/sdk/hybridconnectivity/Azure.ResourceManager.HybridConnectivity/src/Generated/HybridConnectivityEndpointResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.HybridConnectivity.HybridConnectivityEndpointResource.Update(Azure.ResourceManager.HybridConnectivity.HybridConnectivityEndpointData,System.Threading.CancellationToken)",
@@ -59,7 +59,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.HybridConnectivity.HybridConnectivityEndpointResource.GetCredentialsAsync(Azure.ResourceManager.HybridConnectivity.Models.ListCredentialsContent,System.Nullable{System.Int64},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c64f0dafe7bf0d4d66d4d310ef135c5c6658f8fe/sdk/hybridconnectivity/Azure.ResourceManager.HybridConnectivity/src/Customized/HybridConnectivityEndpointResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c64f0dafe7bf0d4d66d4d310ef135c5c6658f8fe/sdk/hybridconnectivity/Azure.ResourceManager.HybridConnectivity/src/Generated/HybridConnectivityEndpointResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.HybridConnectivity.HybridConnectivityEndpointResource.GetCredentials(Azure.ResourceManager.HybridConnectivity.Models.ListCredentialsContent,System.Nullable{System.Int64},System.Threading.CancellationToken)",
@@ -67,7 +67,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.HybridConnectivity.HybridConnectivityEndpointResource.GetIngressGatewayCredentialsAsync(Azure.ResourceManager.HybridConnectivity.Models.ListIngressGatewayCredentialsContent,System.Nullable{System.Int64},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c64f0dafe7bf0d4d66d4d310ef135c5c6658f8fe/sdk/hybridconnectivity/Azure.ResourceManager.HybridConnectivity/src/Customized/HybridConnectivityEndpointResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c64f0dafe7bf0d4d66d4d310ef135c5c6658f8fe/sdk/hybridconnectivity/Azure.ResourceManager.HybridConnectivity/src/Generated/HybridConnectivityEndpointResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.HybridConnectivity.HybridConnectivityEndpointResource.GetIngressGatewayCredentials(Azure.ResourceManager.HybridConnectivity.Models.ListIngressGatewayCredentialsContent,System.Nullable{System.Int64},System.Threading.CancellationToken)",
@@ -75,7 +75,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.HybridConnectivity.HybridConnectivityEndpointResource.GetManagedProxyDetailsAsync(Azure.ResourceManager.HybridConnectivity.Models.ManagedProxyContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c64f0dafe7bf0d4d66d4d310ef135c5c6658f8fe/sdk/hybridconnectivity/Azure.ResourceManager.HybridConnectivity/src/Customized/HybridConnectivityEndpointResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c64f0dafe7bf0d4d66d4d310ef135c5c6658f8fe/sdk/hybridconnectivity/Azure.ResourceManager.HybridConnectivity/src/Generated/HybridConnectivityEndpointResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.HybridConnectivity.HybridConnectivityEndpointResource.GetManagedProxyDetails(Azure.ResourceManager.HybridConnectivity.Models.ManagedProxyContent,System.Threading.CancellationToken)",

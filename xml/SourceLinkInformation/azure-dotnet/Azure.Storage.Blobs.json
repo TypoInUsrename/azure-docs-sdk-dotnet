@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.Storage.Blobs",
   "GUID": "0448BAF858E64F9DB67C527B5FCC148BFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -5737,7 +5737,7 @@
         },
         {
           "DocsId": "M:Azure.Storage.Blobs.Specialized.SpecializedBlobExtensions.UpdateClientSideKeyEncryptionKeyAsync(Azure.Storage.Blobs.BlobClient,Azure.Storage.ClientSideEncryptionOptions,Azure.Storage.Blobs.Models.BlobRequestConditions,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0ad93feb3e1e6894c39be3ff0a99cab1a83d42ee/sdk/storage/Azure.Storage.Blobs/src/AppendBlobClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/0ad93feb3e1e6894c39be3ff0a99cab1a83d42ee/sdk/storage/Azure.Storage.Blobs/src/SpecializedBlobExtensions.ClientSideEncryption.cs"
         }
       ],
       "DocsId": "T:Azure.Storage.Blobs.Specialized.SpecializedBlobExtensions",

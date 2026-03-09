@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.Cdn",
   "GUID": "B797DE7F09A34952B2F81A05B294FE36FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -173,7 +173,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetFrontDoorCustomDomainAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetFrontDoorCustomDomain(System.String,System.Threading.CancellationToken)",
@@ -185,7 +185,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetFrontDoorEndpointAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetFrontDoorEndpoint(System.String,System.Threading.CancellationToken)",
@@ -197,7 +197,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetFrontDoorOriginGroupAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetFrontDoorOriginGroup(System.String,System.Threading.CancellationToken)",
@@ -209,7 +209,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetFrontDoorRuleSetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetFrontDoorRuleSet(System.String,System.Threading.CancellationToken)",
@@ -221,7 +221,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetFrontDoorSecurityPolicyAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetFrontDoorSecurityPolicy(System.String,System.Threading.CancellationToken)",
@@ -233,7 +233,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetFrontDoorSecretAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetFrontDoorSecret(System.String,System.Threading.CancellationToken)",
@@ -245,7 +245,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetCdnEndpointAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetCdnEndpoint(System.String,System.Threading.CancellationToken)",
@@ -253,7 +253,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.Get(System.Threading.CancellationToken)",
@@ -261,7 +261,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -269,7 +269,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.Cdn.Models.ProfilePatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.Update(Azure.WaitUntil,Azure.ResourceManager.Cdn.Models.ProfilePatch,System.Threading.CancellationToken)",
@@ -277,7 +277,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.CheckEndpointNameAvailabilityFrontDoorProfileAsync(Azure.ResourceManager.Cdn.Models.EndpointNameAvailabilityContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.CheckEndpointNameAvailabilityFrontDoorProfile(Azure.ResourceManager.Cdn.Models.EndpointNameAvailabilityContent,System.Threading.CancellationToken)",
@@ -293,7 +293,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.CheckFrontDoorProfileHostNameAvailabilityAsync(Azure.ResourceManager.Cdn.Models.HostNameAvailabilityContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.CheckFrontDoorProfileHostNameAvailability(Azure.ResourceManager.Cdn.Models.HostNameAvailabilityContent,System.Threading.CancellationToken)",
@@ -301,7 +301,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.ValidateSecretFrontDoorProfileAsync(Azure.ResourceManager.Cdn.Models.ValidateSecretContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.ValidateSecretFrontDoorProfile(Azure.ResourceManager.Cdn.Models.ValidateSecretContent,System.Threading.CancellationToken)",
@@ -309,7 +309,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.UpgradeFrontDoorProfileAsync(Azure.WaitUntil,Azure.ResourceManager.Cdn.Models.ProfileUpgradeContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.UpgradeFrontDoorProfile(Azure.WaitUntil,Azure.ResourceManager.Cdn.Models.ProfileUpgradeContent,System.Threading.CancellationToken)",
@@ -317,7 +317,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetLogAnalyticsMetricsAsync(Azure.ResourceManager.Cdn.Models.ProfileResourceGetLogAnalyticsMetricsOptions,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetLogAnalyticsMetrics(Azure.ResourceManager.Cdn.Models.ProfileResourceGetLogAnalyticsMetricsOptions,System.Threading.CancellationToken)",
@@ -325,7 +325,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetLogAnalyticsRankingsAsync(Azure.ResourceManager.Cdn.Models.ProfileResourceGetLogAnalyticsRankingsOptions,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetLogAnalyticsRankings(Azure.ResourceManager.Cdn.Models.ProfileResourceGetLogAnalyticsRankingsOptions,System.Threading.CancellationToken)",
@@ -333,7 +333,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetLogAnalyticsLocationsAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetLogAnalyticsLocations(System.Threading.CancellationToken)",
@@ -341,7 +341,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetLogAnalyticsResourcesAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetLogAnalyticsResources(System.Threading.CancellationToken)",
@@ -349,7 +349,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetWafLogAnalyticsMetricsAsync(Azure.ResourceManager.Cdn.Models.ProfileResourceGetWafLogAnalyticsMetricsOptions,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetWafLogAnalyticsMetrics(Azure.ResourceManager.Cdn.Models.ProfileResourceGetWafLogAnalyticsMetricsOptions,System.Threading.CancellationToken)",
@@ -357,7 +357,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetWafLogAnalyticsRankingsAsync(Azure.ResourceManager.Cdn.Models.ProfileResourceGetWafLogAnalyticsRankingsOptions,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetWafLogAnalyticsRankings(Azure.ResourceManager.Cdn.Models.ProfileResourceGetWafLogAnalyticsRankingsOptions,System.Threading.CancellationToken)",
@@ -365,7 +365,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.MigrationCommitAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.MigrationCommit(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -373,7 +373,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GenerateSsoUriAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GenerateSsoUri(System.Threading.CancellationToken)",
@@ -381,7 +381,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetSupportedOptimizationTypesAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.GetSupportedOptimizationTypes(System.Threading.CancellationToken)",
@@ -397,7 +397,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.CheckCdnMigrationCompatibilityAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.CheckCdnMigrationCompatibility(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -405,7 +405,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.MigrateCdnToAfdAsync(Azure.WaitUntil,Azure.ResourceManager.Cdn.Models.CdnMigrationToAfdContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.MigrateCdnToAfd(Azure.WaitUntil,Azure.ResourceManager.Cdn.Models.CdnMigrationToAfdContent,System.Threading.CancellationToken)",
@@ -413,7 +413,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.AbortMigrationAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.AbortMigration(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -421,7 +421,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -429,7 +429,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -437,7 +437,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Customization/ProfileResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c38d99834637576b948066f9a21957eea36fbbf0/sdk/cdn/Azure.ResourceManager.Cdn/src/Generated/ProfileResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Cdn.ProfileResource.RemoveTag(System.String,System.Threading.CancellationToken)",

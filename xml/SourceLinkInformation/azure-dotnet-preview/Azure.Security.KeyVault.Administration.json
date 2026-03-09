@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.Security.KeyVault.Administration",
   "GUID": "9898B1C4E8AF435B9FA26A1F9C4A8D94FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -69,7 +69,7 @@
         },
         {
           "DocsId": "M:Azure.Security.KeyVault.Administration.KeyVaultAccessControlClient.GetRoleDefinitionAsync(Azure.Security.KeyVault.Administration.KeyVaultRoleScope,System.Guid,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/69da788a95d26bf45d259a7050700e29eec06c7a/sdk/keyvault/Azure.Security.KeyVault.Administration/src/Generated/KeyVaultAccessControlClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/69da788a95d26bf45d259a7050700e29eec06c7a/sdk/keyvault/Azure.Security.KeyVault.Administration/src/KeyVaultAccessControlClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.KeyVault.Administration.KeyVaultAccessControlClient.CreateOrUpdateRoleDefinitionAsync(Azure.Security.KeyVault.Administration.KeyVaultRoleScope,System.Nullable{System.Guid},System.Threading.CancellationToken)",
@@ -81,7 +81,7 @@
         },
         {
           "DocsId": "M:Azure.Security.KeyVault.Administration.KeyVaultAccessControlClient.CreateOrUpdateRoleDefinitionAsync(Azure.Security.KeyVault.Administration.CreateOrUpdateRoleDefinitionOptions,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/69da788a95d26bf45d259a7050700e29eec06c7a/sdk/keyvault/Azure.Security.KeyVault.Administration/src/Generated/KeyVaultAccessControlClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/69da788a95d26bf45d259a7050700e29eec06c7a/sdk/keyvault/Azure.Security.KeyVault.Administration/src/KeyVaultAccessControlClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.KeyVault.Administration.KeyVaultAccessControlClient.CreateOrUpdateRoleDefinition(Azure.Security.KeyVault.Administration.CreateOrUpdateRoleDefinitionOptions,System.Threading.CancellationToken)",
@@ -89,7 +89,7 @@
         },
         {
           "DocsId": "M:Azure.Security.KeyVault.Administration.KeyVaultAccessControlClient.DeleteRoleDefinitionAsync(Azure.Security.KeyVault.Administration.KeyVaultRoleScope,System.Guid,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/69da788a95d26bf45d259a7050700e29eec06c7a/sdk/keyvault/Azure.Security.KeyVault.Administration/src/Generated/KeyVaultAccessControlClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/69da788a95d26bf45d259a7050700e29eec06c7a/sdk/keyvault/Azure.Security.KeyVault.Administration/src/KeyVaultAccessControlClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.KeyVault.Administration.KeyVaultAccessControlClient.DeleteRoleDefinition(Azure.Security.KeyVault.Administration.KeyVaultRoleScope,System.Guid,System.Threading.CancellationToken)",
@@ -109,7 +109,7 @@
         },
         {
           "DocsId": "M:Azure.Security.KeyVault.Administration.KeyVaultAccessControlClient.CreateRoleAssignmentAsync(Azure.Security.KeyVault.Administration.KeyVaultRoleScope,System.String,System.String,System.Nullable{System.Guid},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/69da788a95d26bf45d259a7050700e29eec06c7a/sdk/keyvault/Azure.Security.KeyVault.Administration/src/Generated/KeyVaultAccessControlClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/69da788a95d26bf45d259a7050700e29eec06c7a/sdk/keyvault/Azure.Security.KeyVault.Administration/src/KeyVaultAccessControlClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.KeyVault.Administration.KeyVaultAccessControlClient.GetRoleAssignment(Azure.Security.KeyVault.Administration.KeyVaultRoleScope,System.String,System.Threading.CancellationToken)",
@@ -117,7 +117,7 @@
         },
         {
           "DocsId": "M:Azure.Security.KeyVault.Administration.KeyVaultAccessControlClient.GetRoleAssignmentAsync(Azure.Security.KeyVault.Administration.KeyVaultRoleScope,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/69da788a95d26bf45d259a7050700e29eec06c7a/sdk/keyvault/Azure.Security.KeyVault.Administration/src/Generated/KeyVaultAccessControlClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/69da788a95d26bf45d259a7050700e29eec06c7a/sdk/keyvault/Azure.Security.KeyVault.Administration/src/KeyVaultAccessControlClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.KeyVault.Administration.KeyVaultAccessControlClient.DeleteRoleAssignment(Azure.Security.KeyVault.Administration.KeyVaultRoleScope,System.String,System.Threading.CancellationToken)",

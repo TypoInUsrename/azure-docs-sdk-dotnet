@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.AI.Agents.Persistent",
   "GUID": "E85C86C8B31C4653BC842B8E66838403FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -1205,7 +1205,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.PersistentAgentsAdministrationClient.CreateAgentAsync(System.String,System.String,System.String,System.String,System.Collections.Generic.IEnumerable{Azure.AI.Agents.Persistent.ToolDefinition},Azure.AI.Agents.Persistent.ToolResources,System.Nullable{System.Single},System.Nullable{System.Single},System.BinaryData,System.Collections.Generic.IReadOnlyDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/PersistentAgentsAdministrationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/PersistentAgentsAdministrationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.PersistentAgentsAdministrationClient.CreateAgent(System.String,System.String,System.String,System.String,System.Collections.Generic.IEnumerable{Azure.AI.Agents.Persistent.ToolDefinition},Azure.AI.Agents.Persistent.ToolResources,System.Nullable{System.Single},System.Nullable{System.Single},System.BinaryData,System.Collections.Generic.IReadOnlyDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -1213,7 +1213,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.PersistentAgentsAdministrationClient.GetAgentAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/PersistentAgentsAdministrationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/PersistentAgentsAdministrationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.PersistentAgentsAdministrationClient.GetAgent(System.String,System.Threading.CancellationToken)",
@@ -1221,7 +1221,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.PersistentAgentsAdministrationClient.UpdateAgentAsync(System.String,System.String,System.String,System.String,System.String,System.Collections.Generic.IEnumerable{Azure.AI.Agents.Persistent.ToolDefinition},Azure.AI.Agents.Persistent.ToolResources,System.Nullable{System.Single},System.Nullable{System.Single},System.BinaryData,System.Collections.Generic.IReadOnlyDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/PersistentAgentsAdministrationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/PersistentAgentsAdministrationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.PersistentAgentsAdministrationClient.UpdateAgent(System.String,System.String,System.String,System.String,System.String,System.Collections.Generic.IEnumerable{Azure.AI.Agents.Persistent.ToolDefinition},Azure.AI.Agents.Persistent.ToolResources,System.Nullable{System.Single},System.Nullable{System.Single},System.BinaryData,System.Collections.Generic.IReadOnlyDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -1349,7 +1349,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.PersistentAgentsFiles.UploadFileAsync(Azure.Core.RequestContent,System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/PersistentAgentsFiles.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/PersistentAgentsFiles.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.PersistentAgentsFiles.UploadFile(Azure.Core.RequestContent,System.String,Azure.RequestContext)",
@@ -1357,7 +1357,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.PersistentAgentsFiles.GetFileAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/PersistentAgentsFiles.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/PersistentAgentsFiles.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.PersistentAgentsFiles.GetFile(System.String,System.Threading.CancellationToken)",
@@ -1365,7 +1365,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.PersistentAgentsFiles.GetFileAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/PersistentAgentsFiles.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/PersistentAgentsFiles.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.PersistentAgentsFiles.GetFile(System.String,Azure.RequestContext)",
@@ -1373,7 +1373,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.PersistentAgentsFiles.GetFileContentAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/PersistentAgentsFiles.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/PersistentAgentsFiles.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.PersistentAgentsFiles.GetFileContent(System.String,System.Threading.CancellationToken)",
@@ -1381,7 +1381,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.PersistentAgentsFiles.GetFileContentAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/PersistentAgentsFiles.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/PersistentAgentsFiles.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.PersistentAgentsFiles.GetFileContent(System.String,Azure.RequestContext)",
@@ -3200,7 +3200,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.ThreadMessages.CreateMessageAsync(System.String,Azure.AI.Agents.Persistent.MessageRole,System.BinaryData,System.Collections.Generic.IEnumerable{Azure.AI.Agents.Persistent.MessageAttachment},System.Collections.Generic.IReadOnlyDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/ThreadMessages.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/ThreadMessages.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.ThreadMessages.CreateMessage(System.String,Azure.AI.Agents.Persistent.MessageRole,System.BinaryData,System.Collections.Generic.IEnumerable{Azure.AI.Agents.Persistent.MessageAttachment},System.Collections.Generic.IReadOnlyDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -3208,7 +3208,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.ThreadMessages.GetMessageAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/ThreadMessages.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/ThreadMessages.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.ThreadMessages.GetMessage(System.String,System.String,System.Threading.CancellationToken)",
@@ -3216,7 +3216,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.ThreadMessages.GetMessageAsync(System.String,System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/ThreadMessages.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/ThreadMessages.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.ThreadMessages.GetMessage(System.String,System.String,Azure.RequestContext)",
@@ -3224,7 +3224,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.ThreadMessages.UpdateMessageAsync(System.String,System.String,System.Collections.Generic.IReadOnlyDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/ThreadMessages.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/ThreadMessages.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.ThreadMessages.UpdateMessage(System.String,System.String,System.Collections.Generic.IReadOnlyDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -3232,7 +3232,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.ThreadMessages.UpdateMessageAsync(System.String,System.String,Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/ThreadMessages.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/ThreadMessages.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.ThreadMessages.UpdateMessage(System.String,System.String,Azure.Core.RequestContent,Azure.RequestContext)",
@@ -3544,7 +3544,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.ThreadRuns.GetRunAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/ThreadRuns.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/ThreadRuns.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.ThreadRuns.GetRun(System.String,System.String,System.Threading.CancellationToken)",
@@ -3552,7 +3552,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.ThreadRuns.UpdateRunAsync(System.String,System.String,System.Collections.Generic.IReadOnlyDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/ThreadRuns.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/ThreadRuns.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.ThreadRuns.UpdateRun(System.String,System.String,System.Collections.Generic.IReadOnlyDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -3560,7 +3560,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.ThreadRuns.UpdateRunAsync(System.String,System.String,Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/ThreadRuns.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/ThreadRuns.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.ThreadRuns.UpdateRun(System.String,System.String,Azure.Core.RequestContent,Azure.RequestContext)",
@@ -3568,7 +3568,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.ThreadRuns.SubmitToolOutputsToRunAsync(System.String,System.String,System.Collections.Generic.IEnumerable{Azure.AI.Agents.Persistent.StructuredToolOutput},System.Collections.Generic.IEnumerable{Azure.AI.Agents.Persistent.ToolApproval},System.Nullable{System.Boolean},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/ThreadRuns.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/ThreadRuns.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.ThreadRuns.SubmitToolOutputsToRun(System.String,System.String,System.Collections.Generic.IEnumerable{Azure.AI.Agents.Persistent.StructuredToolOutput},System.Collections.Generic.IEnumerable{Azure.AI.Agents.Persistent.ToolApproval},System.Nullable{System.Boolean},System.Threading.CancellationToken)",
@@ -3576,7 +3576,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.ThreadRuns.CancelRunAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/ThreadRuns.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/ThreadRuns.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.ThreadRuns.CancelRun(System.String,System.String,System.Threading.CancellationToken)",
@@ -3584,7 +3584,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.ThreadRuns.CancelRunAsync(System.String,System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/ThreadRuns.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/ThreadRuns.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.ThreadRuns.CancelRun(System.String,System.String,Azure.RequestContext)",
@@ -3630,7 +3630,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.Threads.CreateThreadAsync(System.Collections.Generic.IEnumerable{Azure.AI.Agents.Persistent.ThreadMessageOptions},Azure.AI.Agents.Persistent.ToolResources,System.Collections.Generic.IReadOnlyDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/Threads.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/Threads.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.Threads.CreateThread(System.Collections.Generic.IEnumerable{Azure.AI.Agents.Persistent.ThreadMessageOptions},Azure.AI.Agents.Persistent.ToolResources,System.Collections.Generic.IReadOnlyDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -3638,7 +3638,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.Threads.GetThreadAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/Threads.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/Threads.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.Threads.GetThread(System.String,System.Threading.CancellationToken)",
@@ -3646,7 +3646,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.Threads.GetThreadAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/Threads.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/Threads.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.Threads.GetThread(System.String,Azure.RequestContext)",
@@ -3654,7 +3654,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.Threads.UpdateThreadAsync(System.String,Azure.AI.Agents.Persistent.ToolResources,System.Collections.Generic.IReadOnlyDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/Threads.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/Threads.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.Threads.UpdateThread(System.String,Azure.AI.Agents.Persistent.ToolResources,System.Collections.Generic.IReadOnlyDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -3662,7 +3662,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.Threads.UpdateThreadAsync(System.String,Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/Threads.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/Threads.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.Threads.UpdateThread(System.String,Azure.Core.RequestContent,Azure.RequestContext)",
@@ -3822,7 +3822,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.VectorStores.CreateVectorStoreAsync(System.Collections.Generic.IEnumerable{System.String},System.String,Azure.AI.Agents.Persistent.VectorStoreConfiguration,Azure.AI.Agents.Persistent.VectorStoreExpirationPolicy,Azure.AI.Agents.Persistent.VectorStoreChunkingStrategy,System.Collections.Generic.IReadOnlyDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/VectorStores.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/VectorStores.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.VectorStores.CreateVectorStore(System.Collections.Generic.IEnumerable{System.String},System.String,Azure.AI.Agents.Persistent.VectorStoreConfiguration,Azure.AI.Agents.Persistent.VectorStoreExpirationPolicy,Azure.AI.Agents.Persistent.VectorStoreChunkingStrategy,System.Collections.Generic.IReadOnlyDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -3830,7 +3830,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.VectorStores.CreateVectorStoreAsync(Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/VectorStores.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/VectorStores.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.VectorStores.CreateVectorStore(Azure.Core.RequestContent,Azure.RequestContext)",
@@ -3838,7 +3838,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.VectorStores.GetVectorStoreAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/VectorStores.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/VectorStores.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.VectorStores.GetVectorStore(System.String,System.Threading.CancellationToken)",
@@ -3846,7 +3846,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.VectorStores.GetVectorStoreAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/VectorStores.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/VectorStores.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.VectorStores.GetVectorStore(System.String,Azure.RequestContext)",
@@ -3854,7 +3854,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.VectorStores.ModifyVectorStoreAsync(System.String,System.String,Azure.AI.Agents.Persistent.VectorStoreExpirationPolicy,System.Collections.Generic.IReadOnlyDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/VectorStores.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/VectorStores.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.VectorStores.ModifyVectorStore(System.String,System.String,Azure.AI.Agents.Persistent.VectorStoreExpirationPolicy,System.Collections.Generic.IReadOnlyDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -3862,7 +3862,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.VectorStores.ModifyVectorStoreAsync(System.String,Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Custom/VectorStores.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/be82795b15f061aa3354b17f25226b5cf1177f25/sdk/ai/Azure.AI.Agents.Persistent/src/Generated/VectorStores.cs"
         },
         {
           "DocsId": "M:Azure.AI.Agents.Persistent.VectorStores.ModifyVectorStore(System.String,Azure.Core.RequestContent,Azure.RequestContext)",

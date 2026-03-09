@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.SecurityCenter",
   "GUID": "13E835B026E146C3B27E20043F2E1B91FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -31,7 +31,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecurityComplianceAsync(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecurityCompliance(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
@@ -43,7 +43,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetGovernanceRuleAsync(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetGovernanceRule(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
@@ -55,7 +55,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetDefenderForStorageSettingAsync(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,Azure.ResourceManager.SecurityCenter.Models.DefenderForStorageSettingName,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetDefenderForStorageSetting(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,Azure.ResourceManager.SecurityCenter.Models.DefenderForStorageSettingName,System.Threading.CancellationToken)",
@@ -67,7 +67,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSqlVulnerabilityAssessmentBaselineRuleAsync(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Guid,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSqlVulnerabilityAssessmentBaselineRule(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Guid,System.Threading.CancellationToken)",
@@ -79,7 +79,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSqlVulnerabilityAssessmentScanAsync(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Guid,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSqlVulnerabilityAssessmentScan(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Guid,System.Threading.CancellationToken)",
@@ -91,7 +91,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecurityHealthReportAsync(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecurityHealthReport(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
@@ -103,7 +103,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetComplianceResultAsync(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetComplianceResult(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
@@ -119,7 +119,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetDeviceSecurityGroupAsync(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetDeviceSecurityGroup(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
@@ -131,7 +131,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecurityAssessmentAsync(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Nullable{Azure.ResourceManager.SecurityCenter.Models.SecurityAssessmentODataExpand},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecurityAssessment(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,System.String,System.Nullable{Azure.ResourceManager.SecurityCenter.Models.SecurityAssessmentODataExpand},System.Threading.CancellationToken)",
@@ -139,7 +139,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.CreateOrUpdateInformationProtectionPolicyAsync(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,Azure.ResourceManager.SecurityCenter.Models.InformationProtectionPolicyName,Azure.ResourceManager.SecurityCenter.Models.InformationProtectionPolicy,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.CreateOrUpdateInformationProtectionPolicy(Azure.ResourceManager.ArmClient,Azure.Core.ResourceIdentifier,Azure.ResourceManager.SecurityCenter.Models.InformationProtectionPolicyName,Azure.ResourceManager.SecurityCenter.Models.InformationProtectionPolicy,System.Threading.CancellationToken)",
@@ -403,7 +403,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetResourceGroupSecurityTaskAsync(Azure.ResourceManager.Resources.ResourceGroupResource,Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetResourceGroupSecurityTask(Azure.ResourceManager.Resources.ResourceGroupResource,Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
@@ -415,7 +415,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecurityAutomationAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecurityAutomation(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -427,7 +427,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSoftwareInventoryAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSoftwareInventory(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -439,7 +439,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetCustomAssessmentAutomationAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetCustomAssessmentAutomation(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -451,7 +451,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetCustomEntityStoreAssignmentAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetCustomEntityStoreAssignment(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -463,7 +463,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecurityConnectorAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecurityConnector(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -475,7 +475,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetIotSecuritySolutionAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetIotSecuritySolution(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -487,7 +487,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetAdaptiveNetworkHardeningAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetAdaptiveNetworkHardening(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -499,7 +499,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetJitNetworkAccessPolicyAsync(Azure.ResourceManager.Resources.ResourceGroupResource,Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetJitNetworkAccessPolicy(Azure.ResourceManager.Resources.ResourceGroupResource,Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
@@ -511,7 +511,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetServerVulnerabilityAssessmentAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetServerVulnerabilityAssessment(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -523,7 +523,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetResourceGroupSecurityAlertAsync(Azure.ResourceManager.Resources.ResourceGroupResource,Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetResourceGroupSecurityAlert(Azure.ResourceManager.Resources.ResourceGroupResource,Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
@@ -535,7 +535,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecurityCenterApiCollectionAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecurityCenterApiCollection(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)",
@@ -543,7 +543,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetAllowedConnectionAsync(Azure.ResourceManager.Resources.ResourceGroupResource,Azure.Core.AzureLocation,Azure.ResourceManager.SecurityCenter.Models.SecurityCenterConnectionType,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetAllowedConnection(Azure.ResourceManager.Resources.ResourceGroupResource,Azure.Core.AzureLocation,Azure.ResourceManager.SecurityCenter.Models.SecurityCenterConnectionType,System.Threading.CancellationToken)",
@@ -551,7 +551,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetDiscoveredSecuritySolutionAsync(Azure.ResourceManager.Resources.ResourceGroupResource,Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetDiscoveredSecuritySolution(Azure.ResourceManager.Resources.ResourceGroupResource,Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
@@ -559,7 +559,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetExternalSecuritySolutionAsync(Azure.ResourceManager.Resources.ResourceGroupResource,Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetExternalSecuritySolution(Azure.ResourceManager.Resources.ResourceGroupResource,Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
@@ -575,7 +575,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecuritySolutionAsync(Azure.ResourceManager.Resources.ResourceGroupResource,Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecuritySolution(Azure.ResourceManager.Resources.ResourceGroupResource,Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
@@ -583,7 +583,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetTopologyAsync(Azure.ResourceManager.Resources.ResourceGroupResource,Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetTopology(Azure.ResourceManager.Resources.ResourceGroupResource,Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
@@ -611,7 +611,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecurityCenterLocationAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecurityCenterLocation(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.Threading.CancellationToken)",
@@ -623,7 +623,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetAutoProvisioningSettingAsync(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetAutoProvisioningSetting(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.Threading.CancellationToken)",
@@ -635,7 +635,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecurityWorkspaceSettingAsync(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecurityWorkspaceSetting(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.Threading.CancellationToken)",
@@ -647,7 +647,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecurityAlertsSuppressionRuleAsync(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecurityAlertsSuppressionRule(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.Threading.CancellationToken)",
@@ -659,7 +659,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetRegulatoryComplianceStandardAsync(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetRegulatoryComplianceStandard(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.Threading.CancellationToken)",
@@ -671,7 +671,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecurityCloudConnectorAsync(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecurityCloudConnector(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.Threading.CancellationToken)",
@@ -683,7 +683,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecurityContactAsync(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecurityContact(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.Threading.CancellationToken)",
@@ -695,7 +695,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSubscriptionSecurityApplicationAsync(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSubscriptionSecurityApplication(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.Threading.CancellationToken)",
@@ -707,7 +707,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecureScoreAsync(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecureScore(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.Threading.CancellationToken)",
@@ -719,7 +719,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSubscriptionAssessmentMetadataAsync(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSubscriptionAssessmentMetadata(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.Threading.CancellationToken)",
@@ -731,7 +731,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecuritySettingAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.ResourceManager.SecurityCenter.Models.SecuritySettingName,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecuritySetting(Azure.ResourceManager.Resources.SubscriptionResource,Azure.ResourceManager.SecurityCenter.Models.SecuritySettingName,System.Threading.CancellationToken)",
@@ -743,7 +743,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecurityCenterPricingAsync(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetSecurityCenterPricing(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.Threading.CancellationToken)",
@@ -755,7 +755,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetServerVulnerabilityAssessmentsSettingAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.ResourceManager.SecurityCenter.Models.ServerVulnerabilityAssessmentsSettingKindName,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetServerVulnerabilityAssessmentsSetting(Azure.ResourceManager.Resources.SubscriptionResource,Azure.ResourceManager.SecurityCenter.Models.ServerVulnerabilityAssessmentsSettingKindName,System.Threading.CancellationToken)",
@@ -811,7 +811,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetMdeOnboardingAsync(Azure.ResourceManager.Resources.SubscriptionResource,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetMdeOnboarding(Azure.ResourceManager.Resources.SubscriptionResource,System.Threading.CancellationToken)",
@@ -939,7 +939,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetTenantAssessmentMetadataAsync(Azure.ResourceManager.Resources.TenantResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/SecurityCenterExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/SecurityCenterExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityCenterExtensions.GetTenantAssessmentMetadata(Azure.ResourceManager.Resources.TenantResource,System.String,System.Threading.CancellationToken)",
@@ -1273,7 +1273,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityConnectorResource.GetSecurityConnectorApplicationAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/SecurityConnectorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/SecurityConnectorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityConnectorResource.GetSecurityConnectorApplication(System.String,System.Threading.CancellationToken)",
@@ -1285,7 +1285,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityConnectorResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/SecurityConnectorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/SecurityConnectorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityConnectorResource.Get(System.Threading.CancellationToken)",
@@ -1293,7 +1293,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityConnectorResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/SecurityConnectorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/SecurityConnectorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityConnectorResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -1301,7 +1301,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityConnectorResource.UpdateAsync(Azure.ResourceManager.SecurityCenter.SecurityConnectorData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/SecurityConnectorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/SecurityConnectorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityConnectorResource.Update(Azure.ResourceManager.SecurityCenter.SecurityConnectorData,System.Threading.CancellationToken)",
@@ -1309,7 +1309,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityConnectorResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/SecurityConnectorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/SecurityConnectorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityConnectorResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -1317,7 +1317,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityConnectorResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/SecurityConnectorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/SecurityConnectorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityConnectorResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -1325,7 +1325,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityConnectorResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/SecurityConnectorResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/SecurityConnectorResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SecurityConnectorResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -1391,7 +1391,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SqlVulnerabilityAssessmentBaselineRuleCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,System.Guid,Azure.ResourceManager.SecurityCenter.Models.SqlVulnerabilityAssessmentBaselineRuleCreateOrUpdateContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/SqlVulnerabilityAssessmentBaselineRuleCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/SqlVulnerabilityAssessmentBaselineRuleCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SqlVulnerabilityAssessmentBaselineRuleCollection.CreateOrUpdate(Azure.WaitUntil,System.String,System.Guid,Azure.ResourceManager.SecurityCenter.Models.SqlVulnerabilityAssessmentBaselineRuleCreateOrUpdateContent,System.Threading.CancellationToken)",
@@ -1399,7 +1399,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SqlVulnerabilityAssessmentBaselineRuleCollection.GetAsync(System.String,System.Guid,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/SqlVulnerabilityAssessmentBaselineRuleCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/SqlVulnerabilityAssessmentBaselineRuleCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SqlVulnerabilityAssessmentBaselineRuleCollection.Get(System.String,System.Guid,System.Threading.CancellationToken)",
@@ -1415,7 +1415,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SqlVulnerabilityAssessmentBaselineRuleCollection.ExistsAsync(System.String,System.Guid,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/SqlVulnerabilityAssessmentBaselineRuleCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/SqlVulnerabilityAssessmentBaselineRuleCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SqlVulnerabilityAssessmentBaselineRuleCollection.Exists(System.String,System.Guid,System.Threading.CancellationToken)",
@@ -1423,7 +1423,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SqlVulnerabilityAssessmentBaselineRuleCollection.GetIfExistsAsync(System.String,System.Guid,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/SqlVulnerabilityAssessmentBaselineRuleCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/SqlVulnerabilityAssessmentBaselineRuleCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.SqlVulnerabilityAssessmentBaselineRuleCollection.GetIfExists(System.String,System.Guid,System.Threading.CancellationToken)",
@@ -29539,7 +29539,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterArmClient.GetSecurityComplianceAsync(Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/MockableSecurityCenterArmClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/MockableSecurityCenterArmClient.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterArmClient.GetSecurityCompliance(Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
@@ -29551,7 +29551,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterArmClient.GetGovernanceRuleAsync(Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/MockableSecurityCenterArmClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/MockableSecurityCenterArmClient.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterArmClient.GetGovernanceRule(Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
@@ -29563,7 +29563,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterArmClient.GetDefenderForStorageSettingAsync(Azure.Core.ResourceIdentifier,Azure.ResourceManager.SecurityCenter.Models.DefenderForStorageSettingName,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/MockableSecurityCenterArmClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/MockableSecurityCenterArmClient.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterArmClient.GetDefenderForStorageSetting(Azure.Core.ResourceIdentifier,Azure.ResourceManager.SecurityCenter.Models.DefenderForStorageSettingName,System.Threading.CancellationToken)",
@@ -29575,7 +29575,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterArmClient.GetSqlVulnerabilityAssessmentBaselineRuleAsync(Azure.Core.ResourceIdentifier,System.String,System.Guid,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/MockableSecurityCenterArmClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/MockableSecurityCenterArmClient.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterArmClient.GetSqlVulnerabilityAssessmentBaselineRule(Azure.Core.ResourceIdentifier,System.String,System.Guid,System.Threading.CancellationToken)",
@@ -29587,7 +29587,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterArmClient.GetSqlVulnerabilityAssessmentScanAsync(Azure.Core.ResourceIdentifier,System.String,System.Guid,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/MockableSecurityCenterArmClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/MockableSecurityCenterArmClient.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterArmClient.GetSqlVulnerabilityAssessmentScan(Azure.Core.ResourceIdentifier,System.String,System.Guid,System.Threading.CancellationToken)",
@@ -29599,7 +29599,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterArmClient.GetSecurityHealthReportAsync(Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/MockableSecurityCenterArmClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/MockableSecurityCenterArmClient.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterArmClient.GetSecurityHealthReport(Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
@@ -29611,7 +29611,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterArmClient.GetComplianceResultAsync(Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/MockableSecurityCenterArmClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/MockableSecurityCenterArmClient.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterArmClient.GetComplianceResult(Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
@@ -29627,7 +29627,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterArmClient.GetDeviceSecurityGroupAsync(Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/MockableSecurityCenterArmClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/MockableSecurityCenterArmClient.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterArmClient.GetDeviceSecurityGroup(Azure.Core.ResourceIdentifier,System.String,System.Threading.CancellationToken)",
@@ -29639,7 +29639,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterArmClient.GetSecurityAssessmentAsync(Azure.Core.ResourceIdentifier,System.String,System.Nullable{Azure.ResourceManager.SecurityCenter.Models.SecurityAssessmentODataExpand},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/MockableSecurityCenterArmClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/MockableSecurityCenterArmClient.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterArmClient.GetSecurityAssessment(Azure.Core.ResourceIdentifier,System.String,System.Nullable{Azure.ResourceManager.SecurityCenter.Models.SecurityAssessmentODataExpand},System.Threading.CancellationToken)",
@@ -29647,7 +29647,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterArmClient.CreateOrUpdateInformationProtectionPolicyAsync(Azure.Core.ResourceIdentifier,Azure.ResourceManager.SecurityCenter.Models.InformationProtectionPolicyName,Azure.ResourceManager.SecurityCenter.Models.InformationProtectionPolicy,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/MockableSecurityCenterArmClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/MockableSecurityCenterArmClient.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterArmClient.CreateOrUpdateInformationProtectionPolicy(Azure.Core.ResourceIdentifier,Azure.ResourceManager.SecurityCenter.Models.InformationProtectionPolicyName,Azure.ResourceManager.SecurityCenter.Models.InformationProtectionPolicy,System.Threading.CancellationToken)",
@@ -29933,7 +29933,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetSecurityCenterLocationAsync(Azure.Core.AzureLocation,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/MockableSecurityCenterSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/MockableSecurityCenterSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetSecurityCenterLocation(Azure.Core.AzureLocation,System.Threading.CancellationToken)",
@@ -29945,7 +29945,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetAutoProvisioningSettingAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/MockableSecurityCenterSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/MockableSecurityCenterSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetAutoProvisioningSetting(System.String,System.Threading.CancellationToken)",
@@ -29957,7 +29957,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetSecurityWorkspaceSettingAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/MockableSecurityCenterSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/MockableSecurityCenterSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetSecurityWorkspaceSetting(System.String,System.Threading.CancellationToken)",
@@ -29969,7 +29969,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetSecurityAlertsSuppressionRuleAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/MockableSecurityCenterSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/MockableSecurityCenterSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetSecurityAlertsSuppressionRule(System.String,System.Threading.CancellationToken)",
@@ -29981,7 +29981,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetRegulatoryComplianceStandardAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/MockableSecurityCenterSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/MockableSecurityCenterSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetRegulatoryComplianceStandard(System.String,System.Threading.CancellationToken)",
@@ -29993,7 +29993,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetSecurityCloudConnectorAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/MockableSecurityCenterSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/MockableSecurityCenterSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetSecurityCloudConnector(System.String,System.Threading.CancellationToken)",
@@ -30005,7 +30005,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetSecurityContactAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/MockableSecurityCenterSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/MockableSecurityCenterSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetSecurityContact(System.String,System.Threading.CancellationToken)",
@@ -30017,7 +30017,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetSubscriptionSecurityApplicationAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/MockableSecurityCenterSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/MockableSecurityCenterSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetSubscriptionSecurityApplication(System.String,System.Threading.CancellationToken)",
@@ -30029,7 +30029,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetSecureScoreAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/MockableSecurityCenterSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/MockableSecurityCenterSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetSecureScore(System.String,System.Threading.CancellationToken)",
@@ -30041,7 +30041,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetSubscriptionAssessmentMetadataAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/MockableSecurityCenterSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/MockableSecurityCenterSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetSubscriptionAssessmentMetadata(System.String,System.Threading.CancellationToken)",
@@ -30053,7 +30053,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetSecuritySettingAsync(Azure.ResourceManager.SecurityCenter.Models.SecuritySettingName,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/MockableSecurityCenterSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/MockableSecurityCenterSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetSecuritySetting(Azure.ResourceManager.SecurityCenter.Models.SecuritySettingName,System.Threading.CancellationToken)",
@@ -30065,7 +30065,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetSecurityCenterPricingAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/MockableSecurityCenterSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/MockableSecurityCenterSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetSecurityCenterPricing(System.String,System.Threading.CancellationToken)",
@@ -30077,7 +30077,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetServerVulnerabilityAssessmentsSettingAsync(Azure.ResourceManager.SecurityCenter.Models.ServerVulnerabilityAssessmentsSettingKindName,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/MockableSecurityCenterSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/MockableSecurityCenterSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetServerVulnerabilityAssessmentsSetting(Azure.ResourceManager.SecurityCenter.Models.ServerVulnerabilityAssessmentsSettingKindName,System.Threading.CancellationToken)",
@@ -30133,7 +30133,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetMdeOnboardingAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Custom/Extensions/MockableSecurityCenterSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5f1ed9c4dbc78696ae7d9bf8ca977ddc11fe3c69/sdk/securitycenter/Azure.ResourceManager.SecurityCenter/src/Generated/Extensions/MockableSecurityCenterSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.SecurityCenter.Mocking.MockableSecurityCenterSubscriptionResource.GetMdeOnboarding(System.Threading.CancellationToken)",

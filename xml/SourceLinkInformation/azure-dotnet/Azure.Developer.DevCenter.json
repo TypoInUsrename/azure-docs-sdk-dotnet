@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.Developer.DevCenter",
   "GUID": "4BF40A9D854F48C8BD745A0F24FA0553FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -57,7 +57,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DeploymentEnvironmentsClient.GetEnvironmentAsync(System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DeploymentEnvironmentsClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DeploymentEnvironmentsClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DeploymentEnvironmentsClient.GetEnvironment(System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -65,7 +65,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DeploymentEnvironmentsClient.GetEnvironmentAsync(System.String,System.String,System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DeploymentEnvironmentsClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DeploymentEnvironmentsClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DeploymentEnvironmentsClient.GetEnvironment(System.String,System.String,System.String,Azure.RequestContext)",
@@ -73,7 +73,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DeploymentEnvironmentsClient.GetCatalogAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DeploymentEnvironmentsClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DeploymentEnvironmentsClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DeploymentEnvironmentsClient.GetCatalog(System.String,System.String,System.Threading.CancellationToken)",
@@ -81,7 +81,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DeploymentEnvironmentsClient.GetCatalogAsync(System.String,System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DeploymentEnvironmentsClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DeploymentEnvironmentsClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DeploymentEnvironmentsClient.GetCatalog(System.String,System.String,Azure.RequestContext)",
@@ -89,7 +89,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DeploymentEnvironmentsClient.GetEnvironmentDefinitionAsync(System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DeploymentEnvironmentsClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DeploymentEnvironmentsClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DeploymentEnvironmentsClient.GetEnvironmentDefinition(System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -97,7 +97,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DeploymentEnvironmentsClient.GetEnvironmentDefinitionAsync(System.String,System.String,System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DeploymentEnvironmentsClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DeploymentEnvironmentsClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DeploymentEnvironmentsClient.GetEnvironmentDefinition(System.String,System.String,System.String,Azure.RequestContext)",
@@ -201,7 +201,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DeploymentEnvironmentsClient.CreateOrUpdateEnvironmentAsync(Azure.WaitUntil,System.String,System.String,System.String,Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DeploymentEnvironmentsClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DeploymentEnvironmentsClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DeploymentEnvironmentsClient.CreateOrUpdateEnvironment(Azure.WaitUntil,System.String,System.String,System.String,Azure.Core.RequestContent,Azure.RequestContext)",
@@ -209,7 +209,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DeploymentEnvironmentsClient.DeleteEnvironmentAsync(Azure.WaitUntil,System.String,System.String,System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DeploymentEnvironmentsClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DeploymentEnvironmentsClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DeploymentEnvironmentsClient.DeleteEnvironment(Azure.WaitUntil,System.String,System.String,System.String,Azure.RequestContext)",
@@ -247,7 +247,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.GetPoolAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DevBoxesClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DevBoxesClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.GetPool(System.String,System.String,System.Threading.CancellationToken)",
@@ -255,7 +255,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.GetPoolAsync(System.String,System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DevBoxesClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DevBoxesClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.GetPool(System.String,System.String,Azure.RequestContext)",
@@ -263,7 +263,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.GetScheduleAsync(System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DevBoxesClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DevBoxesClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.GetSchedule(System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -271,7 +271,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.GetScheduleAsync(System.String,System.String,System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DevBoxesClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DevBoxesClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.GetSchedule(System.String,System.String,System.String,Azure.RequestContext)",
@@ -279,7 +279,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.GetDevBoxAsync(System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DevBoxesClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DevBoxesClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.GetDevBox(System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -287,7 +287,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.GetDevBoxAsync(System.String,System.String,System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DevBoxesClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DevBoxesClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.GetDevBox(System.String,System.String,System.String,Azure.RequestContext)",
@@ -295,7 +295,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.GetRemoteConnectionAsync(System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DevBoxesClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DevBoxesClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.GetRemoteConnection(System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -303,7 +303,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.GetRemoteConnectionAsync(System.String,System.String,System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DevBoxesClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DevBoxesClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.GetRemoteConnection(System.String,System.String,System.String,Azure.RequestContext)",
@@ -311,7 +311,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.GetDevBoxActionAsync(System.String,System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DevBoxesClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DevBoxesClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.GetDevBoxAction(System.String,System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -319,7 +319,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.GetDevBoxActionAsync(System.String,System.String,System.String,System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DevBoxesClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DevBoxesClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.GetDevBoxAction(System.String,System.String,System.String,System.String,Azure.RequestContext)",
@@ -327,7 +327,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.SkipActionAsync(System.String,System.String,System.String,System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DevBoxesClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DevBoxesClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.SkipAction(System.String,System.String,System.String,System.String,Azure.RequestContext)",
@@ -335,7 +335,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.DelayActionAsync(System.String,System.String,System.String,System.String,System.DateTimeOffset,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DevBoxesClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DevBoxesClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.DelayAction(System.String,System.String,System.String,System.String,System.DateTimeOffset,System.Threading.CancellationToken)",
@@ -343,7 +343,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.DelayActionAsync(System.String,System.String,System.String,System.String,System.DateTimeOffset,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DevBoxesClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DevBoxesClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.DelayAction(System.String,System.String,System.String,System.String,System.DateTimeOffset,Azure.RequestContext)",
@@ -463,7 +463,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.CreateDevBoxAsync(Azure.WaitUntil,System.String,System.String,System.String,Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DevBoxesClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DevBoxesClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.CreateDevBox(Azure.WaitUntil,System.String,System.String,System.String,Azure.Core.RequestContent,Azure.RequestContext)",
@@ -471,7 +471,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.DeleteDevBoxAsync(Azure.WaitUntil,System.String,System.String,System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DevBoxesClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DevBoxesClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.DeleteDevBox(Azure.WaitUntil,System.String,System.String,System.String,Azure.RequestContext)",
@@ -479,7 +479,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.StartDevBoxAsync(Azure.WaitUntil,System.String,System.String,System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DevBoxesClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DevBoxesClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.StartDevBox(Azure.WaitUntil,System.String,System.String,System.String,Azure.RequestContext)",
@@ -487,7 +487,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.StopDevBoxAsync(Azure.WaitUntil,System.String,System.String,System.String,System.Nullable{System.Boolean},Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DevBoxesClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DevBoxesClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.StopDevBox(Azure.WaitUntil,System.String,System.String,System.String,System.Nullable{System.Boolean},Azure.RequestContext)",
@@ -495,7 +495,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.RestartDevBoxAsync(Azure.WaitUntil,System.String,System.String,System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DevBoxesClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DevBoxesClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevBoxesClient.RestartDevBox(Azure.WaitUntil,System.String,System.String,System.String,Azure.RequestContext)",
@@ -533,7 +533,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevCenterClient.GetProjectAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DevCenterClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DevCenterClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevCenterClient.GetProject(System.String,System.Threading.CancellationToken)",
@@ -541,7 +541,7 @@
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevCenterClient.GetProjectAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Custom/DevCenterClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/40fa89c3a181258636608c3363f8d839b3477ad2/sdk/devcenter/Azure.Developer.DevCenter/src/Generated/DevCenterClient.cs"
         },
         {
           "DocsId": "M:Azure.Developer.DevCenter.DevCenterClient.GetProject(System.String,Azure.RequestContext)",

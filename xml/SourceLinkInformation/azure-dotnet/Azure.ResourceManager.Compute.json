@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.Compute",
   "GUID": "437087B84B1F4454AC6B1F1E465D157FFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -105,7 +105,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.CloudServiceRoleInstanceResource.GetAsync(System.Nullable{Azure.ResourceManager.Compute.Models.InstanceViewType},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/CloudServiceRoleInstanceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/CloudServiceRoleInstanceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.CloudServiceRoleInstanceResource.Get(System.Nullable{Azure.ResourceManager.Compute.Models.InstanceViewType},System.Threading.CancellationToken)",
@@ -113,7 +113,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.CloudServiceRoleInstanceResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/CloudServiceRoleInstanceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/CloudServiceRoleInstanceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.CloudServiceRoleInstanceResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -121,7 +121,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.CloudServiceRoleInstanceResource.GetInstanceViewAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/CloudServiceRoleInstanceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/CloudServiceRoleInstanceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.CloudServiceRoleInstanceResource.GetInstanceView(System.Threading.CancellationToken)",
@@ -129,7 +129,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.CloudServiceRoleInstanceResource.RestartAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/CloudServiceRoleInstanceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/CloudServiceRoleInstanceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.CloudServiceRoleInstanceResource.Restart(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -137,7 +137,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.CloudServiceRoleInstanceResource.ReimageAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/CloudServiceRoleInstanceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/CloudServiceRoleInstanceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.CloudServiceRoleInstanceResource.Reimage(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -145,7 +145,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.CloudServiceRoleInstanceResource.RebuildAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/CloudServiceRoleInstanceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/CloudServiceRoleInstanceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.CloudServiceRoleInstanceResource.Rebuild(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -153,7 +153,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.CloudServiceRoleInstanceResource.GetRemoteDesktopFileAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/CloudServiceRoleInstanceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/CloudServiceRoleInstanceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.CloudServiceRoleInstanceResource.GetRemoteDesktopFile(System.Threading.CancellationToken)",
@@ -993,7 +993,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetAvailabilitySetAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetAvailabilitySet(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -1005,7 +1005,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetCapacityReservationGroupAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Nullable{Azure.ResourceManager.Compute.Models.CapacityReservationGroupInstanceViewType},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetCapacityReservationGroup(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Nullable{Azure.ResourceManager.Compute.Models.CapacityReservationGroupInstanceViewType},System.Threading.CancellationToken)",
@@ -1017,7 +1017,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetDedicatedHostGroupAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Nullable{Azure.ResourceManager.Compute.Models.InstanceViewType},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetDedicatedHostGroup(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Nullable{Azure.ResourceManager.Compute.Models.InstanceViewType},System.Threading.CancellationToken)",
@@ -1029,7 +1029,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetDiskImageAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetDiskImage(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)",
@@ -1041,7 +1041,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetVirtualMachineScaleSetAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Nullable{Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetGetExpand},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetVirtualMachineScaleSet(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Nullable{Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetGetExpand},System.Threading.CancellationToken)",
@@ -1053,7 +1053,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetVirtualMachineAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Nullable{Azure.ResourceManager.Compute.Models.InstanceViewType},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetVirtualMachine(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Nullable{Azure.ResourceManager.Compute.Models.InstanceViewType},System.Threading.CancellationToken)",
@@ -1065,7 +1065,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetProximityPlacementGroupAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetProximityPlacementGroup(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)",
@@ -1077,7 +1077,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetRestorePointGroupAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Nullable{Azure.ResourceManager.Compute.Models.RestorePointGroupExpand},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetRestorePointGroup(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Nullable{Azure.ResourceManager.Compute.Models.RestorePointGroupExpand},System.Threading.CancellationToken)",
@@ -1089,7 +1089,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetSshPublicKeyAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetSshPublicKey(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -1101,7 +1101,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetDiskAccessAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetDiskAccess(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -1113,7 +1113,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetDiskEncryptionSetAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetDiskEncryptionSet(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -1125,7 +1125,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetManagedDiskAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetManagedDisk(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -1137,7 +1137,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetSnapshotAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetSnapshot(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -1149,7 +1149,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetGalleryAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Nullable{Azure.ResourceManager.Compute.Models.SelectPermission},System.Nullable{Azure.ResourceManager.Compute.Models.GalleryExpand},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetGallery(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Nullable{Azure.ResourceManager.Compute.Models.SelectPermission},System.Nullable{Azure.ResourceManager.Compute.Models.GalleryExpand},System.Threading.CancellationToken)",
@@ -1161,7 +1161,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetCloudServiceAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetCloudService(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -1173,7 +1173,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetVirtualMachineExtensionImageAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetVirtualMachineExtensionImage(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -1185,7 +1185,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetCloudServiceOSVersionAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetCloudServiceOSVersion(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
@@ -1197,7 +1197,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetCloudServiceOSFamilyAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetCloudServiceOSFamily(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
@@ -1269,7 +1269,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetVirtualMachineImagesEdgeZoneAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.ResourceManager.Compute.Models.SubscriptionResourceGetVirtualMachineImagesEdgeZoneOptions,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetVirtualMachineImagesEdgeZone(Azure.ResourceManager.Resources.SubscriptionResource,Azure.ResourceManager.Compute.Models.SubscriptionResourceGetVirtualMachineImagesEdgeZoneOptions,System.Threading.CancellationToken)",
@@ -1325,7 +1325,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetVirtualMachineImageAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.String,System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetVirtualMachineImage(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.String,System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -1333,7 +1333,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.ExportLogAnalyticsRequestRateByIntervalAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.WaitUntil,Azure.Core.AzureLocation,Azure.ResourceManager.Compute.Models.RequestRateByIntervalContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.ExportLogAnalyticsRequestRateByInterval(Azure.ResourceManager.Resources.SubscriptionResource,Azure.WaitUntil,Azure.Core.AzureLocation,Azure.ResourceManager.Compute.Models.RequestRateByIntervalContent,System.Threading.CancellationToken)",
@@ -1341,7 +1341,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.ExportLogAnalyticsThrottledRequestsAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.WaitUntil,Azure.Core.AzureLocation,Azure.ResourceManager.Compute.Models.ThrottledRequestsContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.ExportLogAnalyticsThrottledRequests(Azure.ResourceManager.Resources.SubscriptionResource,Azure.WaitUntil,Azure.Core.AzureLocation,Azure.ResourceManager.Compute.Models.ThrottledRequestsContent,System.Threading.CancellationToken)",
@@ -1357,7 +1357,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetVirtualMachineRunCommandAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetVirtualMachineRunCommand(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
@@ -1493,7 +1493,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetCommunityGalleryImageAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetCommunityGalleryImage(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.String,System.String,System.Threading.CancellationToken)",
@@ -1509,7 +1509,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetCommunityGalleryImageVersionAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetCommunityGalleryImageVersion(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -1533,7 +1533,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetSharedGalleryImageAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetSharedGalleryImage(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.String,System.String,System.Threading.CancellationToken)",
@@ -1549,7 +1549,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetSharedGalleryImageVersionAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/ComputeExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/ComputeExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.ComputeExtensions.GetSharedGalleryImageVersion(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -2223,7 +2223,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.SshPublicKeyResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/SshPublicKeyResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/SshPublicKeyResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.SshPublicKeyResource.Get(System.Threading.CancellationToken)",
@@ -2231,7 +2231,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.SshPublicKeyResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/SshPublicKeyResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/SshPublicKeyResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.SshPublicKeyResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -2239,7 +2239,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.SshPublicKeyResource.UpdateAsync(Azure.ResourceManager.Compute.Models.SshPublicKeyPatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/SshPublicKeyResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/SshPublicKeyResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.SshPublicKeyResource.Update(Azure.ResourceManager.Compute.Models.SshPublicKeyPatch,System.Threading.CancellationToken)",
@@ -2247,7 +2247,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.SshPublicKeyResource.GenerateKeyPairAsync(Azure.ResourceManager.Compute.Models.SshGenerateKeyPairInputContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/SshPublicKeyResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/SshPublicKeyResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.SshPublicKeyResource.GenerateKeyPair(Azure.ResourceManager.Compute.Models.SshGenerateKeyPairInputContent,System.Threading.CancellationToken)",
@@ -2255,7 +2255,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.SshPublicKeyResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/SshPublicKeyResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/SshPublicKeyResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.SshPublicKeyResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -2263,7 +2263,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.SshPublicKeyResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/SshPublicKeyResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/SshPublicKeyResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.SshPublicKeyResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -2271,7 +2271,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.SshPublicKeyResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/SshPublicKeyResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/SshPublicKeyResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.SshPublicKeyResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -2337,7 +2337,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.Compute.VirtualMachineData,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.Compute.VirtualMachineData,System.String,System.String,System.Threading.CancellationToken)",
@@ -2345,7 +2345,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineCollection.GetAsync(System.String,System.Nullable{Azure.ResourceManager.Compute.Models.InstanceViewType},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineCollection.Get(System.String,System.Nullable{Azure.ResourceManager.Compute.Models.InstanceViewType},System.Threading.CancellationToken)",
@@ -2361,7 +2361,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineCollection.ExistsAsync(System.String,System.Nullable{Azure.ResourceManager.Compute.Models.InstanceViewType},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineCollection.Exists(System.String,System.Nullable{Azure.ResourceManager.Compute.Models.InstanceViewType},System.Threading.CancellationToken)",
@@ -2369,7 +2369,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineCollection.GetIfExistsAsync(System.String,System.Nullable{Azure.ResourceManager.Compute.Models.InstanceViewType},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineCollection.GetIfExists(System.String,System.Nullable{Azure.ResourceManager.Compute.Models.InstanceViewType},System.Threading.CancellationToken)",
@@ -2703,7 +2703,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineExtensionImageResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineExtensionImageResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineExtensionImageResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineExtensionImageResource.Get(System.Threading.CancellationToken)",
@@ -2769,7 +2769,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.GetVirtualMachineRunCommandAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.GetVirtualMachineRunCommand(System.String,System.String,System.Threading.CancellationToken)",
@@ -2781,7 +2781,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.GetVirtualMachineExtensionAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.GetVirtualMachineExtension(System.String,System.String,System.Threading.CancellationToken)",
@@ -2789,7 +2789,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.GetAsync(System.Nullable{Azure.ResourceManager.Compute.Models.InstanceViewType},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.Get(System.Nullable{Azure.ResourceManager.Compute.Models.InstanceViewType},System.Threading.CancellationToken)",
@@ -2797,7 +2797,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.DeleteAsync(Azure.WaitUntil,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.Delete(Azure.WaitUntil,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
@@ -2805,7 +2805,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachinePatch,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.Update(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachinePatch,System.String,System.String,System.Threading.CancellationToken)",
@@ -2813,7 +2813,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.AssessPatchesAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.AssessPatches(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -2821,7 +2821,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.AttachDetachDataDisksAsync(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.AttachDetachDataDisksRequest,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.AttachDetachDataDisks(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.AttachDetachDataDisksRequest,System.Threading.CancellationToken)",
@@ -2829,7 +2829,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.CaptureAsync(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineCaptureContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.Capture(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineCaptureContent,System.Threading.CancellationToken)",
@@ -2837,7 +2837,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.ConvertToManagedDisksAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.ConvertToManagedDisks(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -2845,7 +2845,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.DeallocateAsync(Azure.WaitUntil,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.Deallocate(Azure.WaitUntil,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
@@ -2853,7 +2853,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.GeneralizeAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.Generalize(System.Threading.CancellationToken)",
@@ -2861,7 +2861,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.InstallPatchesAsync(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineInstallPatchesContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.InstallPatches(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineInstallPatchesContent,System.Threading.CancellationToken)",
@@ -2869,7 +2869,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.InstanceViewAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.InstanceView(System.Threading.CancellationToken)",
@@ -2877,7 +2877,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.MigrateToVirtualMachineScaleSetAsync(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.MigrateVmToVirtualMachineScaleSetContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.MigrateToVirtualMachineScaleSet(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.MigrateVmToVirtualMachineScaleSetContent,System.Threading.CancellationToken)",
@@ -2885,7 +2885,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.PerformMaintenanceAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.PerformMaintenance(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -2893,7 +2893,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.PowerOffAsync(Azure.WaitUntil,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.PowerOff(Azure.WaitUntil,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
@@ -2901,7 +2901,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.ReapplyAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.Reapply(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -2909,7 +2909,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.RedeployAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.Redeploy(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -2917,7 +2917,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.ReimageAsync(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineReimageContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.Reimage(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineReimageContent,System.Threading.CancellationToken)",
@@ -2925,7 +2925,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.RestartAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.Restart(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -2933,7 +2933,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.RetrieveBootDiagnosticsDataAsync(System.Nullable{System.Int32},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.RetrieveBootDiagnosticsData(System.Nullable{System.Int32},System.Threading.CancellationToken)",
@@ -2941,7 +2941,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.RunCommandAsync(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.RunCommandInput,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.RunCommand(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.RunCommandInput,System.Threading.CancellationToken)",
@@ -2949,7 +2949,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.SimulateEvictionAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.SimulateEviction(System.Threading.CancellationToken)",
@@ -2957,7 +2957,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.PowerOnAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.PowerOn(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -2973,7 +2973,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -2981,7 +2981,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -2989,7 +2989,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -3047,7 +3047,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.Compute.VirtualMachineScaleSetData,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.Compute.VirtualMachineScaleSetData,System.String,System.String,System.Threading.CancellationToken)",
@@ -3055,7 +3055,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetCollection.GetAsync(System.String,System.Nullable{Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetGetExpand},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetCollection.Get(System.String,System.Nullable{Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetGetExpand},System.Threading.CancellationToken)",
@@ -3071,7 +3071,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetCollection.ExistsAsync(System.String,System.Nullable{Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetGetExpand},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetCollection.Exists(System.String,System.Nullable{Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetGetExpand},System.Threading.CancellationToken)",
@@ -3079,7 +3079,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetCollection.GetIfExistsAsync(System.String,System.Nullable{Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetGetExpand},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetCollection.GetIfExists(System.String,System.Nullable{Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetGetExpand},System.Threading.CancellationToken)",
@@ -3299,7 +3299,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.GetVirtualMachineScaleSetExtensionAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.GetVirtualMachineScaleSetExtension(System.String,System.String,System.Threading.CancellationToken)",
@@ -3311,7 +3311,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.GetVirtualMachineScaleSetVmAsync(System.String,System.Nullable{Azure.ResourceManager.Compute.Models.InstanceViewType},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.GetVirtualMachineScaleSetVm(System.String,System.Nullable{Azure.ResourceManager.Compute.Models.InstanceViewType},System.Threading.CancellationToken)",
@@ -3319,7 +3319,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.GetAsync(System.Nullable{Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetGetExpand},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.Get(System.Nullable{Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetGetExpand},System.Threading.CancellationToken)",
@@ -3327,7 +3327,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.DeleteAsync(Azure.WaitUntil,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.Delete(Azure.WaitUntil,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
@@ -3335,7 +3335,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetPatch,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.Update(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetPatch,System.String,System.String,System.Threading.CancellationToken)",
@@ -3343,7 +3343,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.ApproveRollingUpgradeAsync(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetVmInstanceIds,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.ApproveRollingUpgrade(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetVmInstanceIds,System.Threading.CancellationToken)",
@@ -3351,7 +3351,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.ConvertToSinglePlacementGroupAsync(Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetConvertToSinglePlacementGroupContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.ConvertToSinglePlacementGroup(Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetConvertToSinglePlacementGroupContent,System.Threading.CancellationToken)",
@@ -3359,7 +3359,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.DeallocateAsync(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetVmInstanceIds,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.Deallocate(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetVmInstanceIds,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
@@ -3367,7 +3367,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.DeleteInstancesAsync(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetVmInstanceRequiredIds,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.DeleteInstances(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetVmInstanceRequiredIds,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
@@ -3375,7 +3375,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.ForceRecoveryServiceFabricPlatformUpdateDomainWalkAsync(System.Int32,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.ForceRecoveryServiceFabricPlatformUpdateDomainWalk(System.Int32,System.String,System.String,System.Threading.CancellationToken)",
@@ -3383,7 +3383,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.GetInstanceViewAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.GetInstanceView(System.Threading.CancellationToken)",
@@ -3391,7 +3391,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.UpdateInstancesAsync(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetVmInstanceRequiredIds,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.UpdateInstances(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetVmInstanceRequiredIds,System.Threading.CancellationToken)",
@@ -3407,7 +3407,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.PerformMaintenanceAsync(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetVmInstanceIds,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.PerformMaintenance(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetVmInstanceIds,System.Threading.CancellationToken)",
@@ -3415,7 +3415,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.PowerOffAsync(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetVmInstanceIds,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.PowerOff(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetVmInstanceIds,System.Nullable{System.Boolean},System.Threading.CancellationToken)",
@@ -3423,7 +3423,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.ReapplyAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.Reapply(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -3431,7 +3431,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.RedeployAsync(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetVmInstanceIds,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.Redeploy(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetVmInstanceIds,System.Threading.CancellationToken)",
@@ -3439,7 +3439,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.ReimageAsync(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetReimageContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.Reimage(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetReimageContent,System.Threading.CancellationToken)",
@@ -3447,7 +3447,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.ReimageAllAsync(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetVmInstanceIds,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.ReimageAll(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetVmInstanceIds,System.Threading.CancellationToken)",
@@ -3455,7 +3455,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.RestartAsync(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetVmInstanceIds,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.Restart(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetVmInstanceIds,System.Threading.CancellationToken)",
@@ -3463,7 +3463,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.ScaleOutAsync(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetScaleOutContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.ScaleOut(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetScaleOutContent,System.Threading.CancellationToken)",
@@ -3471,7 +3471,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.SetOrchestrationServiceStateAsync(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.OrchestrationServiceStateContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.SetOrchestrationServiceState(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.OrchestrationServiceStateContent,System.Threading.CancellationToken)",
@@ -3487,7 +3487,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.PowerOnAsync(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetVmInstanceIds,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.PowerOn(Azure.WaitUntil,Azure.ResourceManager.Compute.Models.VirtualMachineScaleSetVmInstanceIds,System.Threading.CancellationToken)",
@@ -3495,7 +3495,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.StartExtensionUpgradeVirtualMachineScaleSetRollingUpgradeAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.StartExtensionUpgradeVirtualMachineScaleSetRollingUpgrade(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -3503,7 +3503,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.StartOSUpgradeAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.StartOSUpgrade(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -3511,7 +3511,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.CancelVirtualMachineScaleSetRollingUpgradeAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.CancelVirtualMachineScaleSetRollingUpgrade(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -3519,7 +3519,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -3527,7 +3527,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -3535,7 +3535,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -3613,7 +3613,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetRollingUpgradeResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetRollingUpgradeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetRollingUpgradeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetRollingUpgradeResource.Get(System.Threading.CancellationToken)",
@@ -3671,7 +3671,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetVmCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.Compute.VirtualMachineScaleSetVmData,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetVmCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetVmCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetVmCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.Compute.VirtualMachineScaleSetVmData,System.String,System.String,System.Threading.CancellationToken)",
@@ -3679,7 +3679,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetVmCollection.GetAsync(System.String,System.Nullable{Azure.ResourceManager.Compute.Models.InstanceViewType},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetVmCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetVmCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetVmCollection.Get(System.String,System.Nullable{Azure.ResourceManager.Compute.Models.InstanceViewType},System.Threading.CancellationToken)",
@@ -3695,7 +3695,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetVmCollection.ExistsAsync(System.String,System.Nullable{Azure.ResourceManager.Compute.Models.InstanceViewType},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetVmCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetVmCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetVmCollection.Exists(System.String,System.Nullable{Azure.ResourceManager.Compute.Models.InstanceViewType},System.Threading.CancellationToken)",
@@ -3703,7 +3703,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetVmCollection.GetIfExistsAsync(System.String,System.Nullable{Azure.ResourceManager.Compute.Models.InstanceViewType},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetVmCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetVmCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetVmCollection.GetIfExists(System.String,System.Nullable{Azure.ResourceManager.Compute.Models.InstanceViewType},System.Threading.CancellationToken)",
@@ -3973,7 +3973,7 @@
       "Members": [
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetVmResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.Compute.VirtualMachineScaleSetVmData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/VirtualMachineScaleSetVmResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/VirtualMachineScaleSetVmResource.cs.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.VirtualMachineScaleSetVmResource.Update(Azure.WaitUntil,Azure.ResourceManager.Compute.VirtualMachineScaleSetVmData,System.Threading.CancellationToken)",
@@ -12185,7 +12185,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.Mocking.MockableComputeSubscriptionResource.GetVirtualMachineExtensionImageAsync(Azure.Core.AzureLocation,System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/MockableComputeSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/MockableComputeSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.Mocking.MockableComputeSubscriptionResource.GetVirtualMachineExtensionImage(Azure.Core.AzureLocation,System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -12197,7 +12197,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.Mocking.MockableComputeSubscriptionResource.GetCloudServiceOSVersionAsync(Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/MockableComputeSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/MockableComputeSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.Mocking.MockableComputeSubscriptionResource.GetCloudServiceOSVersion(Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
@@ -12209,7 +12209,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.Mocking.MockableComputeSubscriptionResource.GetCloudServiceOSFamilyAsync(Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/MockableComputeSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/MockableComputeSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.Mocking.MockableComputeSubscriptionResource.GetCloudServiceOSFamily(Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
@@ -12281,7 +12281,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.Mocking.MockableComputeSubscriptionResource.GetVirtualMachineImagesEdgeZoneAsync(Azure.ResourceManager.Compute.Models.SubscriptionResourceGetVirtualMachineImagesEdgeZoneOptions,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/MockableComputeSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/MockableComputeSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.Mocking.MockableComputeSubscriptionResource.GetVirtualMachineImagesEdgeZone(Azure.ResourceManager.Compute.Models.SubscriptionResourceGetVirtualMachineImagesEdgeZoneOptions,System.Threading.CancellationToken)",
@@ -12337,7 +12337,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.Mocking.MockableComputeSubscriptionResource.GetVirtualMachineImageAsync(Azure.Core.AzureLocation,System.String,System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/MockableComputeSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/MockableComputeSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.Mocking.MockableComputeSubscriptionResource.GetVirtualMachineImage(Azure.Core.AzureLocation,System.String,System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -12345,7 +12345,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.Mocking.MockableComputeSubscriptionResource.ExportLogAnalyticsRequestRateByIntervalAsync(Azure.WaitUntil,Azure.Core.AzureLocation,Azure.ResourceManager.Compute.Models.RequestRateByIntervalContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/MockableComputeSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/MockableComputeSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.Mocking.MockableComputeSubscriptionResource.ExportLogAnalyticsRequestRateByInterval(Azure.WaitUntil,Azure.Core.AzureLocation,Azure.ResourceManager.Compute.Models.RequestRateByIntervalContent,System.Threading.CancellationToken)",
@@ -12353,7 +12353,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.Mocking.MockableComputeSubscriptionResource.ExportLogAnalyticsThrottledRequestsAsync(Azure.WaitUntil,Azure.Core.AzureLocation,Azure.ResourceManager.Compute.Models.ThrottledRequestsContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/MockableComputeSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/MockableComputeSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.Mocking.MockableComputeSubscriptionResource.ExportLogAnalyticsThrottledRequests(Azure.WaitUntil,Azure.Core.AzureLocation,Azure.ResourceManager.Compute.Models.ThrottledRequestsContent,System.Threading.CancellationToken)",
@@ -12369,7 +12369,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.Mocking.MockableComputeSubscriptionResource.GetVirtualMachineRunCommandAsync(Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/MockableComputeSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/MockableComputeSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.Mocking.MockableComputeSubscriptionResource.GetVirtualMachineRunCommand(Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)",
@@ -12505,7 +12505,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.Mocking.MockableComputeSubscriptionResource.GetCommunityGalleryImageAsync(Azure.Core.AzureLocation,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/MockableComputeSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/MockableComputeSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.Mocking.MockableComputeSubscriptionResource.GetCommunityGalleryImage(Azure.Core.AzureLocation,System.String,System.String,System.Threading.CancellationToken)",
@@ -12521,7 +12521,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.Mocking.MockableComputeSubscriptionResource.GetCommunityGalleryImageVersionAsync(Azure.Core.AzureLocation,System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/MockableComputeSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/MockableComputeSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.Mocking.MockableComputeSubscriptionResource.GetCommunityGalleryImageVersion(Azure.Core.AzureLocation,System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -12545,7 +12545,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.Mocking.MockableComputeSubscriptionResource.GetSharedGalleryImageAsync(Azure.Core.AzureLocation,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/MockableComputeSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/MockableComputeSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.Mocking.MockableComputeSubscriptionResource.GetSharedGalleryImage(Azure.Core.AzureLocation,System.String,System.String,System.Threading.CancellationToken)",
@@ -12561,7 +12561,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.Mocking.MockableComputeSubscriptionResource.GetSharedGalleryImageVersionAsync(Azure.Core.AzureLocation,System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Customize/Extensions/MockableComputeSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5005131eacf601084b96016617668bc1f2dd8b78/sdk/compute/Azure.ResourceManager.Compute/src/Generated/Extensions/MockableComputeSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Compute.Mocking.MockableComputeSubscriptionResource.GetSharedGalleryImageVersion(Azure.Core.AzureLocation,System.String,System.String,System.String,System.Threading.CancellationToken)",

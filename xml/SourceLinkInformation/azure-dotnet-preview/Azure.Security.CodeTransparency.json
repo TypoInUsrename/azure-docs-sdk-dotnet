@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.Security.CodeTransparency",
   "GUID": "78A626C448354B6CA7AAB7727DA66D2BFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -117,7 +117,7 @@
         },
         {
           "DocsId": "M:Azure.Security.CodeTransparency.CodeTransparencyClient.GetTransparencyConfigCborAsync(Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d26ca8485b6f658afd0c17fd5ad3b20b3389e816/sdk/confidentialledger/Azure.Security.CodeTransparency/src/CodeTransparencyClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d26ca8485b6f658afd0c17fd5ad3b20b3389e816/sdk/confidentialledger/Azure.Security.CodeTransparency/src/Generated/CodeTransparencyClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.CodeTransparency.CodeTransparencyClient.GetTransparencyConfigCbor(System.Threading.CancellationToken)",
@@ -125,7 +125,7 @@
         },
         {
           "DocsId": "M:Azure.Security.CodeTransparency.CodeTransparencyClient.GetTransparencyConfigCborAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d26ca8485b6f658afd0c17fd5ad3b20b3389e816/sdk/confidentialledger/Azure.Security.CodeTransparency/src/CodeTransparencyClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d26ca8485b6f658afd0c17fd5ad3b20b3389e816/sdk/confidentialledger/Azure.Security.CodeTransparency/src/Generated/CodeTransparencyClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.CodeTransparency.CodeTransparencyClient.GetPublicKeys(Azure.RequestContext)",
@@ -133,7 +133,7 @@
         },
         {
           "DocsId": "M:Azure.Security.CodeTransparency.CodeTransparencyClient.GetPublicKeysAsync(Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d26ca8485b6f658afd0c17fd5ad3b20b3389e816/sdk/confidentialledger/Azure.Security.CodeTransparency/src/CodeTransparencyClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d26ca8485b6f658afd0c17fd5ad3b20b3389e816/sdk/confidentialledger/Azure.Security.CodeTransparency/src/Generated/CodeTransparencyClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.CodeTransparency.CodeTransparencyClient.GetPublicKeys(System.Threading.CancellationToken)",
@@ -141,7 +141,7 @@
         },
         {
           "DocsId": "M:Azure.Security.CodeTransparency.CodeTransparencyClient.GetPublicKeysAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d26ca8485b6f658afd0c17fd5ad3b20b3389e816/sdk/confidentialledger/Azure.Security.CodeTransparency/src/CodeTransparencyClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d26ca8485b6f658afd0c17fd5ad3b20b3389e816/sdk/confidentialledger/Azure.Security.CodeTransparency/src/Generated/CodeTransparencyClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.CodeTransparency.CodeTransparencyClient.GetOperation(System.String,Azure.RequestContext)",
@@ -149,7 +149,7 @@
         },
         {
           "DocsId": "M:Azure.Security.CodeTransparency.CodeTransparencyClient.GetOperationAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d26ca8485b6f658afd0c17fd5ad3b20b3389e816/sdk/confidentialledger/Azure.Security.CodeTransparency/src/CodeTransparencyClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d26ca8485b6f658afd0c17fd5ad3b20b3389e816/sdk/confidentialledger/Azure.Security.CodeTransparency/src/Generated/CodeTransparencyClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.CodeTransparency.CodeTransparencyClient.GetOperation(System.String,System.Threading.CancellationToken)",
@@ -157,7 +157,7 @@
         },
         {
           "DocsId": "M:Azure.Security.CodeTransparency.CodeTransparencyClient.GetOperationAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d26ca8485b6f658afd0c17fd5ad3b20b3389e816/sdk/confidentialledger/Azure.Security.CodeTransparency/src/CodeTransparencyClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d26ca8485b6f658afd0c17fd5ad3b20b3389e816/sdk/confidentialledger/Azure.Security.CodeTransparency/src/Generated/CodeTransparencyClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.CodeTransparency.CodeTransparencyClient.GetEntry(System.String,Azure.RequestContext)",
@@ -165,7 +165,7 @@
         },
         {
           "DocsId": "M:Azure.Security.CodeTransparency.CodeTransparencyClient.GetEntryAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d26ca8485b6f658afd0c17fd5ad3b20b3389e816/sdk/confidentialledger/Azure.Security.CodeTransparency/src/CodeTransparencyClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d26ca8485b6f658afd0c17fd5ad3b20b3389e816/sdk/confidentialledger/Azure.Security.CodeTransparency/src/Generated/CodeTransparencyClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.CodeTransparency.CodeTransparencyClient.GetEntry(System.String,System.Threading.CancellationToken)",
@@ -173,7 +173,7 @@
         },
         {
           "DocsId": "M:Azure.Security.CodeTransparency.CodeTransparencyClient.GetEntryAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d26ca8485b6f658afd0c17fd5ad3b20b3389e816/sdk/confidentialledger/Azure.Security.CodeTransparency/src/CodeTransparencyClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d26ca8485b6f658afd0c17fd5ad3b20b3389e816/sdk/confidentialledger/Azure.Security.CodeTransparency/src/Generated/CodeTransparencyClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.CodeTransparency.CodeTransparencyClient.GetEntryStatement(System.String,Azure.RequestContext)",
@@ -181,7 +181,7 @@
         },
         {
           "DocsId": "M:Azure.Security.CodeTransparency.CodeTransparencyClient.GetEntryStatementAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d26ca8485b6f658afd0c17fd5ad3b20b3389e816/sdk/confidentialledger/Azure.Security.CodeTransparency/src/CodeTransparencyClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d26ca8485b6f658afd0c17fd5ad3b20b3389e816/sdk/confidentialledger/Azure.Security.CodeTransparency/src/Generated/CodeTransparencyClient.cs"
         },
         {
           "DocsId": "M:Azure.Security.CodeTransparency.CodeTransparencyClient.GetEntryStatement(System.String,System.Threading.CancellationToken)",

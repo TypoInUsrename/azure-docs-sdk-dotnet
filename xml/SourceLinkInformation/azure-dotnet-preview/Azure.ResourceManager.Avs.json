@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.Avs",
   "GUID": "80DAD224B94F4052AF856D1F6809C879FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -111,7 +111,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Avs.AvsExtensions.GetAvsPrivateCloudAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/avs/Azure.ResourceManager.Avs/src/Customized/Extensions/AvsExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/avs/Azure.ResourceManager.Avs/src/Generated/Extensions/AvsExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Avs.AvsExtensions.GetAvsPrivateCloud(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -119,7 +119,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Avs.AvsExtensions.CheckAvsTrialAvailabilityAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.Avs.Models.AvsSku,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/avs/Azure.ResourceManager.Avs/src/Customized/Extensions/AvsExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/avs/Azure.ResourceManager.Avs/src/Generated/Extensions/AvsExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Avs.AvsExtensions.CheckAvsTrialAvailability(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.Avs.Models.AvsSku,System.Threading.CancellationToken)",
@@ -127,7 +127,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Avs.AvsExtensions.CheckAvsQuotaAvailabilityAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/avs/Azure.ResourceManager.Avs/src/Customized/Extensions/AvsExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/2818fe642227f88c2410a24db23059b17c07d242/sdk/avs/Azure.ResourceManager.Avs/src/Generated/Extensions/AvsExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Avs.AvsExtensions.CheckAvsQuotaAvailability(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,System.Threading.CancellationToken)",

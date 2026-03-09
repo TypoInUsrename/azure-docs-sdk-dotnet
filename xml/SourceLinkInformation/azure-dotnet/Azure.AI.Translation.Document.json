@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.AI.Translation.Document",
   "GUID": "C80E44B147BB489CA67394CE4D3F6AC9FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -319,7 +319,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Translation.Document.DocumentTranslationClient.GetDocumentStatusAsync(System.Guid,System.Guid,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d1496d39501d1fbe7850e6be8b0a2c3ecc70d25b/sdk/translation/Azure.AI.Translation.Document/src/DocumentTranslationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d1496d39501d1fbe7850e6be8b0a2c3ecc70d25b/sdk/translation/Azure.AI.Translation.Document/src/Generated/DocumentTranslationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.Translation.Document.DocumentTranslationClient.GetDocumentStatus(System.Guid,System.Guid,System.Threading.CancellationToken)",
@@ -327,7 +327,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Translation.Document.DocumentTranslationClient.GetDocumentStatusAsync(System.Guid,System.Guid,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d1496d39501d1fbe7850e6be8b0a2c3ecc70d25b/sdk/translation/Azure.AI.Translation.Document/src/DocumentTranslationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d1496d39501d1fbe7850e6be8b0a2c3ecc70d25b/sdk/translation/Azure.AI.Translation.Document/src/Generated/DocumentTranslationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.Translation.Document.DocumentTranslationClient.GetDocumentStatus(System.Guid,System.Guid,Azure.RequestContext)",
@@ -335,7 +335,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Translation.Document.DocumentTranslationClient.GetTranslationStatusAsync(System.Guid,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d1496d39501d1fbe7850e6be8b0a2c3ecc70d25b/sdk/translation/Azure.AI.Translation.Document/src/DocumentTranslationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d1496d39501d1fbe7850e6be8b0a2c3ecc70d25b/sdk/translation/Azure.AI.Translation.Document/src/Generated/DocumentTranslationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.Translation.Document.DocumentTranslationClient.GetTranslationStatus(System.Guid,System.Threading.CancellationToken)",
@@ -343,7 +343,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Translation.Document.DocumentTranslationClient.GetTranslationStatusAsync(System.Guid,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d1496d39501d1fbe7850e6be8b0a2c3ecc70d25b/sdk/translation/Azure.AI.Translation.Document/src/DocumentTranslationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d1496d39501d1fbe7850e6be8b0a2c3ecc70d25b/sdk/translation/Azure.AI.Translation.Document/src/Generated/DocumentTranslationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.Translation.Document.DocumentTranslationClient.GetTranslationStatus(System.Guid,Azure.RequestContext)",
@@ -351,7 +351,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Translation.Document.DocumentTranslationClient.CancelTranslationAsync(System.Guid,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d1496d39501d1fbe7850e6be8b0a2c3ecc70d25b/sdk/translation/Azure.AI.Translation.Document/src/DocumentTranslationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d1496d39501d1fbe7850e6be8b0a2c3ecc70d25b/sdk/translation/Azure.AI.Translation.Document/src/Generated/DocumentTranslationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.Translation.Document.DocumentTranslationClient.CancelTranslation(System.Guid,System.Threading.CancellationToken)",
@@ -359,7 +359,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Translation.Document.DocumentTranslationClient.CancelTranslationAsync(System.Guid,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d1496d39501d1fbe7850e6be8b0a2c3ecc70d25b/sdk/translation/Azure.AI.Translation.Document/src/DocumentTranslationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d1496d39501d1fbe7850e6be8b0a2c3ecc70d25b/sdk/translation/Azure.AI.Translation.Document/src/Generated/DocumentTranslationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.Translation.Document.DocumentTranslationClient.CancelTranslation(System.Guid,Azure.RequestContext)",
@@ -367,7 +367,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Translation.Document.DocumentTranslationClient.GetSupportedFormatsAsync(System.Nullable{Azure.AI.Translation.Document.FileFormatType},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d1496d39501d1fbe7850e6be8b0a2c3ecc70d25b/sdk/translation/Azure.AI.Translation.Document/src/DocumentTranslationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d1496d39501d1fbe7850e6be8b0a2c3ecc70d25b/sdk/translation/Azure.AI.Translation.Document/src/Generated/DocumentTranslationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.Translation.Document.DocumentTranslationClient.GetSupportedFormats(System.Nullable{Azure.AI.Translation.Document.FileFormatType},System.Threading.CancellationToken)",
@@ -375,7 +375,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Translation.Document.DocumentTranslationClient.GetSupportedFormatsAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d1496d39501d1fbe7850e6be8b0a2c3ecc70d25b/sdk/translation/Azure.AI.Translation.Document/src/DocumentTranslationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d1496d39501d1fbe7850e6be8b0a2c3ecc70d25b/sdk/translation/Azure.AI.Translation.Document/src/Generated/DocumentTranslationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.Translation.Document.DocumentTranslationClient.GetSupportedFormats(System.String,Azure.RequestContext)",
@@ -399,7 +399,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Translation.Document.DocumentTranslationClient.StartTranslationAsync(Azure.WaitUntil,Azure.AI.Translation.Document.TranslationBatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d1496d39501d1fbe7850e6be8b0a2c3ecc70d25b/sdk/translation/Azure.AI.Translation.Document/src/DocumentTranslationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d1496d39501d1fbe7850e6be8b0a2c3ecc70d25b/sdk/translation/Azure.AI.Translation.Document/src/Generated/DocumentTranslationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.Translation.Document.DocumentTranslationClient.StartTranslation(Azure.WaitUntil,Azure.AI.Translation.Document.TranslationBatch,System.Threading.CancellationToken)",
@@ -407,7 +407,7 @@
         },
         {
           "DocsId": "M:Azure.AI.Translation.Document.DocumentTranslationClient.StartTranslationAsync(Azure.WaitUntil,Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d1496d39501d1fbe7850e6be8b0a2c3ecc70d25b/sdk/translation/Azure.AI.Translation.Document/src/DocumentTranslationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/d1496d39501d1fbe7850e6be8b0a2c3ecc70d25b/sdk/translation/Azure.AI.Translation.Document/src/Generated/DocumentTranslationClient.cs"
         },
         {
           "DocsId": "M:Azure.AI.Translation.Document.DocumentTranslationClient.StartTranslation(Azure.WaitUntil,Azure.Core.RequestContent,Azure.RequestContext)",

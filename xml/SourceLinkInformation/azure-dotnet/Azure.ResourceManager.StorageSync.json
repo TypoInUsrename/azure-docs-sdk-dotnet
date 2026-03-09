@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.StorageSync",
   "GUID": "5631051E460F41D888A63813216BD17AFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -23,7 +23,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageSync.StorageSyncRegisteredServerResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/207e99dcbc96300a8597da4c47a516723e414a0b/sdk/storagesync/Azure.ResourceManager.StorageSync/src/Custom/StorageSyncRegisteredServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/207e99dcbc96300a8597da4c47a516723e414a0b/sdk/storagesync/Azure.ResourceManager.StorageSync/src/Generated/StorageSyncRegisteredServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageSync.StorageSyncRegisteredServerResource.Get(System.Threading.CancellationToken)",
@@ -31,7 +31,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageSync.StorageSyncRegisteredServerResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/207e99dcbc96300a8597da4c47a516723e414a0b/sdk/storagesync/Azure.ResourceManager.StorageSync/src/Custom/StorageSyncRegisteredServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/207e99dcbc96300a8597da4c47a516723e414a0b/sdk/storagesync/Azure.ResourceManager.StorageSync/src/Generated/StorageSyncRegisteredServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageSync.StorageSyncRegisteredServerResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -39,7 +39,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageSync.StorageSyncRegisteredServerResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.StorageSync.Models.StorageSyncRegisteredServerPatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/207e99dcbc96300a8597da4c47a516723e414a0b/sdk/storagesync/Azure.ResourceManager.StorageSync/src/Custom/StorageSyncRegisteredServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/207e99dcbc96300a8597da4c47a516723e414a0b/sdk/storagesync/Azure.ResourceManager.StorageSync/src/Generated/StorageSyncRegisteredServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageSync.StorageSyncRegisteredServerResource.Update(Azure.WaitUntil,Azure.ResourceManager.StorageSync.Models.StorageSyncRegisteredServerPatch,System.Threading.CancellationToken)",
@@ -47,7 +47,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageSync.StorageSyncRegisteredServerResource.TriggerRolloverAsync(Azure.WaitUntil,Azure.ResourceManager.StorageSync.Models.TriggerRolloverContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/207e99dcbc96300a8597da4c47a516723e414a0b/sdk/storagesync/Azure.ResourceManager.StorageSync/src/Custom/StorageSyncRegisteredServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/207e99dcbc96300a8597da4c47a516723e414a0b/sdk/storagesync/Azure.ResourceManager.StorageSync/src/Generated/StorageSyncRegisteredServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.StorageSync.StorageSyncRegisteredServerResource.TriggerRollover(Azure.WaitUntil,Azure.ResourceManager.StorageSync.Models.TriggerRolloverContent,System.Threading.CancellationToken)",

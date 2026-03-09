@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.Health.Deidentification",
   "GUID": "B3FC1B9660F647A4ABD42EBBA3278E3CFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -69,7 +69,7 @@
         },
         {
           "DocsId": "M:Azure.Health.Deidentification.DeidentificationClient.GetJobAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/cad3a618779fffe21ddeb59d1b9a4f33814ff796/sdk/healthdataaiservices/Azure.Health.Deidentification/src/DeidentificationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/cad3a618779fffe21ddeb59d1b9a4f33814ff796/sdk/healthdataaiservices/Azure.Health.Deidentification/src/Generated/DeidentificationClient.cs"
         },
         {
           "DocsId": "M:Azure.Health.Deidentification.DeidentificationClient.GetJob(System.String,System.Threading.CancellationToken)",
@@ -77,7 +77,7 @@
         },
         {
           "DocsId": "M:Azure.Health.Deidentification.DeidentificationClient.GetJobAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/cad3a618779fffe21ddeb59d1b9a4f33814ff796/sdk/healthdataaiservices/Azure.Health.Deidentification/src/DeidentificationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/cad3a618779fffe21ddeb59d1b9a4f33814ff796/sdk/healthdataaiservices/Azure.Health.Deidentification/src/Generated/DeidentificationClient.cs"
         },
         {
           "DocsId": "M:Azure.Health.Deidentification.DeidentificationClient.DeidentifyDocuments(Azure.WaitUntil,System.String,Azure.Core.RequestContent,Azure.RequestContext)",
@@ -85,7 +85,7 @@
         },
         {
           "DocsId": "M:Azure.Health.Deidentification.DeidentificationClient.DeidentifyDocumentsAsync(Azure.WaitUntil,System.String,Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/cad3a618779fffe21ddeb59d1b9a4f33814ff796/sdk/healthdataaiservices/Azure.Health.Deidentification/src/DeidentificationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/cad3a618779fffe21ddeb59d1b9a4f33814ff796/sdk/healthdataaiservices/Azure.Health.Deidentification/src/Generated/DeidentificationClient.cs"
         },
         {
           "DocsId": "M:Azure.Health.Deidentification.DeidentificationClient.DeidentifyDocuments(Azure.WaitUntil,System.String,Azure.Health.Deidentification.DeidentificationJob,System.Threading.CancellationToken)",
@@ -93,7 +93,7 @@
         },
         {
           "DocsId": "M:Azure.Health.Deidentification.DeidentificationClient.DeidentifyDocumentsAsync(Azure.WaitUntil,System.String,Azure.Health.Deidentification.DeidentificationJob,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/cad3a618779fffe21ddeb59d1b9a4f33814ff796/sdk/healthdataaiservices/Azure.Health.Deidentification/src/DeidentificationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/cad3a618779fffe21ddeb59d1b9a4f33814ff796/sdk/healthdataaiservices/Azure.Health.Deidentification/src/Generated/DeidentificationClient.cs"
         },
         {
           "DocsId": "M:Azure.Health.Deidentification.DeidentificationClient.CancelJob(System.String,Azure.RequestContext)",
@@ -101,7 +101,7 @@
         },
         {
           "DocsId": "M:Azure.Health.Deidentification.DeidentificationClient.CancelJobAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/cad3a618779fffe21ddeb59d1b9a4f33814ff796/sdk/healthdataaiservices/Azure.Health.Deidentification/src/DeidentificationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/cad3a618779fffe21ddeb59d1b9a4f33814ff796/sdk/healthdataaiservices/Azure.Health.Deidentification/src/Generated/DeidentificationClient.cs"
         },
         {
           "DocsId": "M:Azure.Health.Deidentification.DeidentificationClient.CancelJob(System.String,System.Threading.CancellationToken)",
@@ -109,7 +109,7 @@
         },
         {
           "DocsId": "M:Azure.Health.Deidentification.DeidentificationClient.CancelJobAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/cad3a618779fffe21ddeb59d1b9a4f33814ff796/sdk/healthdataaiservices/Azure.Health.Deidentification/src/DeidentificationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/cad3a618779fffe21ddeb59d1b9a4f33814ff796/sdk/healthdataaiservices/Azure.Health.Deidentification/src/Generated/DeidentificationClient.cs"
         },
         {
           "DocsId": "M:Azure.Health.Deidentification.DeidentificationClient.DeleteJob(System.String,Azure.RequestContext)",
@@ -117,7 +117,7 @@
         },
         {
           "DocsId": "M:Azure.Health.Deidentification.DeidentificationClient.DeleteJobAsync(System.String,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/cad3a618779fffe21ddeb59d1b9a4f33814ff796/sdk/healthdataaiservices/Azure.Health.Deidentification/src/DeidentificationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/cad3a618779fffe21ddeb59d1b9a4f33814ff796/sdk/healthdataaiservices/Azure.Health.Deidentification/src/Generated/DeidentificationClient.cs"
         },
         {
           "DocsId": "M:Azure.Health.Deidentification.DeidentificationClient.DeleteJob(System.String,System.Threading.CancellationToken)",
@@ -125,7 +125,7 @@
         },
         {
           "DocsId": "M:Azure.Health.Deidentification.DeidentificationClient.DeleteJobAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/cad3a618779fffe21ddeb59d1b9a4f33814ff796/sdk/healthdataaiservices/Azure.Health.Deidentification/src/DeidentificationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/cad3a618779fffe21ddeb59d1b9a4f33814ff796/sdk/healthdataaiservices/Azure.Health.Deidentification/src/Generated/DeidentificationClient.cs"
         },
         {
           "DocsId": "M:Azure.Health.Deidentification.DeidentificationClient.DeidentifyText(Azure.Core.RequestContent,Azure.RequestContext)",
@@ -133,7 +133,7 @@
         },
         {
           "DocsId": "M:Azure.Health.Deidentification.DeidentificationClient.DeidentifyTextAsync(Azure.Core.RequestContent,Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/cad3a618779fffe21ddeb59d1b9a4f33814ff796/sdk/healthdataaiservices/Azure.Health.Deidentification/src/DeidentificationClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/cad3a618779fffe21ddeb59d1b9a4f33814ff796/sdk/healthdataaiservices/Azure.Health.Deidentification/src/Generated/DeidentificationClient.cs"
         },
         {
           "DocsId": "M:Azure.Health.Deidentification.DeidentificationClient.DeidentifyText(Azure.Health.Deidentification.DeidentificationContent,System.Threading.CancellationToken)",

@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.DeviceProvisioningServices",
   "GUID": "F490853497254BD8896037E0446C7B8BFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -39,7 +39,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DeviceProvisioningServices.DeviceProvisioningServicesCertificateResource.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/eddb76811c04f3db015a17357454fb3251c119d0/sdk/deviceprovisioningservices/Azure.ResourceManager.DeviceProvisioningServices/src/Custom/DeviceProvisioningServicesCertificateResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/eddb76811c04f3db015a17357454fb3251c119d0/sdk/deviceprovisioningservices/Azure.ResourceManager.DeviceProvisioningServices/src/Generated/DeviceProvisioningServicesCertificateResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DeviceProvisioningServices.DeviceProvisioningServicesCertificateResource.Get(System.String,System.Threading.CancellationToken)",
@@ -47,7 +47,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DeviceProvisioningServices.DeviceProvisioningServicesCertificateResource.DeleteAsync(Azure.WaitUntil,Azure.ResourceManager.DeviceProvisioningServices.Models.DeviceProvisioningServicesCertificateResourceDeleteOptions,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/eddb76811c04f3db015a17357454fb3251c119d0/sdk/deviceprovisioningservices/Azure.ResourceManager.DeviceProvisioningServices/src/Custom/DeviceProvisioningServicesCertificateResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/eddb76811c04f3db015a17357454fb3251c119d0/sdk/deviceprovisioningservices/Azure.ResourceManager.DeviceProvisioningServices/src/Generated/DeviceProvisioningServicesCertificateResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DeviceProvisioningServices.DeviceProvisioningServicesCertificateResource.Delete(Azure.WaitUntil,Azure.ResourceManager.DeviceProvisioningServices.Models.DeviceProvisioningServicesCertificateResourceDeleteOptions,System.Threading.CancellationToken)",
@@ -55,7 +55,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DeviceProvisioningServices.DeviceProvisioningServicesCertificateResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.DeviceProvisioningServices.DeviceProvisioningServicesCertificateData,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/eddb76811c04f3db015a17357454fb3251c119d0/sdk/deviceprovisioningservices/Azure.ResourceManager.DeviceProvisioningServices/src/Custom/DeviceProvisioningServicesCertificateResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/eddb76811c04f3db015a17357454fb3251c119d0/sdk/deviceprovisioningservices/Azure.ResourceManager.DeviceProvisioningServices/src/Generated/DeviceProvisioningServicesCertificateResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DeviceProvisioningServices.DeviceProvisioningServicesCertificateResource.Update(Azure.WaitUntil,Azure.ResourceManager.DeviceProvisioningServices.DeviceProvisioningServicesCertificateData,System.String,System.Threading.CancellationToken)",
@@ -63,7 +63,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DeviceProvisioningServices.DeviceProvisioningServicesCertificateResource.GenerateVerificationCodeAsync(Azure.ResourceManager.DeviceProvisioningServices.Models.DeviceProvisioningServicesCertificateResourceGenerateVerificationCodeOptions,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/eddb76811c04f3db015a17357454fb3251c119d0/sdk/deviceprovisioningservices/Azure.ResourceManager.DeviceProvisioningServices/src/Custom/DeviceProvisioningServicesCertificateResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/eddb76811c04f3db015a17357454fb3251c119d0/sdk/deviceprovisioningservices/Azure.ResourceManager.DeviceProvisioningServices/src/Generated/DeviceProvisioningServicesCertificateResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DeviceProvisioningServices.DeviceProvisioningServicesCertificateResource.GenerateVerificationCode(Azure.ResourceManager.DeviceProvisioningServices.Models.DeviceProvisioningServicesCertificateResourceGenerateVerificationCodeOptions,System.Threading.CancellationToken)",
@@ -71,7 +71,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DeviceProvisioningServices.DeviceProvisioningServicesCertificateResource.VerifyCertificateAsync(Azure.ResourceManager.DeviceProvisioningServices.Models.DeviceProvisioningServicesCertificateResourceVerifyCertificateOptions,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/eddb76811c04f3db015a17357454fb3251c119d0/sdk/deviceprovisioningservices/Azure.ResourceManager.DeviceProvisioningServices/src/Custom/DeviceProvisioningServicesCertificateResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/eddb76811c04f3db015a17357454fb3251c119d0/sdk/deviceprovisioningservices/Azure.ResourceManager.DeviceProvisioningServices/src/Generated/DeviceProvisioningServicesCertificateResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DeviceProvisioningServices.DeviceProvisioningServicesCertificateResource.VerifyCertificate(Azure.ResourceManager.DeviceProvisioningServices.Models.DeviceProvisioningServicesCertificateResourceVerifyCertificateOptions,System.Threading.CancellationToken)",

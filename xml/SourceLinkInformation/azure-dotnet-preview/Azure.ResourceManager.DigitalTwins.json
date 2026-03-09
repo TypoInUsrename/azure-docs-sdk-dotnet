@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.DigitalTwins",
   "GUID": "A2C383167C0C46E597F4D662F3C4E495FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -23,7 +23,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DigitalTwins.TimeSeriesDatabaseConnectionResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/digitaltwins/Azure.ResourceManager.DigitalTwins/src/Customized/TimeSeriesDatabaseConnectionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/digitaltwins/Azure.ResourceManager.DigitalTwins/src/Generated/TimeSeriesDatabaseConnectionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DigitalTwins.TimeSeriesDatabaseConnectionResource.Get(System.Threading.CancellationToken)",
@@ -31,7 +31,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DigitalTwins.TimeSeriesDatabaseConnectionResource.DeleteAsync(Azure.WaitUntil,System.Nullable{Azure.ResourceManager.DigitalTwins.Models.CleanupConnectionArtifact},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/digitaltwins/Azure.ResourceManager.DigitalTwins/src/Customized/TimeSeriesDatabaseConnectionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/digitaltwins/Azure.ResourceManager.DigitalTwins/src/Generated/TimeSeriesDatabaseConnectionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DigitalTwins.TimeSeriesDatabaseConnectionResource.Delete(Azure.WaitUntil,System.Nullable{Azure.ResourceManager.DigitalTwins.Models.CleanupConnectionArtifact},System.Threading.CancellationToken)",
@@ -39,7 +39,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.DigitalTwins.TimeSeriesDatabaseConnectionResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.DigitalTwins.TimeSeriesDatabaseConnectionData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/digitaltwins/Azure.ResourceManager.DigitalTwins/src/Customized/TimeSeriesDatabaseConnectionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/6d2569b8458c5a311035d400204825724ff299ec/sdk/digitaltwins/Azure.ResourceManager.DigitalTwins/src/Generated/TimeSeriesDatabaseConnectionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.DigitalTwins.TimeSeriesDatabaseConnectionResource.Update(Azure.WaitUntil,Azure.ResourceManager.DigitalTwins.TimeSeriesDatabaseConnectionData,System.Threading.CancellationToken)",

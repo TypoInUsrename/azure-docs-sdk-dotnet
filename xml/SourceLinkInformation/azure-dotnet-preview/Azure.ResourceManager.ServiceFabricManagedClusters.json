@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.ServiceFabricManagedClusters",
   "GUID": "51D84689BCFF40EC924043F3FF995F02FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -27,7 +27,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedApplicationResource.GetServiceFabricManagedServiceAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedApplicationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedApplicationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedApplicationResource.GetServiceFabricManagedService(System.String,System.Threading.CancellationToken)",
@@ -35,7 +35,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedApplicationResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedApplicationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedApplicationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedApplicationResource.Get(System.Threading.CancellationToken)",
@@ -43,7 +43,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedApplicationResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedApplicationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedApplicationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedApplicationResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -51,7 +51,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedApplicationResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.ServiceFabricManagedClusters.Models.ServiceFabricManagedApplicationPatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedApplicationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedApplicationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedApplicationResource.Update(Azure.WaitUntil,Azure.ResourceManager.ServiceFabricManagedClusters.Models.ServiceFabricManagedApplicationPatch,System.Threading.CancellationToken)",
@@ -59,7 +59,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedApplicationResource.ReadUpgradeAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedApplicationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedApplicationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedApplicationResource.ReadUpgrade(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -67,7 +67,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedApplicationResource.ResumeUpgradeAsync(Azure.WaitUntil,Azure.ResourceManager.ServiceFabricManagedClusters.Models.RuntimeResumeApplicationUpgradeContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedApplicationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedApplicationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedApplicationResource.ResumeUpgrade(Azure.WaitUntil,Azure.ResourceManager.ServiceFabricManagedClusters.Models.RuntimeResumeApplicationUpgradeContent,System.Threading.CancellationToken)",
@@ -75,7 +75,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedApplicationResource.StartRollbackAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedApplicationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedApplicationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedApplicationResource.StartRollback(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -83,7 +83,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedApplicationResource.UpdateUpgradeAsync(Azure.WaitUntil,Azure.ResourceManager.ServiceFabricManagedClusters.Models.RuntimeUpdateApplicationUpgradeContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedApplicationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedApplicationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedApplicationResource.UpdateUpgrade(Azure.WaitUntil,Azure.ResourceManager.ServiceFabricManagedClusters.Models.RuntimeUpdateApplicationUpgradeContent,System.Threading.CancellationToken)",
@@ -91,7 +91,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedApplicationResource.FetchHealthAsync(Azure.WaitUntil,Azure.ResourceManager.ServiceFabricManagedClusters.Models.ApplicationFetchHealthContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedApplicationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedApplicationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedApplicationResource.FetchHealth(Azure.WaitUntil,Azure.ResourceManager.ServiceFabricManagedClusters.Models.ApplicationFetchHealthContent,System.Threading.CancellationToken)",
@@ -99,7 +99,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedApplicationResource.RestartDeployedCodePackageAsync(Azure.WaitUntil,Azure.ResourceManager.ServiceFabricManagedClusters.Models.RestartDeployedCodePackageContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedApplicationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedApplicationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedApplicationResource.RestartDeployedCodePackage(Azure.WaitUntil,Azure.ResourceManager.ServiceFabricManagedClusters.Models.RestartDeployedCodePackageContent,System.Threading.CancellationToken)",
@@ -107,7 +107,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedApplicationResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedApplicationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedApplicationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedApplicationResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -115,7 +115,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedApplicationResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedApplicationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedApplicationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedApplicationResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -123,7 +123,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedApplicationResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedApplicationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedApplicationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedApplicationResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -419,7 +419,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.GetServiceFabricManagedApplicationAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.GetServiceFabricManagedApplication(System.String,System.Threading.CancellationToken)",
@@ -431,7 +431,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.GetServiceFabricManagedApplicationTypeAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.GetServiceFabricManagedApplicationType(System.String,System.Threading.CancellationToken)",
@@ -443,7 +443,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.GetServiceFabricManagedNodeTypeAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.GetServiceFabricManagedNodeType(System.String,System.Threading.CancellationToken)",
@@ -451,7 +451,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.Get(System.Threading.CancellationToken)",
@@ -459,7 +459,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -467,7 +467,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.ServiceFabricManagedClusters.Models.ServiceFabricManagedClusterPatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.Update(Azure.WaitUntil,Azure.ResourceManager.ServiceFabricManagedClusters.Models.ServiceFabricManagedClusterPatch,System.Threading.CancellationToken)",
@@ -475,7 +475,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.GetFaultSimulationAsync(Azure.ResourceManager.ServiceFabricManagedClusters.Models.FaultSimulationIdContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.GetFaultSimulation(Azure.ResourceManager.ServiceFabricManagedClusters.Models.FaultSimulationIdContent,System.Threading.CancellationToken)",
@@ -491,7 +491,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.StartFaultSimulationAsync(Azure.WaitUntil,Azure.ResourceManager.ServiceFabricManagedClusters.Models.FaultSimulationContentWrapper,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.StartFaultSimulation(Azure.WaitUntil,Azure.ResourceManager.ServiceFabricManagedClusters.Models.FaultSimulationContentWrapper,System.Threading.CancellationToken)",
@@ -499,7 +499,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.StopFaultSimulationAsync(Azure.WaitUntil,Azure.ResourceManager.ServiceFabricManagedClusters.Models.FaultSimulationIdContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.StopFaultSimulation(Azure.WaitUntil,Azure.ResourceManager.ServiceFabricManagedClusters.Models.FaultSimulationIdContent,System.Threading.CancellationToken)",
@@ -507,7 +507,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.GetManagedAzResiliencyStatusAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.GetManagedAzResiliencyStatus(System.Threading.CancellationToken)",
@@ -515,7 +515,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.PostManagedApplyMaintenanceWindowAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.PostManagedApplyMaintenanceWindow(System.Threading.CancellationToken)",
@@ -523,7 +523,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.GetManagedMaintenanceWindowStatuAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.GetManagedMaintenanceWindowStatu(System.Threading.CancellationToken)",
@@ -531,7 +531,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -539,7 +539,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -547,7 +547,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Customization/ServiceFabricManagedClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/4fe50b37358678cd73b462ac5ad1342f7d99bcbf/sdk/servicefabricmanagedclusters/Azure.ResourceManager.ServiceFabricManagedClusters/src/Generated/ServiceFabricManagedClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ServiceFabricManagedClusters.ServiceFabricManagedClusterResource.RemoveTag(System.String,System.Threading.CancellationToken)",

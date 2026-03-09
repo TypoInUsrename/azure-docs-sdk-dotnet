@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.Maintenance",
   "GUID": "37F3CDF4EA5043AF95988CC3372A970BFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -47,7 +47,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceExtensions.GetMaintenanceConfigurationAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Custom/Extensions/MaintenanceExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Generated/Extensions/MaintenanceExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceExtensions.GetMaintenanceConfiguration(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -59,7 +59,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceExtensions.GetMaintenanceApplyUpdateAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Custom/Extensions/MaintenanceExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Generated/Extensions/MaintenanceExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceExtensions.GetMaintenanceApplyUpdate(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -67,7 +67,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceExtensions.GetApplyUpdatesByParentAsync(Azure.ResourceManager.Resources.ResourceGroupResource,Azure.ResourceManager.Maintenance.Models.ResourceGroupResourceGetApplyUpdatesByParentOptions,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Custom/Extensions/MaintenanceExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Generated/Extensions/MaintenanceExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceExtensions.GetApplyUpdatesByParent(Azure.ResourceManager.Resources.ResourceGroupResource,Azure.ResourceManager.Maintenance.Models.ResourceGroupResourceGetApplyUpdatesByParentOptions,System.Threading.CancellationToken)",
@@ -75,7 +75,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceExtensions.CreateOrUpdateApplyUpdateByParentAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Custom/Extensions/MaintenanceExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Generated/Extensions/MaintenanceExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceExtensions.CreateOrUpdateApplyUpdateByParent(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -83,7 +83,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceExtensions.CreateOrUpdateApplyUpdateAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Custom/Extensions/MaintenanceExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Generated/Extensions/MaintenanceExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceExtensions.CreateOrUpdateApplyUpdate(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -91,7 +91,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceExtensions.CreateOrUpdateConfigurationAssignmentByParentAsync(Azure.ResourceManager.Resources.ResourceGroupResource,Azure.ResourceManager.Maintenance.Models.ResourceGroupResourceCreateOrUpdateConfigurationAssignmentByParentOptions,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Custom/Extensions/MaintenanceExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Generated/Extensions/MaintenanceExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceExtensions.CreateOrUpdateConfigurationAssignmentByParent(Azure.ResourceManager.Resources.ResourceGroupResource,Azure.ResourceManager.Maintenance.Models.ResourceGroupResourceCreateOrUpdateConfigurationAssignmentByParentOptions,System.Threading.CancellationToken)",
@@ -99,7 +99,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceExtensions.DeleteConfigurationAssignmentByParentAsync(Azure.ResourceManager.Resources.ResourceGroupResource,Azure.ResourceManager.Maintenance.Models.ResourceGroupResourceDeleteConfigurationAssignmentByParentOptions,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Custom/Extensions/MaintenanceExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Generated/Extensions/MaintenanceExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceExtensions.DeleteConfigurationAssignmentByParent(Azure.ResourceManager.Resources.ResourceGroupResource,Azure.ResourceManager.Maintenance.Models.ResourceGroupResourceDeleteConfigurationAssignmentByParentOptions,System.Threading.CancellationToken)",
@@ -107,7 +107,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceExtensions.CreateOrUpdateConfigurationAssignmentAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.String,System.String,Azure.ResourceManager.Maintenance.Models.MaintenanceConfigurationAssignmentData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Custom/Extensions/MaintenanceExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Generated/Extensions/MaintenanceExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceExtensions.CreateOrUpdateConfigurationAssignment(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.String,System.String,Azure.ResourceManager.Maintenance.Models.MaintenanceConfigurationAssignmentData,System.Threading.CancellationToken)",
@@ -115,7 +115,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceExtensions.DeleteConfigurationAssignmentAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Custom/Extensions/MaintenanceExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Generated/Extensions/MaintenanceExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceExtensions.DeleteConfigurationAssignment(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -167,7 +167,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceExtensions.GetMaintenancePublicConfigurationAsync(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Custom/Extensions/MaintenanceExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Generated/Extensions/MaintenanceExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceExtensions.GetMaintenancePublicConfiguration(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.Threading.CancellationToken)",
@@ -213,7 +213,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceConfigurationResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Custom/MaintenanceConfigurationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Generated/MaintenanceConfigurationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceConfigurationResource.Get(System.Threading.CancellationToken)",
@@ -221,7 +221,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceConfigurationResource.UpdateAsync(Azure.ResourceManager.Maintenance.MaintenanceConfigurationData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Custom/MaintenanceConfigurationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Generated/MaintenanceConfigurationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceConfigurationResource.Update(Azure.ResourceManager.Maintenance.MaintenanceConfigurationData,System.Threading.CancellationToken)",
@@ -229,7 +229,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceConfigurationResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Custom/MaintenanceConfigurationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Generated/MaintenanceConfigurationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceConfigurationResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -237,7 +237,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceConfigurationResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Custom/MaintenanceConfigurationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Generated/MaintenanceConfigurationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceConfigurationResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -245,7 +245,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceConfigurationResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Custom/MaintenanceConfigurationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Generated/MaintenanceConfigurationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.MaintenanceConfigurationResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -1175,7 +1175,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.Mocking.MockableMaintenanceResourceGroupResource.GetMaintenanceConfigurationAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Custom/Extensions/MockableMaintenanceResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Generated/Extensions/MockableMaintenanceResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.Mocking.MockableMaintenanceResourceGroupResource.GetMaintenanceConfiguration(System.String,System.Threading.CancellationToken)",
@@ -1187,7 +1187,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.Mocking.MockableMaintenanceResourceGroupResource.GetMaintenanceApplyUpdateAsync(System.String,System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Custom/Extensions/MockableMaintenanceResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Generated/Extensions/MockableMaintenanceResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.Mocking.MockableMaintenanceResourceGroupResource.GetMaintenanceApplyUpdate(System.String,System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -1195,7 +1195,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.Mocking.MockableMaintenanceResourceGroupResource.GetApplyUpdatesByParentAsync(Azure.ResourceManager.Maintenance.Models.ResourceGroupResourceGetApplyUpdatesByParentOptions,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Custom/Extensions/MockableMaintenanceResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Generated/Extensions/MockableMaintenanceResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.Mocking.MockableMaintenanceResourceGroupResource.GetApplyUpdatesByParent(Azure.ResourceManager.Maintenance.Models.ResourceGroupResourceGetApplyUpdatesByParentOptions,System.Threading.CancellationToken)",
@@ -1203,7 +1203,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.Mocking.MockableMaintenanceResourceGroupResource.CreateOrUpdateApplyUpdateByParentAsync(System.String,System.String,System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Custom/Extensions/MockableMaintenanceResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Generated/Extensions/MockableMaintenanceResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.Mocking.MockableMaintenanceResourceGroupResource.CreateOrUpdateApplyUpdateByParent(System.String,System.String,System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -1211,7 +1211,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.Mocking.MockableMaintenanceResourceGroupResource.CreateOrUpdateApplyUpdateAsync(System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Custom/Extensions/MockableMaintenanceResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Generated/Extensions/MockableMaintenanceResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.Mocking.MockableMaintenanceResourceGroupResource.CreateOrUpdateApplyUpdate(System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -1219,7 +1219,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.Mocking.MockableMaintenanceResourceGroupResource.CreateOrUpdateConfigurationAssignmentByParentAsync(Azure.ResourceManager.Maintenance.Models.ResourceGroupResourceCreateOrUpdateConfigurationAssignmentByParentOptions,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Custom/Extensions/MockableMaintenanceResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Generated/Extensions/MockableMaintenanceResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.Mocking.MockableMaintenanceResourceGroupResource.CreateOrUpdateConfigurationAssignmentByParent(Azure.ResourceManager.Maintenance.Models.ResourceGroupResourceCreateOrUpdateConfigurationAssignmentByParentOptions,System.Threading.CancellationToken)",
@@ -1227,7 +1227,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.Mocking.MockableMaintenanceResourceGroupResource.DeleteConfigurationAssignmentByParentAsync(Azure.ResourceManager.Maintenance.Models.ResourceGroupResourceDeleteConfigurationAssignmentByParentOptions,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Custom/Extensions/MockableMaintenanceResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Generated/Extensions/MockableMaintenanceResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.Mocking.MockableMaintenanceResourceGroupResource.DeleteConfigurationAssignmentByParent(Azure.ResourceManager.Maintenance.Models.ResourceGroupResourceDeleteConfigurationAssignmentByParentOptions,System.Threading.CancellationToken)",
@@ -1235,7 +1235,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.Mocking.MockableMaintenanceResourceGroupResource.CreateOrUpdateConfigurationAssignmentAsync(System.String,System.String,System.String,System.String,Azure.ResourceManager.Maintenance.Models.MaintenanceConfigurationAssignmentData,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Custom/Extensions/MockableMaintenanceResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Generated/Extensions/MockableMaintenanceResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.Mocking.MockableMaintenanceResourceGroupResource.CreateOrUpdateConfigurationAssignment(System.String,System.String,System.String,System.String,Azure.ResourceManager.Maintenance.Models.MaintenanceConfigurationAssignmentData,System.Threading.CancellationToken)",
@@ -1243,7 +1243,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.Mocking.MockableMaintenanceResourceGroupResource.DeleteConfigurationAssignmentAsync(System.String,System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Custom/Extensions/MockableMaintenanceResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/282641dd32d963cfe4e8fd6f637dfa53842e1a04/sdk/maintenance/Azure.ResourceManager.Maintenance/src/Generated/Extensions/MockableMaintenanceResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Maintenance.Mocking.MockableMaintenanceResourceGroupResource.DeleteConfigurationAssignment(System.String,System.String,System.String,System.String,System.Threading.CancellationToken)",

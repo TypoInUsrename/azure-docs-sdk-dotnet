@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.PostgreSql",
   "GUID": "19EC52879296485CBC6D4BF0CFC25AC4FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -4263,7 +4263,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.FlexibleServersExtensions.GetPostgreSqlFlexibleServerAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/Extensions/FlexibleServersExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/Extensions/FlexibleServersExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.FlexibleServersExtensions.GetPostgreSqlFlexibleServer(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -4271,7 +4271,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.FlexibleServersExtensions.CheckPostgreSqlFlexibleServerNameAvailabilityAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.ResourceManager.PostgreSql.FlexibleServers.Models.PostgreSqlFlexibleServerNameAvailabilityContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/Extensions/FlexibleServersExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/Extensions/FlexibleServersExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.FlexibleServersExtensions.CheckPostgreSqlFlexibleServerNameAvailability(Azure.ResourceManager.Resources.SubscriptionResource,Azure.ResourceManager.PostgreSql.FlexibleServers.Models.PostgreSqlFlexibleServerNameAvailabilityContent,System.Threading.CancellationToken)",
@@ -4279,7 +4279,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.FlexibleServersExtensions.CheckPostgreSqlFlexibleServerNameAvailabilityWithLocationAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.PostgreSql.FlexibleServers.Models.PostgreSqlFlexibleServerNameAvailabilityContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/Extensions/FlexibleServersExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/Extensions/FlexibleServersExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.FlexibleServersExtensions.CheckPostgreSqlFlexibleServerNameAvailabilityWithLocation(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.PostgreSql.FlexibleServers.Models.PostgreSqlFlexibleServerNameAvailabilityContent,System.Threading.CancellationToken)",
@@ -4303,7 +4303,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.FlexibleServersExtensions.ExecuteVirtualNetworkSubnetUsageAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.PostgreSql.FlexibleServers.Models.PostgreSqlFlexibleServerVirtualNetworkSubnetUsageParameter,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/Extensions/FlexibleServersExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/Extensions/FlexibleServersExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.FlexibleServersExtensions.ExecuteVirtualNetworkSubnetUsage(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.PostgreSql.FlexibleServers.Models.PostgreSqlFlexibleServerVirtualNetworkSubnetUsageParameter,System.Threading.CancellationToken)",
@@ -4319,7 +4319,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.FlexibleServersExtensions.ExecuteGetPrivateDnsZoneSuffixAsync(Azure.ResourceManager.Resources.TenantResource,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/Extensions/FlexibleServersExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/Extensions/FlexibleServersExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.FlexibleServersExtensions.ExecuteGetPrivateDnsZoneSuffix(Azure.ResourceManager.Resources.TenantResource,System.Threading.CancellationToken)",
@@ -4531,7 +4531,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerConfigurationCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.PostgreSql.FlexibleServers.Models.PostgreSqlFlexibleServerConfigurationCreateOrUpdateContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerConfigurationCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerConfigurationCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerConfigurationCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.PostgreSql.FlexibleServers.Models.PostgreSqlFlexibleServerConfigurationCreateOrUpdateContent,System.Threading.CancellationToken)",
@@ -4539,7 +4539,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerConfigurationCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerConfigurationCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerConfigurationCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerConfigurationCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -4555,7 +4555,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerConfigurationCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerConfigurationCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerConfigurationCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerConfigurationCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -4563,7 +4563,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerConfigurationCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerConfigurationCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerConfigurationCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerConfigurationCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -4751,7 +4751,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.GetPostgreSqlFlexibleServerMicrosoftEntraAdministratorAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.GetPostgreSqlFlexibleServerMicrosoftEntraAdministrator(System.String,System.Threading.CancellationToken)",
@@ -4763,7 +4763,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.GetServerThreatProtectionSettingsModelAsync(Azure.ResourceManager.PostgreSql.FlexibleServers.Models.ThreatProtectionName,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.GetServerThreatProtectionSettingsModel(Azure.ResourceManager.PostgreSql.FlexibleServers.Models.ThreatProtectionName,System.Threading.CancellationToken)",
@@ -4775,7 +4775,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.GetPostgreSqlFlexibleServerBackupAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.GetPostgreSqlFlexibleServerBackup(System.String,System.Threading.CancellationToken)",
@@ -4787,7 +4787,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.GetPostgreSqlMigrationAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.GetPostgreSqlMigration(System.String,System.Threading.CancellationToken)",
@@ -4799,7 +4799,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.GetPostgreSqlFlexibleServerConfigurationAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.GetPostgreSqlFlexibleServerConfiguration(System.String,System.Threading.CancellationToken)",
@@ -4811,7 +4811,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.GetPostgreSqlFlexibleServerDatabaseAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.GetPostgreSqlFlexibleServerDatabase(System.String,System.Threading.CancellationToken)",
@@ -4823,7 +4823,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.GetPostgreSqlFlexibleServerFirewallRuleAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.GetPostgreSqlFlexibleServerFirewallRule(System.String,System.Threading.CancellationToken)",
@@ -4835,7 +4835,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.GetPostgreSqlLtrServerBackupOperationAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.GetPostgreSqlLtrServerBackupOperation(System.String,System.Threading.CancellationToken)",
@@ -4847,7 +4847,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.GetPostgreSqlFlexibleServersPrivateEndpointConnectionAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.GetPostgreSqlFlexibleServersPrivateEndpointConnection(System.String,System.Threading.CancellationToken)",
@@ -4859,7 +4859,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.GetPostgreSqlFlexibleServersPrivateLinkResourceAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.GetPostgreSqlFlexibleServersPrivateLinkResource(System.String,System.Threading.CancellationToken)",
@@ -4871,7 +4871,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.GetPostgreSqlFlexibleServerTuningOptionAsync(Azure.ResourceManager.PostgreSql.FlexibleServers.Models.PostgreSqlFlexibleServerTuningOptionType,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.GetPostgreSqlFlexibleServerTuningOption(Azure.ResourceManager.PostgreSql.FlexibleServers.Models.PostgreSqlFlexibleServerTuningOptionType,System.Threading.CancellationToken)",
@@ -4883,7 +4883,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.GetVirtualEndpointResourceAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.GetVirtualEndpointResource(System.String,System.Threading.CancellationToken)",
@@ -4891,7 +4891,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.Get(System.Threading.CancellationToken)",
@@ -4899,7 +4899,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -4907,7 +4907,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.PostgreSql.FlexibleServers.Models.PostgreSqlFlexibleServerPatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.Update(Azure.WaitUntil,Azure.ResourceManager.PostgreSql.FlexibleServers.Models.PostgreSqlFlexibleServerPatch,System.Threading.CancellationToken)",
@@ -4915,7 +4915,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.RestartAsync(Azure.WaitUntil,Azure.ResourceManager.PostgreSql.FlexibleServers.Models.PostgreSqlFlexibleServerRestartParameter,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.Restart(Azure.WaitUntil,Azure.ResourceManager.PostgreSql.FlexibleServers.Models.PostgreSqlFlexibleServerRestartParameter,System.Threading.CancellationToken)",
@@ -4923,7 +4923,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.StartAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.Start(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -4931,7 +4931,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.StopAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.Stop(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -4947,7 +4947,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.CheckPostgreSqlMigrationNameAvailabilityAsync(Azure.ResourceManager.PostgreSql.FlexibleServers.Models.PostgreSqlCheckMigrationNameAvailabilityContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.CheckPostgreSqlMigrationNameAvailability(Azure.ResourceManager.PostgreSql.FlexibleServers.Models.PostgreSqlCheckMigrationNameAvailabilityContent,System.Threading.CancellationToken)",
@@ -4963,7 +4963,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.TriggerLtrPreBackupFlexibleServerAsync(Azure.ResourceManager.PostgreSql.FlexibleServers.Models.PostgreSqlFlexibleServerLtrPreBackupContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.TriggerLtrPreBackupFlexibleServer(Azure.ResourceManager.PostgreSql.FlexibleServers.Models.PostgreSqlFlexibleServerLtrPreBackupContent,System.Threading.CancellationToken)",
@@ -4971,7 +4971,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.StartLtrBackupFlexibleServerAsync(Azure.WaitUntil,Azure.ResourceManager.PostgreSql.FlexibleServers.Models.PostgreSqlFlexibleServerLtrBackupContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.StartLtrBackupFlexibleServer(Azure.WaitUntil,Azure.ResourceManager.PostgreSql.FlexibleServers.Models.PostgreSqlFlexibleServerLtrBackupContent,System.Threading.CancellationToken)",
@@ -4979,7 +4979,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -4987,7 +4987,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -4995,7 +4995,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Custom/PostgreSqlFlexibleServer/PostgreSqlFlexibleServerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/c0e09209fc670628e021ccd4bb9e6b5960620f21/sdk/postgresql/Azure.ResourceManager.PostgreSql/src/Generated/PostgreSqlFlexibleServerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.PostgreSql.FlexibleServers.PostgreSqlFlexibleServerResource.RemoveTag(System.String,System.Threading.CancellationToken)",

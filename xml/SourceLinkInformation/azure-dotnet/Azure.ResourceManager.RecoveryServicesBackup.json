@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.RecoveryServicesBackup",
   "GUID": "F14817C15A2B4E08BDEC83DE9B0ADD4FFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -19,7 +19,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemData,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupProtectedItemCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupProtectedItemCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemData,System.String,System.Threading.CancellationToken)",
@@ -27,7 +27,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemCollection.GetAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupProtectedItemCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupProtectedItemCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemCollection.Get(System.String,System.String,System.Threading.CancellationToken)",
@@ -35,7 +35,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemCollection.ExistsAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupProtectedItemCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupProtectedItemCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemCollection.Exists(System.String,System.String,System.Threading.CancellationToken)",
@@ -43,7 +43,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemCollection.GetIfExistsAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupProtectedItemCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupProtectedItemCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemCollection.GetIfExists(System.String,System.String,System.Threading.CancellationToken)",
@@ -77,7 +77,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemResource.GetBackupRecoveryPointAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupProtectedItemResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupProtectedItemResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemResource.GetBackupRecoveryPoint(System.String,System.Threading.CancellationToken)",
@@ -85,7 +85,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemResource.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupProtectedItemResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupProtectedItemResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemResource.Get(System.String,System.Threading.CancellationToken)",
@@ -93,7 +93,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupProtectedItemResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupProtectedItemResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -101,7 +101,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemData,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupProtectedItemResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupProtectedItemResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemResource.Update(Azure.WaitUntil,Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemData,System.String,System.Threading.CancellationToken)",
@@ -109,7 +109,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemResource.TriggerBackupAsync(Azure.ResourceManager.RecoveryServicesBackup.Models.TriggerBackupContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupProtectedItemResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupProtectedItemResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemResource.TriggerBackup(Azure.ResourceManager.RecoveryServicesBackup.Models.TriggerBackupContent,System.Threading.CancellationToken)",
@@ -125,7 +125,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupProtectedItemResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupProtectedItemResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -133,7 +133,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupProtectedItemResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupProtectedItemResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -141,7 +141,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupProtectedItemResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupProtectedItemResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectedItemResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -199,7 +199,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectionPolicyCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.RecoveryServicesBackup.BackupProtectionPolicyData,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupProtectionPolicyCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupProtectionPolicyCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectionPolicyCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.RecoveryServicesBackup.BackupProtectionPolicyData,System.String,System.Threading.CancellationToken)",
@@ -207,7 +207,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectionPolicyCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupProtectionPolicyCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupProtectionPolicyCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectionPolicyCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -223,7 +223,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectionPolicyCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupProtectionPolicyCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupProtectionPolicyCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectionPolicyCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -231,7 +231,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectionPolicyCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupProtectionPolicyCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupProtectionPolicyCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectionPolicyCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -273,7 +273,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectionPolicyResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupProtectionPolicyResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupProtectionPolicyResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectionPolicyResource.Get(System.Threading.CancellationToken)",
@@ -281,7 +281,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectionPolicyResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupProtectionPolicyResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupProtectionPolicyResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectionPolicyResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -289,7 +289,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectionPolicyResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.RecoveryServicesBackup.BackupProtectionPolicyData,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupProtectionPolicyResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupProtectionPolicyResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectionPolicyResource.Update(Azure.WaitUntil,Azure.ResourceManager.RecoveryServicesBackup.BackupProtectionPolicyData,System.String,System.Threading.CancellationToken)",
@@ -297,7 +297,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectionPolicyResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupProtectionPolicyResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupProtectionPolicyResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectionPolicyResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -305,7 +305,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectionPolicyResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupProtectionPolicyResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupProtectionPolicyResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectionPolicyResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -313,7 +313,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectionPolicyResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupProtectionPolicyResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupProtectionPolicyResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupProtectionPolicyResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -375,7 +375,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupRecoveryPointResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupRecoveryPointResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupRecoveryPointResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupRecoveryPointResource.Get(System.Threading.CancellationToken)",
@@ -383,7 +383,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupRecoveryPointResource.MoveRecoveryPointAsync(Azure.WaitUntil,Azure.ResourceManager.RecoveryServicesBackup.Models.MoveRPAcrossTiersContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupRecoveryPointResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupRecoveryPointResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupRecoveryPointResource.MoveRecoveryPoint(Azure.WaitUntil,Azure.ResourceManager.RecoveryServicesBackup.Models.MoveRPAcrossTiersContent,System.Threading.CancellationToken)",
@@ -391,7 +391,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupRecoveryPointResource.TriggerRestoreAsync(Azure.WaitUntil,Azure.ResourceManager.RecoveryServicesBackup.Models.TriggerRestoreContent,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupRecoveryPointResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupRecoveryPointResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupRecoveryPointResource.TriggerRestore(Azure.WaitUntil,Azure.ResourceManager.RecoveryServicesBackup.Models.TriggerRestoreContent,System.String,System.Threading.CancellationToken)",
@@ -399,7 +399,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupRecoveryPointResource.ProvisionItemLevelRecoveryConnectionAsync(Azure.ResourceManager.RecoveryServicesBackup.Models.ProvisionIlrConnectionContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupRecoveryPointResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupRecoveryPointResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupRecoveryPointResource.ProvisionItemLevelRecoveryConnection(Azure.ResourceManager.RecoveryServicesBackup.Models.ProvisionIlrConnectionContent,System.Threading.CancellationToken)",
@@ -407,7 +407,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupRecoveryPointResource.RevokeItemLevelRecoveryConnectionAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupRecoveryPointResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupRecoveryPointResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupRecoveryPointResource.RevokeItemLevelRecoveryConnection(System.Threading.CancellationToken)",
@@ -465,7 +465,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupResourceVaultConfigCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.RecoveryServicesBackup.BackupResourceVaultConfigData,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupResourceVaultConfigCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupResourceVaultConfigCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupResourceVaultConfigCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.RecoveryServicesBackup.BackupResourceVaultConfigData,System.String,System.Threading.CancellationToken)",
@@ -473,7 +473,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupResourceVaultConfigCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupResourceVaultConfigCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupResourceVaultConfigCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupResourceVaultConfigCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -481,7 +481,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupResourceVaultConfigCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupResourceVaultConfigCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupResourceVaultConfigCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupResourceVaultConfigCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -489,7 +489,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupResourceVaultConfigCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupResourceVaultConfigCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupResourceVaultConfigCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupResourceVaultConfigCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -519,7 +519,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupResourceVaultConfigResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupResourceVaultConfigResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupResourceVaultConfigResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupResourceVaultConfigResource.Get(System.Threading.CancellationToken)",
@@ -527,7 +527,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupResourceVaultConfigResource.UpdateAsync(Azure.ResourceManager.RecoveryServicesBackup.BackupResourceVaultConfigData,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupResourceVaultConfigResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupResourceVaultConfigResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupResourceVaultConfigResource.Update(Azure.ResourceManager.RecoveryServicesBackup.BackupResourceVaultConfigData,System.String,System.Threading.CancellationToken)",
@@ -535,7 +535,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupResourceVaultConfigResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupResourceVaultConfigResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupResourceVaultConfigResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupResourceVaultConfigResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -543,7 +543,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupResourceVaultConfigResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupResourceVaultConfigResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupResourceVaultConfigResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupResourceVaultConfigResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -551,7 +551,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupResourceVaultConfigResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/BackupResourceVaultConfigResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/BackupResourceVaultConfigResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.BackupResourceVaultConfigResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -657,7 +657,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.GetBackupResourceConfigAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/RecoveryServicesBackupExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/RecoveryServicesBackupExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.GetBackupResourceConfig(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -669,7 +669,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.GetBackupProtectionIntentAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/RecoveryServicesBackupExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/RecoveryServicesBackupExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.GetBackupProtectionIntent(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -681,7 +681,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.GetBackupResourceVaultConfigAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/RecoveryServicesBackupExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/RecoveryServicesBackupExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.GetBackupResourceVaultConfig(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -693,7 +693,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.GetBackupResourceEncryptionConfigExtendedAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/RecoveryServicesBackupExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/RecoveryServicesBackupExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.GetBackupResourceEncryptionConfigExtended(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -705,7 +705,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.GetBackupPrivateEndpointConnectionAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/RecoveryServicesBackupExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/RecoveryServicesBackupExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.GetBackupPrivateEndpointConnection(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)",
@@ -717,7 +717,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.GetBackupProtectionPolicyAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/RecoveryServicesBackupExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/RecoveryServicesBackupExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.GetBackupProtectionPolicy(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)",
@@ -729,7 +729,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.GetBackupJobAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/RecoveryServicesBackupExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/RecoveryServicesBackupExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.GetBackupJob(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)",
@@ -741,7 +741,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.GetBackupEngineAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/RecoveryServicesBackupExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/RecoveryServicesBackupExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.GetBackupEngine(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -753,7 +753,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.GetBackupProtectionContainerAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/RecoveryServicesBackupExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/RecoveryServicesBackupExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.GetBackupProtectionContainer(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -765,7 +765,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.GetResourceGuardProxyAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/RecoveryServicesBackupExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/RecoveryServicesBackupExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.GetResourceGuardProxy(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)",
@@ -789,7 +789,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.ExportJobAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/RecoveryServicesBackupExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/RecoveryServicesBackupExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.ExportJob(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)",
@@ -813,7 +813,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.RefreshProtectionContainerAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/RecoveryServicesBackupExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/RecoveryServicesBackupExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.RefreshProtectionContainer(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -845,7 +845,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.GetSecurityPinAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,Azure.ResourceManager.RecoveryServicesBackup.Models.SecurityPinContent,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/RecoveryServicesBackupExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/RecoveryServicesBackupExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.GetSecurityPin(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,Azure.ResourceManager.RecoveryServicesBackup.Models.SecurityPinContent,System.String,System.Threading.CancellationToken)",
@@ -853,7 +853,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.PostFetchTieringCostAsync(Azure.ResourceManager.Resources.ResourceGroupResource,Azure.WaitUntil,System.String,Azure.ResourceManager.RecoveryServicesBackup.Models.FetchTieringCostInfoContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/RecoveryServicesBackupExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/RecoveryServicesBackupExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.PostFetchTieringCost(Azure.ResourceManager.Resources.ResourceGroupResource,Azure.WaitUntil,System.String,Azure.ResourceManager.RecoveryServicesBackup.Models.FetchTieringCostInfoContent,System.Threading.CancellationToken)",
@@ -861,7 +861,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.GetGetTieringCostOperationResultAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/RecoveryServicesBackupExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/RecoveryServicesBackupExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.GetGetTieringCostOperationResult(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.String,System.Threading.CancellationToken)",
@@ -869,7 +869,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.ValidateProtectionIntentAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.RecoveryServicesBackup.Models.PreValidateEnableBackupContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/RecoveryServicesBackupExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/RecoveryServicesBackupExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.ValidateProtectionIntent(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.RecoveryServicesBackup.Models.PreValidateEnableBackupContent,System.Threading.CancellationToken)",
@@ -877,7 +877,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.GetBackupStatusAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.RecoveryServicesBackup.Models.BackupStatusContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/RecoveryServicesBackupExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/RecoveryServicesBackupExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.GetBackupStatus(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.RecoveryServicesBackup.Models.BackupStatusContent,System.Threading.CancellationToken)",
@@ -885,7 +885,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.ValidateFeatureSupportAsync(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.RecoveryServicesBackup.Models.FeatureSupportContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/RecoveryServicesBackupExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/RecoveryServicesBackupExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.RecoveryServicesBackupExtensions.ValidateFeatureSupport(Azure.ResourceManager.Resources.SubscriptionResource,Azure.Core.AzureLocation,Azure.ResourceManager.RecoveryServicesBackup.Models.FeatureSupportContent,System.Threading.CancellationToken)",
@@ -18171,7 +18171,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.GetBackupResourceConfigAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/MockableRecoveryServicesBackupResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/MockableRecoveryServicesBackupResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.GetBackupResourceConfig(System.String,System.Threading.CancellationToken)",
@@ -18183,7 +18183,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.GetBackupProtectionIntentAsync(System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/MockableRecoveryServicesBackupResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/MockableRecoveryServicesBackupResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.GetBackupProtectionIntent(System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -18195,7 +18195,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.GetBackupResourceVaultConfigAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/MockableRecoveryServicesBackupResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/MockableRecoveryServicesBackupResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.GetBackupResourceVaultConfig(System.String,System.Threading.CancellationToken)",
@@ -18207,7 +18207,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.GetBackupResourceEncryptionConfigExtendedAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/MockableRecoveryServicesBackupResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/MockableRecoveryServicesBackupResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.GetBackupResourceEncryptionConfigExtended(System.String,System.Threading.CancellationToken)",
@@ -18219,7 +18219,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.GetBackupPrivateEndpointConnectionAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/MockableRecoveryServicesBackupResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/MockableRecoveryServicesBackupResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.GetBackupPrivateEndpointConnection(System.String,System.String,System.Threading.CancellationToken)",
@@ -18231,7 +18231,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.GetBackupProtectionPolicyAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/MockableRecoveryServicesBackupResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/MockableRecoveryServicesBackupResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.GetBackupProtectionPolicy(System.String,System.String,System.Threading.CancellationToken)",
@@ -18243,7 +18243,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.GetBackupJobAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/MockableRecoveryServicesBackupResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/MockableRecoveryServicesBackupResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.GetBackupJob(System.String,System.String,System.Threading.CancellationToken)",
@@ -18255,7 +18255,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.GetBackupEngineAsync(System.String,System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/MockableRecoveryServicesBackupResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/MockableRecoveryServicesBackupResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.GetBackupEngine(System.String,System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -18267,7 +18267,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.GetBackupProtectionContainerAsync(System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/MockableRecoveryServicesBackupResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/MockableRecoveryServicesBackupResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.GetBackupProtectionContainer(System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -18279,7 +18279,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.GetResourceGuardProxyAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/MockableRecoveryServicesBackupResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/MockableRecoveryServicesBackupResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.GetResourceGuardProxy(System.String,System.String,System.Threading.CancellationToken)",
@@ -18303,7 +18303,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.ExportJobAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/MockableRecoveryServicesBackupResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/MockableRecoveryServicesBackupResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.ExportJob(System.String,System.String,System.Threading.CancellationToken)",
@@ -18327,7 +18327,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.RefreshProtectionContainerAsync(System.String,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/MockableRecoveryServicesBackupResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/MockableRecoveryServicesBackupResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.RefreshProtectionContainer(System.String,System.String,System.String,System.Threading.CancellationToken)",
@@ -18359,7 +18359,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.GetSecurityPinAsync(System.String,Azure.ResourceManager.RecoveryServicesBackup.Models.SecurityPinContent,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/MockableRecoveryServicesBackupResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/MockableRecoveryServicesBackupResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.GetSecurityPin(System.String,Azure.ResourceManager.RecoveryServicesBackup.Models.SecurityPinContent,System.String,System.Threading.CancellationToken)",
@@ -18367,7 +18367,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.PostFetchTieringCostAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.RecoveryServicesBackup.Models.FetchTieringCostInfoContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/MockableRecoveryServicesBackupResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/MockableRecoveryServicesBackupResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.PostFetchTieringCost(Azure.WaitUntil,System.String,Azure.ResourceManager.RecoveryServicesBackup.Models.FetchTieringCostInfoContent,System.Threading.CancellationToken)",
@@ -18375,7 +18375,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.GetGetTieringCostOperationResultAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Custom/MockableRecoveryServicesBackupResourceGroupResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b40e9c915cc6f8baa519a4b8851cb3bd7a80ac55/sdk/recoveryservices-backup/Azure.ResourceManager.RecoveryServicesBackup/src/Generated/Extensions/MockableRecoveryServicesBackupResourceGroupResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.RecoveryServicesBackup.Mocking.MockableRecoveryServicesBackupResourceGroupResource.GetGetTieringCostOperationResult(System.String,System.String,System.Threading.CancellationToken)",

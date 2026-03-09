@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.Nginx",
   "GUID": "CA758EC7A4B04F0FB74279ABA4704CDBFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -19,7 +19,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Nginx.NginxConfigurationCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.Nginx.Models.NginxConfigurationCreateOrUpdateContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/518daf349429cb5fff83deec86ec87ec35d48bb8/sdk/nginx/Azure.ResourceManager.Nginx/src/Custom/NginxConfigurationCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/518daf349429cb5fff83deec86ec87ec35d48bb8/sdk/nginx/Azure.ResourceManager.Nginx/src/Generated/NginxConfigurationCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Nginx.NginxConfigurationCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.Nginx.Models.NginxConfigurationCreateOrUpdateContent,System.Threading.CancellationToken)",
@@ -27,7 +27,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Nginx.NginxConfigurationCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/518daf349429cb5fff83deec86ec87ec35d48bb8/sdk/nginx/Azure.ResourceManager.Nginx/src/Custom/NginxConfigurationCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/518daf349429cb5fff83deec86ec87ec35d48bb8/sdk/nginx/Azure.ResourceManager.Nginx/src/Generated/NginxConfigurationCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Nginx.NginxConfigurationCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -43,7 +43,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Nginx.NginxConfigurationCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/518daf349429cb5fff83deec86ec87ec35d48bb8/sdk/nginx/Azure.ResourceManager.Nginx/src/Custom/NginxConfigurationCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/518daf349429cb5fff83deec86ec87ec35d48bb8/sdk/nginx/Azure.ResourceManager.Nginx/src/Generated/NginxConfigurationCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Nginx.NginxConfigurationCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -51,7 +51,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Nginx.NginxConfigurationCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/518daf349429cb5fff83deec86ec87ec35d48bb8/sdk/nginx/Azure.ResourceManager.Nginx/src/Custom/NginxConfigurationCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/518daf349429cb5fff83deec86ec87ec35d48bb8/sdk/nginx/Azure.ResourceManager.Nginx/src/Generated/NginxConfigurationCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Nginx.NginxConfigurationCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -147,7 +147,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Nginx.NginxConfigurationResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/518daf349429cb5fff83deec86ec87ec35d48bb8/sdk/nginx/Azure.ResourceManager.Nginx/src/Custom/NginxConfigurationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/518daf349429cb5fff83deec86ec87ec35d48bb8/sdk/nginx/Azure.ResourceManager.Nginx/src/Generated/NginxConfigurationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Nginx.NginxConfigurationResource.Get(System.Threading.CancellationToken)",
@@ -155,7 +155,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Nginx.NginxConfigurationResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/518daf349429cb5fff83deec86ec87ec35d48bb8/sdk/nginx/Azure.ResourceManager.Nginx/src/Custom/NginxConfigurationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/518daf349429cb5fff83deec86ec87ec35d48bb8/sdk/nginx/Azure.ResourceManager.Nginx/src/Generated/NginxConfigurationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Nginx.NginxConfigurationResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -163,7 +163,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Nginx.NginxConfigurationResource.AnalysisAsync(Azure.ResourceManager.Nginx.Models.NginxAnalysisContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/518daf349429cb5fff83deec86ec87ec35d48bb8/sdk/nginx/Azure.ResourceManager.Nginx/src/Custom/NginxConfigurationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/518daf349429cb5fff83deec86ec87ec35d48bb8/sdk/nginx/Azure.ResourceManager.Nginx/src/Generated/NginxConfigurationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Nginx.NginxConfigurationResource.Analysis(Azure.ResourceManager.Nginx.Models.NginxAnalysisContent,System.Threading.CancellationToken)",
@@ -171,7 +171,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.Nginx.NginxConfigurationResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.Nginx.Models.NginxConfigurationCreateOrUpdateContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/518daf349429cb5fff83deec86ec87ec35d48bb8/sdk/nginx/Azure.ResourceManager.Nginx/src/Custom/NginxConfigurationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/518daf349429cb5fff83deec86ec87ec35d48bb8/sdk/nginx/Azure.ResourceManager.Nginx/src/Generated/NginxConfigurationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.Nginx.NginxConfigurationResource.Update(Azure.WaitUntil,Azure.ResourceManager.Nginx.Models.NginxConfigurationCreateOrUpdateContent,System.Threading.CancellationToken)",

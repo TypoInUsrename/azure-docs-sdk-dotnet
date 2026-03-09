@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.AppContainers",
   "GUID": "B8F8C95583AE4656B88105B6A3E6C186FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -23,7 +23,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentCertificateResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Custom/ContainerAppConnectedEnvironmentCertificateResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Generated/ContainerAppConnectedEnvironmentCertificateResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentCertificateResource.Get(System.Threading.CancellationToken)",
@@ -31,7 +31,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentCertificateResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Custom/ContainerAppConnectedEnvironmentCertificateResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Generated/ContainerAppConnectedEnvironmentCertificateResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentCertificateResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -39,7 +39,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentCertificateResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.AppContainers.Models.ContainerAppCertificatePatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Custom/ContainerAppConnectedEnvironmentCertificateResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Generated/ContainerAppConnectedEnvironmentCertificateResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentCertificateResource.Update(Azure.WaitUntil,Azure.ResourceManager.AppContainers.Models.ContainerAppCertificatePatch,System.Threading.CancellationToken)",
@@ -47,7 +47,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentCertificateResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Custom/ContainerAppConnectedEnvironmentCertificateResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Generated/ContainerAppConnectedEnvironmentCertificateResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentCertificateResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -55,7 +55,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentCertificateResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Custom/ContainerAppConnectedEnvironmentCertificateResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Generated/ContainerAppConnectedEnvironmentCertificateResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentCertificateResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -63,7 +63,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentCertificateResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Custom/ContainerAppConnectedEnvironmentCertificateResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Generated/ContainerAppConnectedEnvironmentCertificateResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentCertificateResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -129,7 +129,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentResource.GetContainerAppConnectedEnvironmentCertificateAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Custom/ContainerAppConnectedEnvironmentResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Generated/ContainerAppConnectedEnvironmentResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentResource.GetContainerAppConnectedEnvironmentCertificate(System.String,System.Threading.CancellationToken)",
@@ -141,7 +141,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentResource.GetContainerAppConnectedEnvironmentDaprComponentAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Custom/ContainerAppConnectedEnvironmentResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Generated/ContainerAppConnectedEnvironmentResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentResource.GetContainerAppConnectedEnvironmentDaprComponent(System.String,System.Threading.CancellationToken)",
@@ -153,7 +153,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentResource.GetContainerAppConnectedEnvironmentStorageAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Custom/ContainerAppConnectedEnvironmentResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Generated/ContainerAppConnectedEnvironmentResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentResource.GetContainerAppConnectedEnvironmentStorage(System.String,System.Threading.CancellationToken)",
@@ -161,7 +161,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Custom/ContainerAppConnectedEnvironmentResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Generated/ContainerAppConnectedEnvironmentResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentResource.Get(System.Threading.CancellationToken)",
@@ -169,7 +169,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentResource.DeleteAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Custom/ContainerAppConnectedEnvironmentResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Generated/ContainerAppConnectedEnvironmentResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentResource.Delete(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -177,7 +177,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentResource.UpdateAsync(Azure.ResourceManager.AppContainers.Models.ContainerAppConnectedEnvironmentPatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Custom/ContainerAppConnectedEnvironmentResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Generated/ContainerAppConnectedEnvironmentResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentResource.Update(Azure.ResourceManager.AppContainers.Models.ContainerAppConnectedEnvironmentPatch,System.Threading.CancellationToken)",
@@ -185,7 +185,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentResource.CheckNameAvailabilityAsync(Azure.ResourceManager.AppContainers.Models.ContainerAppNameAvailabilityContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Custom/ContainerAppConnectedEnvironmentResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Generated/ContainerAppConnectedEnvironmentResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentResource.CheckNameAvailability(Azure.ResourceManager.AppContainers.Models.ContainerAppNameAvailabilityContent,System.Threading.CancellationToken)",
@@ -193,7 +193,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Custom/ContainerAppConnectedEnvironmentResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Generated/ContainerAppConnectedEnvironmentResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -201,7 +201,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Custom/ContainerAppConnectedEnvironmentResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Generated/ContainerAppConnectedEnvironmentResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -209,7 +209,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Custom/ContainerAppConnectedEnvironmentResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/5fe6c991f185a2949a178556eb1bfac59c686d0d/sdk/containerapps/Azure.ResourceManager.AppContainers/src/Generated/ContainerAppConnectedEnvironmentResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.AppContainers.ContainerAppConnectedEnvironmentResource.RemoveTag(System.String,System.Threading.CancellationToken)",

@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.NetworkCloud",
   "GUID": "D512145EC924498594EC61A98101E406FFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -183,7 +183,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudExtensions.GetNetworkCloudBareMetalMachineAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/Extensions/NetworkCloudExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/Extensions/NetworkCloudExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudExtensions.GetNetworkCloudBareMetalMachine(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -195,7 +195,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudExtensions.GetNetworkCloudCloudServicesNetworkAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/Extensions/NetworkCloudExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/Extensions/NetworkCloudExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudExtensions.GetNetworkCloudCloudServicesNetwork(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -207,7 +207,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudExtensions.GetNetworkCloudClusterManagerAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/Extensions/NetworkCloudExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/Extensions/NetworkCloudExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudExtensions.GetNetworkCloudClusterManager(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -219,7 +219,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudExtensions.GetNetworkCloudClusterAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/Extensions/NetworkCloudExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/Extensions/NetworkCloudExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudExtensions.GetNetworkCloudCluster(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -231,7 +231,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudExtensions.GetNetworkCloudKubernetesClusterAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/Extensions/NetworkCloudExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/Extensions/NetworkCloudExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudExtensions.GetNetworkCloudKubernetesCluster(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -243,7 +243,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudExtensions.GetNetworkCloudL2NetworkAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/Extensions/NetworkCloudExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/Extensions/NetworkCloudExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudExtensions.GetNetworkCloudL2Network(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -255,7 +255,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudExtensions.GetNetworkCloudL3NetworkAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/Extensions/NetworkCloudExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/Extensions/NetworkCloudExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudExtensions.GetNetworkCloudL3Network(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -267,7 +267,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudExtensions.GetNetworkCloudRackAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/Extensions/NetworkCloudExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/Extensions/NetworkCloudExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudExtensions.GetNetworkCloudRack(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -279,7 +279,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudExtensions.GetNetworkCloudStorageApplianceAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/Extensions/NetworkCloudExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/Extensions/NetworkCloudExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudExtensions.GetNetworkCloudStorageAppliance(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -291,7 +291,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudExtensions.GetNetworkCloudTrunkedNetworkAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/Extensions/NetworkCloudExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/Extensions/NetworkCloudExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudExtensions.GetNetworkCloudTrunkedNetwork(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -303,7 +303,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudExtensions.GetNetworkCloudVirtualMachineAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/Extensions/NetworkCloudExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/Extensions/NetworkCloudExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudExtensions.GetNetworkCloudVirtualMachine(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -315,7 +315,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudExtensions.GetNetworkCloudVolumeAsync(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/Extensions/NetworkCloudExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/Extensions/NetworkCloudExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudExtensions.GetNetworkCloudVolume(Azure.ResourceManager.Resources.ResourceGroupResource,System.String,System.Threading.CancellationToken)",
@@ -327,7 +327,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudExtensions.GetNetworkCloudRackSkuAsync(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/Extensions/NetworkCloudExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/Extensions/NetworkCloudExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudExtensions.GetNetworkCloudRackSku(Azure.ResourceManager.Resources.SubscriptionResource,System.String,System.Threading.CancellationToken)",
@@ -457,7 +457,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudAgentPoolCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudAgentPoolData,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudAgentPoolCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudAgentPoolCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudAgentPoolCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudAgentPoolData,System.String,System.String,System.Threading.CancellationToken)",
@@ -465,7 +465,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudAgentPoolCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudAgentPoolCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudAgentPoolCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudAgentPoolCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -481,7 +481,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudAgentPoolCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudAgentPoolCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudAgentPoolCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudAgentPoolCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -489,7 +489,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudAgentPoolCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudAgentPoolCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudAgentPoolCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudAgentPoolCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -653,7 +653,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudAgentPoolResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudAgentPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudAgentPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudAgentPoolResource.Get(System.Threading.CancellationToken)",
@@ -661,7 +661,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudAgentPoolResource.DeleteAsync(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudAgentPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudAgentPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudAgentPoolResource.Delete(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
@@ -669,7 +669,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudAgentPoolResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.NetworkCloudAgentPoolPatch,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudAgentPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudAgentPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudAgentPoolResource.Update(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.NetworkCloudAgentPoolPatch,System.String,System.String,System.Threading.CancellationToken)",
@@ -677,7 +677,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudAgentPoolResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudAgentPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudAgentPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudAgentPoolResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -685,7 +685,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudAgentPoolResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudAgentPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudAgentPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudAgentPoolResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -693,7 +693,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudAgentPoolResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudAgentPoolResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudAgentPoolResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudAgentPoolResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -751,7 +751,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -767,7 +767,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -775,7 +775,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -821,7 +821,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineKeySetCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineKeySetData,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineKeySetCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineKeySetCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineKeySetCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineKeySetData,System.String,System.String,System.Threading.CancellationToken)",
@@ -829,7 +829,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineKeySetCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineKeySetCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineKeySetCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineKeySetCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -845,7 +845,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineKeySetCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineKeySetCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineKeySetCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineKeySetCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -853,7 +853,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineKeySetCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineKeySetCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineKeySetCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineKeySetCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -911,7 +911,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineKeySetResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineKeySetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineKeySetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineKeySetResource.Get(System.Threading.CancellationToken)",
@@ -919,7 +919,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineKeySetResource.DeleteAsync(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineKeySetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineKeySetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineKeySetResource.Delete(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
@@ -927,7 +927,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineKeySetResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.NetworkCloudBareMetalMachineKeySetPatch,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineKeySetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineKeySetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineKeySetResource.Update(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.NetworkCloudBareMetalMachineKeySetPatch,System.String,System.String,System.Threading.CancellationToken)",
@@ -935,7 +935,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineKeySetResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineKeySetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineKeySetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineKeySetResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -943,7 +943,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineKeySetResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineKeySetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineKeySetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineKeySetResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -951,7 +951,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineKeySetResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineKeySetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineKeySetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineKeySetResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -1013,7 +1013,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.Get(System.Threading.CancellationToken)",
@@ -1021,7 +1021,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.NetworkCloudBareMetalMachinePatch,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.Update(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.NetworkCloudBareMetalMachinePatch,System.String,System.String,System.Threading.CancellationToken)",
@@ -1029,7 +1029,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.CordonAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.BareMetalMachineCordonContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.Cordon(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.BareMetalMachineCordonContent,System.Threading.CancellationToken)",
@@ -1037,7 +1037,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.PowerOffAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.BareMetalMachinePowerOffContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.PowerOff(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.BareMetalMachinePowerOffContent,System.Threading.CancellationToken)",
@@ -1045,7 +1045,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.ReimageAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.Reimage(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -1053,7 +1053,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.ReplaceAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.BareMetalMachineReplaceContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.Replace(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.BareMetalMachineReplaceContent,System.Threading.CancellationToken)",
@@ -1061,7 +1061,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.RestartAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.Restart(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -1069,7 +1069,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.RunCommandAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.BareMetalMachineRunCommandContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.RunCommand(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.BareMetalMachineRunCommandContent,System.Threading.CancellationToken)",
@@ -1077,7 +1077,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.RunDataExtractsAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.BareMetalMachineRunDataExtractsContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.RunDataExtracts(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.BareMetalMachineRunDataExtractsContent,System.Threading.CancellationToken)",
@@ -1085,7 +1085,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.RunDataExtractsRestrictedAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.BareMetalMachineRunDataExtractsContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.RunDataExtractsRestricted(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.BareMetalMachineRunDataExtractsContent,System.Threading.CancellationToken)",
@@ -1093,7 +1093,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.RunReadCommandsAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.BareMetalMachineRunReadCommandsContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.RunReadCommands(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.BareMetalMachineRunReadCommandsContent,System.Threading.CancellationToken)",
@@ -1101,7 +1101,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.StartAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.Start(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -1109,7 +1109,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.UncordonAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.Uncordon(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -1117,7 +1117,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -1125,7 +1125,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -1133,7 +1133,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBareMetalMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBareMetalMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBareMetalMachineResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -1199,7 +1199,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBmcKeySetCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudBmcKeySetData,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBmcKeySetCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBmcKeySetCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBmcKeySetCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudBmcKeySetData,System.String,System.String,System.Threading.CancellationToken)",
@@ -1207,7 +1207,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBmcKeySetCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBmcKeySetCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBmcKeySetCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBmcKeySetCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -1223,7 +1223,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBmcKeySetCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBmcKeySetCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBmcKeySetCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBmcKeySetCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -1231,7 +1231,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBmcKeySetCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBmcKeySetCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBmcKeySetCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBmcKeySetCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -1289,7 +1289,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBmcKeySetResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBmcKeySetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBmcKeySetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBmcKeySetResource.Get(System.Threading.CancellationToken)",
@@ -1297,7 +1297,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBmcKeySetResource.DeleteAsync(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBmcKeySetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBmcKeySetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBmcKeySetResource.Delete(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
@@ -1305,7 +1305,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBmcKeySetResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.NetworkCloudBmcKeySetPatch,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBmcKeySetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBmcKeySetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBmcKeySetResource.Update(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.NetworkCloudBmcKeySetPatch,System.String,System.String,System.Threading.CancellationToken)",
@@ -1313,7 +1313,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBmcKeySetResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBmcKeySetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBmcKeySetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBmcKeySetResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -1321,7 +1321,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBmcKeySetResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBmcKeySetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBmcKeySetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBmcKeySetResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -1329,7 +1329,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBmcKeySetResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudBmcKeySetResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudBmcKeySetResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudBmcKeySetResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -1395,7 +1395,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudCloudServicesNetworkCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudCloudServicesNetworkData,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudCloudServicesNetworkCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudCloudServicesNetworkCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudCloudServicesNetworkCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudCloudServicesNetworkData,System.String,System.String,System.Threading.CancellationToken)",
@@ -1403,7 +1403,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudCloudServicesNetworkCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudCloudServicesNetworkCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudCloudServicesNetworkCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudCloudServicesNetworkCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -1419,7 +1419,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudCloudServicesNetworkCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudCloudServicesNetworkCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudCloudServicesNetworkCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudCloudServicesNetworkCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -1427,7 +1427,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudCloudServicesNetworkCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudCloudServicesNetworkCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudCloudServicesNetworkCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudCloudServicesNetworkCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -1485,7 +1485,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudCloudServicesNetworkResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudCloudServicesNetworkResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudCloudServicesNetworkResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudCloudServicesNetworkResource.Get(System.Threading.CancellationToken)",
@@ -1493,7 +1493,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudCloudServicesNetworkResource.DeleteAsync(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudCloudServicesNetworkResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudCloudServicesNetworkResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudCloudServicesNetworkResource.Delete(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
@@ -1501,7 +1501,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudCloudServicesNetworkResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.NetworkCloudCloudServicesNetworkPatch,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudCloudServicesNetworkResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudCloudServicesNetworkResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudCloudServicesNetworkResource.Update(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.NetworkCloudCloudServicesNetworkPatch,System.String,System.String,System.Threading.CancellationToken)",
@@ -1509,7 +1509,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudCloudServicesNetworkResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudCloudServicesNetworkResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudCloudServicesNetworkResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudCloudServicesNetworkResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -1517,7 +1517,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudCloudServicesNetworkResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudCloudServicesNetworkResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudCloudServicesNetworkResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudCloudServicesNetworkResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -1525,7 +1525,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudCloudServicesNetworkResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudCloudServicesNetworkResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudCloudServicesNetworkResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudCloudServicesNetworkResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -1591,7 +1591,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudClusterData,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudClusterData,System.String,System.String,System.Threading.CancellationToken)",
@@ -1599,7 +1599,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -1615,7 +1615,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -1623,7 +1623,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -1669,7 +1669,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterManagerCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudClusterManagerData,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterManagerCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterManagerCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterManagerCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudClusterManagerData,System.String,System.String,System.Threading.CancellationToken)",
@@ -1677,7 +1677,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterManagerCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterManagerCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterManagerCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterManagerCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -1693,7 +1693,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterManagerCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterManagerCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterManagerCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterManagerCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -1701,7 +1701,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterManagerCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterManagerCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterManagerCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterManagerCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -1759,7 +1759,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterManagerResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterManagerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterManagerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterManagerResource.Get(System.Threading.CancellationToken)",
@@ -1767,7 +1767,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterManagerResource.DeleteAsync(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterManagerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterManagerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterManagerResource.Delete(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
@@ -1775,7 +1775,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterManagerResource.UpdateAsync(Azure.ResourceManager.NetworkCloud.Models.NetworkCloudClusterManagerPatch,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterManagerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterManagerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterManagerResource.Update(Azure.ResourceManager.NetworkCloud.Models.NetworkCloudClusterManagerPatch,System.String,System.String,System.Threading.CancellationToken)",
@@ -1783,7 +1783,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterManagerResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterManagerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterManagerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterManagerResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -1791,7 +1791,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterManagerResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterManagerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterManagerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterManagerResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -1799,7 +1799,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterManagerResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterManagerResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterManagerResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterManagerResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -1865,7 +1865,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterMetricsConfigurationCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudClusterMetricsConfigurationData,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterMetricsConfigurationCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterMetricsConfigurationCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterMetricsConfigurationCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudClusterMetricsConfigurationData,System.String,System.String,System.Threading.CancellationToken)",
@@ -1873,7 +1873,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterMetricsConfigurationCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterMetricsConfigurationCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterMetricsConfigurationCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterMetricsConfigurationCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -1889,7 +1889,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterMetricsConfigurationCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterMetricsConfigurationCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterMetricsConfigurationCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterMetricsConfigurationCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -1897,7 +1897,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterMetricsConfigurationCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterMetricsConfigurationCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterMetricsConfigurationCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterMetricsConfigurationCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -1955,7 +1955,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterMetricsConfigurationResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterMetricsConfigurationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterMetricsConfigurationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterMetricsConfigurationResource.Get(System.Threading.CancellationToken)",
@@ -1963,7 +1963,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterMetricsConfigurationResource.DeleteAsync(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterMetricsConfigurationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterMetricsConfigurationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterMetricsConfigurationResource.Delete(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
@@ -1971,7 +1971,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterMetricsConfigurationResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.NetworkCloudClusterMetricsConfigurationPatch,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterMetricsConfigurationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterMetricsConfigurationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterMetricsConfigurationResource.Update(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.NetworkCloudClusterMetricsConfigurationPatch,System.String,System.String,System.Threading.CancellationToken)",
@@ -1979,7 +1979,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterMetricsConfigurationResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterMetricsConfigurationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterMetricsConfigurationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterMetricsConfigurationResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -1987,7 +1987,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterMetricsConfigurationResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterMetricsConfigurationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterMetricsConfigurationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterMetricsConfigurationResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -1995,7 +1995,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterMetricsConfigurationResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterMetricsConfigurationResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterMetricsConfigurationResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterMetricsConfigurationResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -2077,7 +2077,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterResource.GetNetworkCloudBareMetalMachineKeySetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterResource.GetNetworkCloudBareMetalMachineKeySet(System.String,System.Threading.CancellationToken)",
@@ -2089,7 +2089,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterResource.GetNetworkCloudBmcKeySetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterResource.GetNetworkCloudBmcKeySet(System.String,System.Threading.CancellationToken)",
@@ -2101,7 +2101,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterResource.GetNetworkCloudClusterMetricsConfigurationAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterResource.GetNetworkCloudClusterMetricsConfiguration(System.String,System.Threading.CancellationToken)",
@@ -2109,7 +2109,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterResource.Get(System.Threading.CancellationToken)",
@@ -2117,7 +2117,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterResource.DeleteAsync(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterResource.Delete(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
@@ -2125,7 +2125,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.NetworkCloudClusterPatch,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterResource.Update(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.NetworkCloudClusterPatch,System.String,System.String,System.Threading.CancellationToken)",
@@ -2133,7 +2133,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterResource.ContinueUpdateVersionAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.ClusterContinueUpdateVersionContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterResource.ContinueUpdateVersion(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.ClusterContinueUpdateVersionContent,System.Threading.CancellationToken)",
@@ -2141,7 +2141,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterResource.DeployAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.ClusterDeployContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterResource.Deploy(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.ClusterDeployContent,System.Threading.CancellationToken)",
@@ -2149,7 +2149,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterResource.ScanRuntimeAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.ClusterScanRuntimeContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterResource.ScanRuntime(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.ClusterScanRuntimeContent,System.Threading.CancellationToken)",
@@ -2157,7 +2157,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterResource.UpdateVersionAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.ClusterUpdateVersionContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterResource.UpdateVersion(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.ClusterUpdateVersionContent,System.Threading.CancellationToken)",
@@ -2165,7 +2165,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -2173,7 +2173,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -2181,7 +2181,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudClusterResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -2247,7 +2247,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterData,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudKubernetesClusterCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudKubernetesClusterCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterData,System.String,System.String,System.Threading.CancellationToken)",
@@ -2255,7 +2255,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudKubernetesClusterCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudKubernetesClusterCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -2271,7 +2271,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudKubernetesClusterCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudKubernetesClusterCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -2279,7 +2279,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudKubernetesClusterCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudKubernetesClusterCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -2325,7 +2325,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterFeatureCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterFeatureData,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudKubernetesClusterFeatureCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudKubernetesClusterFeatureCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterFeatureCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterFeatureData,System.String,System.String,System.Threading.CancellationToken)",
@@ -2333,7 +2333,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterFeatureCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudKubernetesClusterFeatureCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudKubernetesClusterFeatureCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterFeatureCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -2349,7 +2349,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterFeatureCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudKubernetesClusterFeatureCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudKubernetesClusterFeatureCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterFeatureCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -2357,7 +2357,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterFeatureCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudKubernetesClusterFeatureCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudKubernetesClusterFeatureCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterFeatureCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -2407,7 +2407,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterFeatureResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudKubernetesClusterFeatureResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudKubernetesClusterFeatureResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterFeatureResource.Get(System.Threading.CancellationToken)",
@@ -2415,7 +2415,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterFeatureResource.DeleteAsync(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudKubernetesClusterFeatureResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudKubernetesClusterFeatureResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterFeatureResource.Delete(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
@@ -2423,7 +2423,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterFeatureResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.NetworkCloudKubernetesClusterFeaturePatch,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudKubernetesClusterFeatureResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudKubernetesClusterFeatureResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterFeatureResource.Update(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.NetworkCloudKubernetesClusterFeaturePatch,System.String,System.String,System.Threading.CancellationToken)",
@@ -2431,7 +2431,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterFeatureResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudKubernetesClusterFeatureResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudKubernetesClusterFeatureResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterFeatureResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -2439,7 +2439,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterFeatureResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudKubernetesClusterFeatureResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudKubernetesClusterFeatureResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterFeatureResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -2447,7 +2447,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterFeatureResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudKubernetesClusterFeatureResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudKubernetesClusterFeatureResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterFeatureResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -2529,7 +2529,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterResource.GetNetworkCloudAgentPoolAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudKubernetesClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudKubernetesClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterResource.GetNetworkCloudAgentPool(System.String,System.Threading.CancellationToken)",
@@ -2541,7 +2541,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterResource.GetNetworkCloudKubernetesClusterFeatureAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudKubernetesClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudKubernetesClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterResource.GetNetworkCloudKubernetesClusterFeature(System.String,System.Threading.CancellationToken)",
@@ -2549,7 +2549,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudKubernetesClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudKubernetesClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterResource.Get(System.Threading.CancellationToken)",
@@ -2557,7 +2557,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterResource.DeleteAsync(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudKubernetesClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudKubernetesClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterResource.Delete(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
@@ -2565,7 +2565,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.NetworkCloudKubernetesClusterPatch,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudKubernetesClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudKubernetesClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterResource.Update(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.NetworkCloudKubernetesClusterPatch,System.String,System.String,System.Threading.CancellationToken)",
@@ -2573,7 +2573,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterResource.RestartNodeAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.KubernetesClusterRestartNodeContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudKubernetesClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudKubernetesClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterResource.RestartNode(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.KubernetesClusterRestartNodeContent,System.Threading.CancellationToken)",
@@ -2581,7 +2581,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudKubernetesClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudKubernetesClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -2589,7 +2589,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudKubernetesClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudKubernetesClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -2597,7 +2597,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudKubernetesClusterResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudKubernetesClusterResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudKubernetesClusterResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -2663,7 +2663,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL2NetworkCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudL2NetworkData,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudL2NetworkCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudL2NetworkCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL2NetworkCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudL2NetworkData,System.String,System.String,System.Threading.CancellationToken)",
@@ -2671,7 +2671,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL2NetworkCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudL2NetworkCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudL2NetworkCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL2NetworkCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -2687,7 +2687,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL2NetworkCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudL2NetworkCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudL2NetworkCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL2NetworkCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -2695,7 +2695,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL2NetworkCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudL2NetworkCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudL2NetworkCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL2NetworkCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -2753,7 +2753,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL2NetworkResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudL2NetworkResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudL2NetworkResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL2NetworkResource.Get(System.Threading.CancellationToken)",
@@ -2761,7 +2761,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL2NetworkResource.DeleteAsync(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudL2NetworkResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudL2NetworkResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL2NetworkResource.Delete(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
@@ -2769,7 +2769,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL2NetworkResource.UpdateAsync(Azure.ResourceManager.NetworkCloud.Models.NetworkCloudL2NetworkPatch,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudL2NetworkResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudL2NetworkResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL2NetworkResource.Update(Azure.ResourceManager.NetworkCloud.Models.NetworkCloudL2NetworkPatch,System.String,System.String,System.Threading.CancellationToken)",
@@ -2777,7 +2777,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL2NetworkResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudL2NetworkResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudL2NetworkResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL2NetworkResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -2785,7 +2785,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL2NetworkResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudL2NetworkResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudL2NetworkResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL2NetworkResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -2793,7 +2793,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL2NetworkResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudL2NetworkResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudL2NetworkResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL2NetworkResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -2859,7 +2859,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL3NetworkCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudL3NetworkData,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudL3NetworkCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudL3NetworkCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL3NetworkCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudL3NetworkData,System.String,System.String,System.Threading.CancellationToken)",
@@ -2867,7 +2867,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL3NetworkCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudL3NetworkCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudL3NetworkCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL3NetworkCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -2883,7 +2883,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL3NetworkCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudL3NetworkCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudL3NetworkCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL3NetworkCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -2891,7 +2891,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL3NetworkCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudL3NetworkCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudL3NetworkCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL3NetworkCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -2949,7 +2949,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL3NetworkResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudL3NetworkResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudL3NetworkResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL3NetworkResource.Get(System.Threading.CancellationToken)",
@@ -2957,7 +2957,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL3NetworkResource.DeleteAsync(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudL3NetworkResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudL3NetworkResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL3NetworkResource.Delete(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
@@ -2965,7 +2965,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL3NetworkResource.UpdateAsync(Azure.ResourceManager.NetworkCloud.Models.NetworkCloudL3NetworkPatch,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudL3NetworkResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudL3NetworkResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL3NetworkResource.Update(Azure.ResourceManager.NetworkCloud.Models.NetworkCloudL3NetworkPatch,System.String,System.String,System.Threading.CancellationToken)",
@@ -2973,7 +2973,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL3NetworkResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudL3NetworkResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudL3NetworkResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL3NetworkResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -2981,7 +2981,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL3NetworkResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudL3NetworkResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudL3NetworkResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL3NetworkResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -2989,7 +2989,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL3NetworkResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudL3NetworkResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudL3NetworkResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudL3NetworkResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -3047,7 +3047,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudRackCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudRackCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudRackCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudRackCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -3063,7 +3063,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudRackCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudRackCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudRackCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudRackCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -3071,7 +3071,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudRackCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudRackCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudRackCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudRackCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -3113,7 +3113,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudRackResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudRackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudRackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudRackResource.Get(System.Threading.CancellationToken)",
@@ -3121,7 +3121,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudRackResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.NetworkCloudRackPatch,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudRackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudRackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudRackResource.Update(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.NetworkCloudRackPatch,System.String,System.String,System.Threading.CancellationToken)",
@@ -3129,7 +3129,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudRackResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudRackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudRackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudRackResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -3137,7 +3137,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudRackResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudRackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudRackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudRackResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -3145,7 +3145,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudRackResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudRackResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudRackResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudRackResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -3203,7 +3203,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudStorageApplianceCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudStorageApplianceCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudStorageApplianceCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudStorageApplianceCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -3219,7 +3219,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudStorageApplianceCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudStorageApplianceCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudStorageApplianceCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudStorageApplianceCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -3227,7 +3227,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudStorageApplianceCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudStorageApplianceCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudStorageApplianceCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudStorageApplianceCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -3269,7 +3269,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudStorageApplianceResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudStorageApplianceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudStorageApplianceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudStorageApplianceResource.Get(System.Threading.CancellationToken)",
@@ -3277,7 +3277,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudStorageApplianceResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.NetworkCloudStorageAppliancePatch,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudStorageApplianceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudStorageApplianceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudStorageApplianceResource.Update(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.NetworkCloudStorageAppliancePatch,System.String,System.String,System.Threading.CancellationToken)",
@@ -3285,7 +3285,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudStorageApplianceResource.DisableRemoteVendorManagementAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudStorageApplianceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudStorageApplianceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudStorageApplianceResource.DisableRemoteVendorManagement(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -3293,7 +3293,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudStorageApplianceResource.EnableRemoteVendorManagementAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.StorageApplianceEnableRemoteVendorManagementContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudStorageApplianceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudStorageApplianceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudStorageApplianceResource.EnableRemoteVendorManagement(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.StorageApplianceEnableRemoteVendorManagementContent,System.Threading.CancellationToken)",
@@ -3301,7 +3301,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudStorageApplianceResource.RunReadCommandsAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.StorageApplianceRunReadCommandsContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudStorageApplianceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudStorageApplianceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudStorageApplianceResource.RunReadCommands(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.StorageApplianceRunReadCommandsContent,System.Threading.CancellationToken)",
@@ -3309,7 +3309,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudStorageApplianceResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudStorageApplianceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudStorageApplianceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudStorageApplianceResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -3317,7 +3317,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudStorageApplianceResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudStorageApplianceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudStorageApplianceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudStorageApplianceResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -3325,7 +3325,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudStorageApplianceResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudStorageApplianceResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudStorageApplianceResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudStorageApplianceResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -3391,7 +3391,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudTrunkedNetworkCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudTrunkedNetworkData,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudTrunkedNetworkCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudTrunkedNetworkCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudTrunkedNetworkCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudTrunkedNetworkData,System.String,System.String,System.Threading.CancellationToken)",
@@ -3399,7 +3399,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudTrunkedNetworkCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudTrunkedNetworkCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudTrunkedNetworkCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudTrunkedNetworkCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -3415,7 +3415,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudTrunkedNetworkCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudTrunkedNetworkCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudTrunkedNetworkCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudTrunkedNetworkCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -3423,7 +3423,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudTrunkedNetworkCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudTrunkedNetworkCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudTrunkedNetworkCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudTrunkedNetworkCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -3481,7 +3481,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudTrunkedNetworkResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudTrunkedNetworkResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudTrunkedNetworkResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudTrunkedNetworkResource.Get(System.Threading.CancellationToken)",
@@ -3489,7 +3489,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudTrunkedNetworkResource.DeleteAsync(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudTrunkedNetworkResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudTrunkedNetworkResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudTrunkedNetworkResource.Delete(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
@@ -3497,7 +3497,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudTrunkedNetworkResource.UpdateAsync(Azure.ResourceManager.NetworkCloud.Models.NetworkCloudTrunkedNetworkPatch,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudTrunkedNetworkResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudTrunkedNetworkResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudTrunkedNetworkResource.Update(Azure.ResourceManager.NetworkCloud.Models.NetworkCloudTrunkedNetworkPatch,System.String,System.String,System.Threading.CancellationToken)",
@@ -3505,7 +3505,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudTrunkedNetworkResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudTrunkedNetworkResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudTrunkedNetworkResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudTrunkedNetworkResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -3513,7 +3513,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudTrunkedNetworkResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudTrunkedNetworkResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudTrunkedNetworkResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudTrunkedNetworkResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -3521,7 +3521,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudTrunkedNetworkResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudTrunkedNetworkResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudTrunkedNetworkResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudTrunkedNetworkResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -3587,7 +3587,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineData,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVirtualMachineCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVirtualMachineCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineData,System.String,System.String,System.Threading.CancellationToken)",
@@ -3595,7 +3595,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVirtualMachineCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVirtualMachineCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -3611,7 +3611,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVirtualMachineCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVirtualMachineCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -3619,7 +3619,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVirtualMachineCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVirtualMachineCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -3665,7 +3665,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineConsoleCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineConsoleData,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVirtualMachineConsoleCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVirtualMachineConsoleCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineConsoleCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineConsoleData,System.String,System.String,System.Threading.CancellationToken)",
@@ -3673,7 +3673,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineConsoleCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVirtualMachineConsoleCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVirtualMachineConsoleCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineConsoleCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -3689,7 +3689,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineConsoleCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVirtualMachineConsoleCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVirtualMachineConsoleCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineConsoleCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -3697,7 +3697,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineConsoleCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVirtualMachineConsoleCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVirtualMachineConsoleCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineConsoleCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -3755,7 +3755,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineConsoleResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVirtualMachineConsoleResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVirtualMachineConsoleResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineConsoleResource.Get(System.Threading.CancellationToken)",
@@ -3763,7 +3763,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineConsoleResource.DeleteAsync(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVirtualMachineConsoleResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVirtualMachineConsoleResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineConsoleResource.Delete(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
@@ -3771,7 +3771,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineConsoleResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.NetworkCloudVirtualMachineConsolePatch,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVirtualMachineConsoleResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVirtualMachineConsoleResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineConsoleResource.Update(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.NetworkCloudVirtualMachineConsolePatch,System.String,System.String,System.Threading.CancellationToken)",
@@ -3779,7 +3779,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineConsoleResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVirtualMachineConsoleResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVirtualMachineConsoleResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineConsoleResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -3787,7 +3787,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineConsoleResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVirtualMachineConsoleResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVirtualMachineConsoleResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineConsoleResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -3795,7 +3795,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineConsoleResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVirtualMachineConsoleResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVirtualMachineConsoleResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineConsoleResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -3877,7 +3877,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineResource.GetNetworkCloudVirtualMachineConsoleAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineResource.GetNetworkCloudVirtualMachineConsole(System.String,System.Threading.CancellationToken)",
@@ -3885,7 +3885,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineResource.Get(System.Threading.CancellationToken)",
@@ -3893,7 +3893,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineResource.DeleteAsync(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineResource.Delete(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
@@ -3901,7 +3901,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.NetworkCloudVirtualMachinePatch,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineResource.Update(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.NetworkCloudVirtualMachinePatch,System.String,System.String,System.Threading.CancellationToken)",
@@ -3909,7 +3909,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineResource.AssignRelayAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.VirtualMachineAssignRelayContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineResource.AssignRelay(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.VirtualMachineAssignRelayContent,System.Threading.CancellationToken)",
@@ -3917,7 +3917,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineResource.PowerOffAsync(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.VirtualMachinePowerOffContent,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineResource.PowerOff(Azure.WaitUntil,Azure.ResourceManager.NetworkCloud.Models.VirtualMachinePowerOffContent,System.Threading.CancellationToken)",
@@ -3925,7 +3925,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineResource.ReimageAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineResource.Reimage(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -3933,7 +3933,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineResource.RestartAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineResource.Restart(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -3941,7 +3941,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineResource.StartAsync(Azure.WaitUntil,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineResource.Start(Azure.WaitUntil,System.Threading.CancellationToken)",
@@ -3949,7 +3949,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -3957,7 +3957,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -3965,7 +3965,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVirtualMachineResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVirtualMachineResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVirtualMachineResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -4031,7 +4031,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVolumeCollection.CreateOrUpdateAsync(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudVolumeData,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVolumeCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVolumeCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVolumeCollection.CreateOrUpdate(Azure.WaitUntil,System.String,Azure.ResourceManager.NetworkCloud.NetworkCloudVolumeData,System.String,System.String,System.Threading.CancellationToken)",
@@ -4039,7 +4039,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVolumeCollection.GetAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVolumeCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVolumeCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVolumeCollection.Get(System.String,System.Threading.CancellationToken)",
@@ -4055,7 +4055,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVolumeCollection.ExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVolumeCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVolumeCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVolumeCollection.Exists(System.String,System.Threading.CancellationToken)",
@@ -4063,7 +4063,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVolumeCollection.GetIfExistsAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVolumeCollection.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVolumeCollection.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVolumeCollection.GetIfExists(System.String,System.Threading.CancellationToken)",
@@ -4121,7 +4121,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVolumeResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVolumeResource.Get(System.Threading.CancellationToken)",
@@ -4129,7 +4129,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVolumeResource.DeleteAsync(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVolumeResource.Delete(Azure.WaitUntil,System.String,System.String,System.Threading.CancellationToken)",
@@ -4137,7 +4137,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVolumeResource.UpdateAsync(Azure.ResourceManager.NetworkCloud.Models.NetworkCloudVolumePatch,System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVolumeResource.Update(Azure.ResourceManager.NetworkCloud.Models.NetworkCloudVolumePatch,System.String,System.String,System.Threading.CancellationToken)",
@@ -4145,7 +4145,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVolumeResource.AddTagAsync(System.String,System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVolumeResource.AddTag(System.String,System.String,System.Threading.CancellationToken)",
@@ -4153,7 +4153,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVolumeResource.SetTagsAsync(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVolumeResource.SetTags(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",
@@ -4161,7 +4161,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVolumeResource.RemoveTagAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/NetworkCloudVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/NetworkCloudVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.NetworkCloudVolumeResource.RemoveTag(System.String,System.Threading.CancellationToken)",
@@ -6269,7 +6269,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.Mocking.MockableNetworkCloudSubscriptionResource.GetNetworkCloudRackSkuAsync(System.String,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Custom/Extensions/MockableNetworkCloudSubscriptionResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/f67495d7bdf10af47c5be5a51e6017f30e7eacd6/sdk/networkcloud/Azure.ResourceManager.NetworkCloud/src/Generated/Extensions/MockableNetworkCloudSubscriptionResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.NetworkCloud.Mocking.MockableNetworkCloudSubscriptionResource.GetNetworkCloudRackSku(System.String,System.Threading.CancellationToken)",

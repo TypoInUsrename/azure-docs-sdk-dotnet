@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.CarbonOptimization",
   "GUID": "C065740CB9E44FAF8755DB322D2E747BFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -15,7 +15,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.CarbonOptimization.CarbonOptimizationExtensions.QueryCarbonEmissionAvailableDateRangeAsync(Azure.ResourceManager.Resources.TenantResource,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b8f2cac590a15f811369b81cce749f64ad217d67/sdk/carbon/Azure.ResourceManager.CarbonOptimization/src/Custom/Extensions/CarbonOptimizationExtensions.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b8f2cac590a15f811369b81cce749f64ad217d67/sdk/carbon/Azure.ResourceManager.CarbonOptimization/src/Generated/Extensions/CarbonOptimizationExtensions.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.CarbonOptimization.CarbonOptimizationExtensions.QueryCarbonEmissionAvailableDateRange(Azure.ResourceManager.Resources.TenantResource,System.Threading.CancellationToken)",
@@ -1463,7 +1463,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.CarbonOptimization.Mocking.MockableCarbonOptimizationTenantResource.QueryCarbonEmissionAvailableDateRangeAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b8f2cac590a15f811369b81cce749f64ad217d67/sdk/carbon/Azure.ResourceManager.CarbonOptimization/src/Custom/Extensions/MockableCarbonOptimizationTenantResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/b8f2cac590a15f811369b81cce749f64ad217d67/sdk/carbon/Azure.ResourceManager.CarbonOptimization/src/Generated/Extensions/MockableCarbonOptimizationTenantResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.CarbonOptimization.Mocking.MockableCarbonOptimizationTenantResource.QueryCarbonEmissionAvailableDateRange(System.Threading.CancellationToken)",

@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.AI.ContentUnderstanding",
   "GUID": "57CC416C3F754748AE03E3EC2B037D9DFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -833,7 +833,7 @@
       "Members": [
         {
           "DocsId": "M:Azure.AI.ContentUnderstanding.ContentUnderstandingClient.AnalyzeAsync(Azure.WaitUntil,System.String,System.Collections.Generic.IEnumerable{Azure.AI.ContentUnderstanding.AnalysisInput},System.Collections.Generic.IDictionary{System.String,System.String},System.Nullable{Azure.AI.ContentUnderstanding.ProcessingLocation},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7ccf017fb5bc9de08ed7786344427dbfb5b7df81/sdk/contentunderstanding/Azure.AI.ContentUnderstanding/src/Generated/ContentUnderstandingClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7ccf017fb5bc9de08ed7786344427dbfb5b7df81/sdk/contentunderstanding/Azure.AI.ContentUnderstanding/src/ContentUnderstandingClient.Customizations.cs"
         },
         {
           "DocsId": "M:Azure.AI.ContentUnderstanding.ContentUnderstandingClient.Analyze(Azure.WaitUntil,System.String,System.Collections.Generic.IEnumerable{Azure.AI.ContentUnderstanding.AnalysisInput},System.Collections.Generic.IDictionary{System.String,System.String},System.Nullable{Azure.AI.ContentUnderstanding.ProcessingLocation},System.Threading.CancellationToken)",
@@ -841,7 +841,7 @@
         },
         {
           "DocsId": "M:Azure.AI.ContentUnderstanding.ContentUnderstandingClient.AnalyzeBinaryAsync(Azure.WaitUntil,System.String,System.BinaryData,System.Nullable{Azure.AI.ContentUnderstanding.ContentRange},System.String,System.Nullable{Azure.AI.ContentUnderstanding.ProcessingLocation},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7ccf017fb5bc9de08ed7786344427dbfb5b7df81/sdk/contentunderstanding/Azure.AI.ContentUnderstanding/src/Generated/ContentUnderstandingClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7ccf017fb5bc9de08ed7786344427dbfb5b7df81/sdk/contentunderstanding/Azure.AI.ContentUnderstanding/src/ContentUnderstandingClient.Customizations.cs"
         },
         {
           "DocsId": "M:Azure.AI.ContentUnderstanding.ContentUnderstandingClient.AnalyzeBinary(Azure.WaitUntil,System.String,System.BinaryData,System.Nullable{Azure.AI.ContentUnderstanding.ContentRange},System.String,System.Nullable{Azure.AI.ContentUnderstanding.ProcessingLocation},System.Threading.CancellationToken)",
@@ -849,7 +849,7 @@
         },
         {
           "DocsId": "M:Azure.AI.ContentUnderstanding.ContentUnderstandingClient.AnalyzeAsync(Azure.WaitUntil,System.String,Azure.Core.RequestContent,System.String,System.String,System.Nullable{System.Guid},Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7ccf017fb5bc9de08ed7786344427dbfb5b7df81/sdk/contentunderstanding/Azure.AI.ContentUnderstanding/src/Generated/ContentUnderstandingClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7ccf017fb5bc9de08ed7786344427dbfb5b7df81/sdk/contentunderstanding/Azure.AI.ContentUnderstanding/src/ContentUnderstandingClient.Customizations.cs"
         },
         {
           "DocsId": "M:Azure.AI.ContentUnderstanding.ContentUnderstandingClient.Analyze(Azure.WaitUntil,System.String,Azure.Core.RequestContent,System.String,System.String,System.Nullable{System.Guid},Azure.RequestContext)",
@@ -857,7 +857,7 @@
         },
         {
           "DocsId": "M:Azure.AI.ContentUnderstanding.ContentUnderstandingClient.AnalyzeBinaryAsync(Azure.WaitUntil,System.String,System.String,Azure.Core.RequestContent,System.String,System.String,System.String,System.Nullable{System.Guid},Azure.RequestContext)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7ccf017fb5bc9de08ed7786344427dbfb5b7df81/sdk/contentunderstanding/Azure.AI.ContentUnderstanding/src/Generated/ContentUnderstandingClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7ccf017fb5bc9de08ed7786344427dbfb5b7df81/sdk/contentunderstanding/Azure.AI.ContentUnderstanding/src/ContentUnderstandingClient.Customizations.cs"
         },
         {
           "DocsId": "M:Azure.AI.ContentUnderstanding.ContentUnderstandingClient.AnalyzeBinary(Azure.WaitUntil,System.String,System.String,Azure.Core.RequestContent,System.String,System.String,System.String,System.Nullable{System.Guid},Azure.RequestContext)",
@@ -869,7 +869,7 @@
         },
         {
           "DocsId": "M:Azure.AI.ContentUnderstanding.ContentUnderstandingClient.UpdateAnalyzerAsync(System.String,Azure.AI.ContentUnderstanding.ContentAnalyzer,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7ccf017fb5bc9de08ed7786344427dbfb5b7df81/sdk/contentunderstanding/Azure.AI.ContentUnderstanding/src/Generated/ContentUnderstandingClient.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/7ccf017fb5bc9de08ed7786344427dbfb5b7df81/sdk/contentunderstanding/Azure.AI.ContentUnderstanding/src/ContentUnderstandingClient.Customizations.cs"
         },
         {
           "DocsId": "M:Azure.AI.ContentUnderstanding.ContentUnderstandingClient.UpdateDefaults(System.Collections.Generic.IDictionary{System.String,System.String},System.Threading.CancellationToken)",

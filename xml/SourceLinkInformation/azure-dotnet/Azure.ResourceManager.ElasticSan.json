@@ -1,7 +1,7 @@
 {
   "Assembly": "Azure.ResourceManager.ElasticSan",
   "GUID": "4E8821C0D5E649E29F7FCBE2B52850DBFFFFFFFF",
-  "Tag": "ycSeuY1Ti7n664MZq8KfYA1pJoJF8rliWzKN05Rzi7I=",
+  "Tag": "4Wmth+8V9EahohAV4qsRpM9BQou5iDUfuaiW7hyRHbQ=",
   "Types": [
     {
       "Members": [
@@ -187,7 +187,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ElasticSan.ElasticSanVolumeResource.GetAsync(System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/856a53b8ee87b95098844265e447047406e82ad7/sdk/elasticsan/Azure.ResourceManager.ElasticSan/src/Customize/ElasticSanVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/856a53b8ee87b95098844265e447047406e82ad7/sdk/elasticsan/Azure.ResourceManager.ElasticSan/src/Generated/ElasticSanVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ElasticSan.ElasticSanVolumeResource.Get(System.Threading.CancellationToken)",
@@ -195,7 +195,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ElasticSan.ElasticSanVolumeResource.UpdateAsync(Azure.WaitUntil,Azure.ResourceManager.ElasticSan.Models.ElasticSanVolumePatch,System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/856a53b8ee87b95098844265e447047406e82ad7/sdk/elasticsan/Azure.ResourceManager.ElasticSan/src/Customize/ElasticSanVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/856a53b8ee87b95098844265e447047406e82ad7/sdk/elasticsan/Azure.ResourceManager.ElasticSan/src/Generated/ElasticSanVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ElasticSan.ElasticSanVolumeResource.Update(Azure.WaitUntil,Azure.ResourceManager.ElasticSan.Models.ElasticSanVolumePatch,System.Threading.CancellationToken)",
@@ -203,7 +203,7 @@
         },
         {
           "DocsId": "M:Azure.ResourceManager.ElasticSan.ElasticSanVolumeResource.DeleteAsync(Azure.WaitUntil,System.Nullable{Azure.ResourceManager.ElasticSan.Models.ElasticSanDeleteSnapshotsUnderVolume},System.Nullable{Azure.ResourceManager.ElasticSan.Models.ElasticSanForceDeleteVolume},System.Threading.CancellationToken)",
-          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/856a53b8ee87b95098844265e447047406e82ad7/sdk/elasticsan/Azure.ResourceManager.ElasticSan/src/Customize/ElasticSanVolumeResource.cs"
+          "SourceLink": "https://github.com/Azure/azure-sdk-for-net/blob/856a53b8ee87b95098844265e447047406e82ad7/sdk/elasticsan/Azure.ResourceManager.ElasticSan/src/Generated/ElasticSanVolumeResource.cs"
         },
         {
           "DocsId": "M:Azure.ResourceManager.ElasticSan.ElasticSanVolumeResource.Delete(Azure.WaitUntil,System.Nullable{Azure.ResourceManager.ElasticSan.Models.ElasticSanDeleteSnapshotsUnderVolume},System.Nullable{Azure.ResourceManager.ElasticSan.Models.ElasticSanForceDeleteVolume},System.Threading.CancellationToken)",
