@@ -134,7 +134,7 @@ azureresourcemanagerappconfiguration,[isPrerelease=true;tfm=netstandard2.0]Azure
 azureresourcemanagerappcontainers,[tfm=netstandard2.0;isPrerelease=true]Azure.ResourceManager.AppContainers,1.4.0-beta.1
 azureresourcemanagerapplicationinsights,[isPrerelease=true;tfm=netstandard2.0]Azure.ResourceManager.ApplicationInsights,1.1.0-beta.1
 azureresourcemanagerapplicationscontainers,[isPrerelease=true;tfm=netstandard2.0]Azure.ResourceManager.Applications.Containers,1.0.0-beta.1
-azureresourcemanagerappplatform,[isPrerelease=true;tfm=netstandard2.0]Azure.ResourceManager.AppPlatform,1.1.0-beta.2
+azureresourcemanagerappplatform,[isPrerelease=true;tfm=netstandard2.0;customSource=https://pkgs.dev.azure.com/azure-sdk/public/_packaging/azure-sdk-for-net/nuget/v3/index.json]Azure.ResourceManager.AppPlatform,1.2.0-alpha.20260309.1
 azureresourcemanagerappservice,[isPrerelease=true;tfm=netstandard2.0]Azure.ResourceManager.AppService,1.3.0-beta.2
 azureresourcemanagerarizeaiobservabilityeval,[tfm=netstandard2.0;isPrerelease=true]Azure.ResourceManager.ArizeAIObservabilityEval,1.0.0-beta.1
 azureresourcemanagerastro,[tfm=netstandard2.0;isPrerelease=true]Azure.ResourceManager.Astro,1.0.0-beta.2
@@ -295,7 +295,7 @@ azureresourcemanagerredis,[tfm=netstandard2.0;isPrerelease=true]Azure.ResourceMa
 azureresourcemanagerredisenterprise,[isPrerelease=true;tfm=netstandard2.0]Azure.ResourceManager.RedisEnterprise,1.2.0-beta.3
 azureresourcemanagerredisenterprisecache,[isPrerelease=true;tfm=netstandard2.0]Azure.ResourceManager.RedisEnterpriseCache,1.0.0-beta.1
 azureresourcemanagerrelay,[isPrerelease=true;tfm=netstandard2.0]Azure.ResourceManager.Relay,1.2.0-beta.1
-azureresourcemanagerreservations,[isPrerelease=true;tfm=netstandard2.0]Azure.ResourceManager.Reservations,1.4.0-beta.1
+azureresourcemanagerreservations,[isPrerelease=true;tfm=netstandard2.0;customSource=https://pkgs.dev.azure.com/azure-sdk/public/_packaging/azure-sdk-for-net/nuget/v3/index.json]Azure.ResourceManager.Reservations,1.5.0-alpha.20260309.1
 azureresourcemanagerresourceconnector,[tfm=netstandard2.0;isPrerelease=true]Azure.ResourceManager.ResourceConnector,1.0.0-beta.4
 azureresourcemanagerresourcegraph,[isPrerelease=true;tfm=netstandard2.0]Azure.ResourceManager.ResourceGraph,1.1.0-beta.4
 azureresourcemanagerresourcehealth,[tfm=netstandard2.0;isPrerelease=true]Azure.ResourceManager.ResourceHealth,1.1.0-beta.5
@@ -308,7 +308,7 @@ azureresourcemanagersecuritycenter,[isPrerelease=true;tfm=netstandard2.0]Azure.R
 azureresourcemanagersecuritydevops,[isPrerelease=true;tfm=netstandard2.0]Azure.ResourceManager.SecurityDevOps,1.0.0-beta.5
 azureresourcemanagersecurityinsights,[isPrerelease=true;tfm=netstandard2.0]Azure.ResourceManager.SecurityInsights,1.2.0-beta.2
 azureresourcemanagerselfhelp,[tfm=netstandard2.0;isPrerelease=true]Azure.ResourceManager.SelfHelp,1.1.0-beta.5
-azureresourcemanagerservicebus,[isPrerelease=true;tfm=netstandard2.0]Azure.ResourceManager.ServiceBus,1.2.0-beta.1
+azureresourcemanagerservicebus,[isPrerelease=true;tfm=netstandard2.0;customSource=https://pkgs.dev.azure.com/azure-sdk/public/_packaging/azure-sdk-for-net/nuget/v3/index.json]Azure.ResourceManager.ServiceBus,1.2.0-alpha.20260309.1
 azureresourcemanagerservicefabric,[isPrerelease=true;tfm=netstandard2.0]Azure.ResourceManager.ServiceFabric,1.2.0-beta.2
 azureresourcemanagerservicefabricmanagedclusters,[isPrerelease=true;tfm=netstandard2.0]Azure.ResourceManager.ServiceFabricManagedClusters,1.3.0-beta.5
 azureresourcemanagerservicegroups,[tfm=netstandard2.0;isPrerelease=true]Azure.ResourceManager.ServiceGroups,1.0.0-beta.1
