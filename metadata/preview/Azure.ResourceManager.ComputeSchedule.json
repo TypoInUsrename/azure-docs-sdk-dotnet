@@ -1,7 +1,7 @@
 {
   "Name": "Azure.ResourceManager.ComputeSchedule",
-  "Version": "1.2.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.2.0-alpha.20260309.1",
+  "DevVersion": "1.2.0-alpha.20260309.1",
   "DirectoryPath": "sdk/computeschedule/Azure.ResourceManager.ComputeSchedule",
   "ServiceDirectory": "computeschedule",
   "ReadMePath": "sdk/computeschedule/Azure.ResourceManager.ComputeSchedule/README.md",
@@ -10,7 +10,7 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "Azure.ResourceManager.ComputeSchedule",
-  "ReleaseStatus": "2025-09-12",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
@@ -22,10 +22,9 @@
   },
   "CIParameters": {
     "BuildSnippets": true,
-    "AOTTestInputs": [],
-    "CheckAOTCompat": false,
     "CIMatrixConfigs": []
   },
+  "SpecProjectPath": "specification/computeschedule/ComputeSchedule.Management",
   "Namespaces": [
     "Azure.ResourceManager.ComputeSchedule",
     "Azure.ResourceManager.ComputeSchedule.Mocking",
