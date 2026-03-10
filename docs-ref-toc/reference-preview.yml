@@ -146,11 +146,11 @@
     - name: Management
       items:
       - name: Resource Management - App Platform (deprecated)
+        href: ~/api/overview/azure/preview/resourcemanager.appplatform-readme.md
         children:
         - Azure.ResourceManager.AppPlatform
         - Azure.ResourceManager.AppPlatform.Mocking
         - Azure.ResourceManager.AppPlatform.Models
-        landingPageType: Service
   - name: App Service
     href: ~/api/overview/azure/preview/app-service.md
     landingPageType: Service
@@ -3469,10 +3469,6 @@
         landingPageType: Service
         items:
         - name: Core
-          href: ~/api/overview/azure/preview/core.expressions.datafactory-readme.md
-          children:
-          - Azure.Core.Expressions.DataFactory
-        - name: Core
           children:
           - Azure
           - Azure.Core
@@ -3484,6 +3480,10 @@
           - Azure.Core.Serialization
           - Azure.Messaging
           landingPageType: Service
+        - name: Core
+          href: ~/api/overview/azure/preview/core.expressions.datafactory-readme.md
+          children:
+          - Azure.Core.Expressions.DataFactory
         - name: Spatial
           href: ~/api/overview/azure/preview/microsoft.azure.core.spatial-readme.md
           children:
