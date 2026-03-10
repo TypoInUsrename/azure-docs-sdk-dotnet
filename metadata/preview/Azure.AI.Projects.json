@@ -1,7 +1,7 @@
 {
   "Name": "Azure.AI.Projects",
-  "Version": "2.0.0-beta.1",
-  "DevVersion": null,
+  "Version": "2.0.0-alpha.20260310.1",
+  "DevVersion": "2.0.0-alpha.20260310.1",
   "DirectoryPath": "sdk/ai/Azure.AI.Projects",
   "ServiceDirectory": "ai",
   "ReadMePath": "sdk/ai/Azure.AI.Projects/README.md",
@@ -10,7 +10,7 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "Azure.AI.Projects",
-  "ReleaseStatus": "2026-02-24",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
@@ -24,7 +24,7 @@
     "BuildSnippets": true,
     "CIMatrixConfigs": []
   },
-  "SpecProjectPath": null,
+  "SpecProjectPath": "specification/ai-foundry/data-plane/Foundry",
   "Namespaces": [
     "Azure.AI.Projects",
     "Azure.Core.Foundations",
